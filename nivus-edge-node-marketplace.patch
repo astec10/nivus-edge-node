@@ -1,0 +1,59 @@
+From 59cd118cad32d2dd78ca9a9c4a6a30d77d9b326a Mon Sep 17 00:00:00 2001
+From: astec10 <astec10@users.noreply.github.com>
+Date: Sun, 29 Nov 2026 03:59:09 +0000
+Subject: [PATCH] chore: adiciona .claude-plugin/marketplace.json e plugin.json
+
+---
+ .claude-plugin/marketplace.json | 22 ++++++++++++++++++++++
+ .claude-plugin/plugin.json      | 10 ++++++++++
+ 2 files changed, 32 insertions(+)
+ create mode 100644 .claude-plugin/marketplace.json
+ create mode 100644 .claude-plugin/plugin.json
+
+diff --git a/.claude-plugin/marketplace.json b/.claude-plugin/marketplace.json
+new file mode 100644
+index 0000000..0ea040d
+--- /dev/null
++++ b/.claude-plugin/marketplace.json
+@@ -0,0 +1,22 @@
++{
++  "name": "nivus-edge-node",
++  "owner": {
++    "name": "astec10",
++    "url": "https://github.com/astec10"
++  },
++  "metadata": {
++    "description": "Marketplace do Nivus Edge Node: skills para backend, interface, operações, telemetria, automação residencial e fluxo de desenvolvimento.",
++    "version": "1.0.0"
++  },
++  "plugins": [
++    {
++      "name": "nivus-skills",
++      "source": "./",
++      "description": "Conjunto de skills do projeto Nivus Edge Node (FastAPI, React/Vite, Docker Compose/Ubuntu, telemetria de hardware, Home Assistant/Zigbee, registro de nós, orquestração de tarefas, IA local e conectores).",
++      "version": "1.0.0",
++      "license": "AGPL-3.0",
++      "keywords": ["nivus", "edge", "fastapi", "home-assistant", "telemetria", "docker"],
++      "category": "development"
++    }
++  ]
++}
+diff --git a/.claude-plugin/plugin.json b/.claude-plugin/plugin.json
+new file mode 100644
+index 0000000..17244af
+--- /dev/null
++++ b/.claude-plugin/plugin.json
+@@ -0,0 +1,10 @@
++{
++  "name": "nivus-skills",
++  "version": "1.0.0",
++  "description": "Skills do projeto Nivus Edge Node para orientação, backend, interface, operações, telemetria, automação, registro de nós, tarefas, IA local e conectores.",
++  "author": { "name": "astec10", "url": "https://github.com/astec10" },
++  "homepage": "https://github.com/astec10/nivus-edge-node",
++  "repository": "https://github.com/astec10/nivus-edge-node",
++  "license": "AGPL-3.0",
++  "skills": "./codex-skills"
++}
+-- 
+2.43.0
+
