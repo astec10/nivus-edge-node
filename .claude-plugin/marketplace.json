@@ -1,0 +1,22 @@
+{
+  "name": "nivus-edge-node",
+  "owner": {
+    "name": "astec10",
+    "url": "https://github.com/astec10"
+  },
+  "metadata": {
+    "description": "Marketplace do Nivus Edge Node: skills para backend, interface, operações, telemetria, automação residencial e fluxo de desenvolvimento.",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "nivus-skills",
+      "source": "./",
+      "description": "Conjunto de skills do projeto Nivus Edge Node (FastAPI, React/Vite, Docker Compose/Ubuntu, telemetria de hardware, Home Assistant/Zigbee, registro de nós, orquestração de tarefas, IA local e conectores).",
+      "version": "1.0.0",
+      "license": "AGPL-3.0",
+      "keywords": ["nivus", "edge", "fastapi", "home-assistant", "telemetria", "docker"],
+      "category": "development"
+    }
+  ]
+}
