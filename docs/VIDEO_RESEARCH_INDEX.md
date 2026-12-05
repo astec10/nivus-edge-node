@@ -1,8 +1,19 @@
 # Índice de pesquisa dos vídeos
 
-Atualizado em 2026-11-24. Este índice é o catálogo legível por pessoas e agentes. O registro estruturado e os termos de busca estão em [`../knowledge/catalog/video_sources.jsonl`](../knowledge/catalog/video_sources.jsonl).
+Atualizado em 2026-12-05. Este índice é o catálogo legível por pessoas e agentes. O registro estruturado e os termos de busca estão em [`../knowledge/catalog/video_sources.jsonl`](../knowledge/catalog/video_sources.jsonl).
 
 A cobertura varia por fonte: para o vídeo de gateway de IA abaixo, a página pública e as legendas automáticas em português foram consultadas; os demais itens preservam o estado de verificação indicado em cada entrada. Cada item distingue demonstração, legenda/descrição, rótulo do operador e documentação primária. **“Catalogado” não significa “conteúdo integral transcrito ou verificado”.**
+
+## Automação residencial e dispositivos de borda
+
+### BGN 015 — BricoGeek
+
+- **Fonte:** descrição e legendas automáticas em português consultadas em 05/12/2026. Os tempos abaixo são os capítulos oficiais. [Episódio](https://www.youtube.com/watch?v=86mPu44PW_M)
+- **00:38 — Voz local.** O episódio mostra a proposta de reaproveitar um Echo Dot de terceira geração como satélite de voz. A rota oficial a avaliar no Nivus é o Assist com processamento local em português. [Capítulo](https://www.youtube.com/watch?v=86mPu44PW_M&t=38s) · [Home Assistant Assist](https://www.home-assistant.io/voice_control/voice_remote_local_assistant/)
+- **01:45 — Visão e áudio na borda.** O galinheiro é uma maquete. O projeto do autor confirma o Arduino UNO Q e a arquitetura de detecção com eventos e painel na Arduino IoT Cloud. [Capítulo](https://www.youtube.com/watch?v=86mPu44PW_M&t=105s) · [Smart Coop 2.0](https://hackaday.io/project/206193-smart-coop-20/details)
+- **03:44 — Climatização local.** O projeto de Hugo Jiménez relata controle e leitura de estado de um Panasonic por ESP32, ESPHome e Home Assistant, com o comando de parede preservado. O autor documenta um aparelho testado. [Capítulo](https://www.youtube.com/watch?v=86mPu44PW_M&t=224s) · [Panasonic RD Bus](https://github.com/hugojm/panasonic-rd-bus#panasonic-rd-bus)
+- **05:30 — Indicador de atividade.** O Tiny Engineer recebe eventos de um agente e os representa com movimento, display e som. Os estados de execução são a parte reutilizável para a aba Atividades do Nivus. [Capítulo](https://www.youtube.com/watch?v=86mPu44PW_M&t=330s) · [Tiny Engineer](https://github.com/jamro/tiny-engineer#how-it-works)
+- **Aplicação ao Nivus:** começar com a leitura de uma entidade de climatização do Home Assistant e distinguir estado confirmado, presumido e indisponível. A nota relaciona os quatro temas às fases do projeto. [Nota da biblioteca](../knowledge/topics/automation/bgn015-local-iot.md)
 
 ## Execução de software e paralelismo
 

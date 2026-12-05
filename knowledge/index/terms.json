@@ -8,20 +8,32 @@
     "doc-project-roadmap",
     "doc-vision",
     "ai-gateway-security-boundaries",
-    "nivus-mobile-battery-relay"
+    "bgn015-local-iot",
+    "nivus-mobile-battery-relay",
+    "video-86mpu44pw-m"
   ],
   "00": [
     "doc-video-research-index",
-    "doc-node-registry"
+    "doc-node-registry",
+    "bgn015-local-iot"
   ],
   "00z": [
     "doc-node-registry"
   ],
   "01": [
-    "doc-video-research-index"
+    "doc-video-research-index",
+    "bgn015-local-iot"
+  ],
+  "015": [
+    "doc-video-research-index",
+    "video-86mpu44pw-m"
   ],
   "02": [
     "doc-video-research-index"
+  ],
+  "03": [
+    "doc-video-research-index",
+    "bgn015-local-iot"
   ],
   "04": [
     "doc-ai-provider-connectors",
@@ -34,6 +46,8 @@
     "doc-ai-provider-connectors"
   ],
   "05": [
+    "doc-video-research-index",
+    "bgn015-local-iot",
     "video-yc5sg321g0y"
   ],
   "06": [
@@ -92,11 +106,14 @@
   "105": [
     "doc-project-status"
   ],
+  "105s": [
+    "doc-video-research-index",
+    "bgn015-local-iot"
+  ],
   "11": [
     "doc-ai-context",
     "doc-ai-development-orchestration",
     "doc-ai-executor-implementation",
-    "doc-video-research-index",
     "doc-node-registry",
     "doc-hardware-telemetry",
     "doc-project-status",
@@ -175,14 +192,18 @@
     "doc-project-status",
     "doc-project-roadmap",
     "doc-vision",
+    "bgn015-local-iot",
     "local-inference-hardware-fit",
-    "ref-multipaz-developer-website"
+    "ref-multipaz-developer-website",
+    "video-86mpu44pw-m"
   ],
   "20": [
     "doc-ai-context",
     "doc-ai-provider-connectors",
+    "doc-video-research-index",
     "doc-module-map",
     "doc-project-status",
+    "bgn015-local-iot",
     "nivus-mobile-battery-relay"
   ],
   "200": [
@@ -209,6 +230,10 @@
     "doc-project-roadmap",
     "doc-vision"
   ],
+  "206193": [
+    "doc-video-research-index",
+    "bgn015-local-iot"
+  ],
   "21": [
     "doc-ai-context",
     "doc-project-status",
@@ -225,6 +250,10 @@
     "doc-hardware-telemetry",
     "doc-project-status",
     "doc-project-roadmap"
+  ],
+  "224s": [
+    "doc-video-research-index",
+    "bgn015-local-iot"
   ],
   "23": [
     "doc-video-research-index",
@@ -283,16 +312,19 @@
     "doc-project-status",
     "doc-project-roadmap",
     "doc-vision",
+    "bgn015-local-iot",
     "local-inference-hardware-fit"
   ],
   "30": [
     "doc-ai-context",
     "doc-ai-provider-connectors",
     "doc-ai-executor-implementation",
+    "doc-video-research-index",
     "doc-module-map",
     "doc-node-registry",
     "doc-hardware-telemetry",
-    "doc-project-status"
+    "doc-project-status",
+    "bgn015-local-iot"
   ],
   "31": [
     "doc-project-roadmap"
@@ -303,6 +335,10 @@
   ],
   "320": [
     "doc-node-registry"
+  ],
+  "330s": [
+    "doc-video-research-index",
+    "bgn015-local-iot"
   ],
   "34": [
     "doc-ai-context",
@@ -331,10 +367,16 @@
     "doc-project-roadmap"
   ],
   "38": [
-    "doc-project-status"
+    "doc-video-research-index",
+    "doc-project-status",
+    "bgn015-local-iot"
   ],
   "387c8ddb7a72078825da941758b811b9153c71e8": [
     "doc-ai-development-orchestration"
+  ],
+  "38s": [
+    "doc-video-research-index",
+    "bgn015-local-iot"
   ],
   "39": [
     "doc-video-research-index"
@@ -392,6 +434,7 @@
   "44": [
     "doc-video-research-index",
     "doc-project-status",
+    "bgn015-local-iot",
     "video-yc5sg321g0y"
   ],
   "443": [
@@ -400,7 +443,8 @@
   "45": [
     "doc-ai-context",
     "doc-video-research-index",
-    "doc-project-status"
+    "doc-project-status",
+    "bgn015-local-iot"
   ],
   "46": [
     "doc-project-status"
@@ -586,6 +630,10 @@
     "doc-module-map",
     "doc-node-registry"
   ],
+  "86mpu44pw_m": [
+    "doc-video-research-index",
+    "bgn015-local-iot"
+  ],
   "87": [
     "doc-project-status",
     "doc-project-roadmap"
@@ -642,6 +690,7 @@
     "doc-project-roadmap",
     "doc-vision",
     "ai-gateway-security-boundaries",
+    "bgn015-local-iot",
     "nivus-mobile-battery-relay",
     "local-inference-hardware-fit",
     "ref-multipaz-developer-website",
@@ -653,7 +702,12 @@
     "video-q-yobcyc71a",
     "video-yc5sg321g0y",
     "video-wgqdaqqto90",
-    "video-o6d15v1zy0"
+    "video-o6d15v1zy0",
+    "video-86mpu44pw-m"
+  ],
+  "aba": [
+    "doc-video-research-index",
+    "bgn015-local-iot"
   ],
   "abaixo": [
     "doc-ai-context",
@@ -689,6 +743,9 @@
   "abra": [
     "doc-ai-module-workplan",
     "doc-vision"
+  ],
+  "abrange": [
+    "bgn015-local-iot"
   ],
   "abre": [
     "doc-ai-provider-connectors",
@@ -829,7 +886,11 @@
     "doc-ai-development-orchestration"
   ],
   "acompanhar": [
-    "doc-ai-development-orchestration"
+    "doc-ai-development-orchestration",
+    "bgn015-local-iot"
+  ],
+  "acondicionado": [
+    "video-86mpu44pw-m"
   ],
   "acordados": [
     "doc-ai-module-workplan"
@@ -1056,7 +1117,8 @@
     "doc-hardware-telemetry",
     "doc-project-status",
     "doc-project-roadmap",
-    "doc-vision"
+    "doc-vision",
+    "bgn015-local-iot"
   ],
   "agentes": [
     "doc-ai-context",
@@ -1064,7 +1126,9 @@
     "doc-ai-module-workplan",
     "doc-video-research-index",
     "doc-module-map",
-    "doc-node-registry"
+    "doc-node-registry",
+    "bgn015-local-iot",
+    "video-86mpu44pw-m"
   ],
   "agents": [
     "doc-ai-context",
@@ -1105,6 +1169,9 @@
   ],
   "aguardam": [
     "doc-ai-provider-connectors"
+  ],
+  "aguardando": [
+    "bgn015-local-iot"
   ],
   "ai": [
     "doc-ai-provider-connectors",
@@ -1192,10 +1259,14 @@
     "doc-project-roadmap",
     "doc-vision"
   ],
+  "aire": [
+    "video-86mpu44pw-m"
+  ],
   "ajuda": [
     "doc-hardware-telemetry",
     "doc-project-status",
-    "doc-vision"
+    "doc-vision",
+    "bgn015-local-iot"
   ],
   "ajudam": [
     "doc-hardware-telemetry"
@@ -1243,7 +1314,8 @@
   "alertas": [
     "doc-module-map",
     "doc-hardware-telemetry",
-    "doc-vision"
+    "doc-vision",
+    "bgn015-local-iot"
   ],
   "alias": [
     "doc-ai-provider-connectors"
@@ -1306,6 +1378,9 @@
   "alterna": [
     "doc-module-map"
   ],
+  "alternam": [
+    "bgn015-local-iot"
+  ],
   "alternativa": [
     "ref-multipaz-developer-website"
   ],
@@ -1319,7 +1394,8 @@
     "doc-ai-context",
     "doc-project-status",
     "doc-project-roadmap",
-    "doc-vision"
+    "doc-vision",
+    "bgn015-local-iot"
   ],
   "always": [
     "ai-development-persistent-worker"
@@ -1337,6 +1413,7 @@
     "doc-ai-development-orchestration",
     "doc-video-research-index",
     "doc-vision",
+    "bgn015-local-iot",
     "video-z3wpoywp358"
   ],
   "ambientes": [
@@ -1467,6 +1544,7 @@
     "doc-project-status",
     "doc-project-roadmap",
     "doc-vision",
+    "bgn015-local-iot",
     "ref-multipaz-developer-website"
   ],
   "anthropic": [
@@ -1523,7 +1601,9 @@
     "doc-project-status",
     "doc-project-roadmap",
     "doc-vision",
-    "ref-multipaz-developer-website"
+    "bgn015-local-iot",
+    "ref-multipaz-developer-website",
+    "video-86mpu44pw-m"
   ],
   "aos": [
     "doc-ai-development-orchestration",
@@ -1542,7 +1622,8 @@
     "doc-node-registry",
     "doc-project-status",
     "doc-project-roadmap",
-    "doc-vision"
+    "doc-vision",
+    "bgn015-local-iot"
   ],
   "apache": [
     "doc-ai-development-orchestration"
@@ -1556,6 +1637,11 @@
   ],
   "aparecem": [
     "doc-hardware-telemetry"
+  ],
+  "aparelho": [
+    "doc-video-research-index",
+    "bgn015-local-iot",
+    "video-86mpu44pw-m"
   ],
   "apenas": [
     "doc-ai-provider-connectors",
@@ -1584,13 +1670,15 @@
     "doc-project-roadmap",
     "doc-vision",
     "ai-gateway-security-boundaries",
+    "bgn015-local-iot",
     "local-inference-hardware-fit",
     "ref-multipaz-developer-website",
     "multimodal-assistant-demo",
     "video-o6d15v1zy0"
   ],
   "aplic": [
-    "doc-ai-context"
+    "doc-ai-context",
+    "bgn015-local-iot"
   ],
   "aplica": [
     "doc-ai-context",
@@ -1601,7 +1689,8 @@
     "doc-module-map",
     "doc-hardware-telemetry",
     "doc-project-status",
-    "ref-multipaz-developer-website"
+    "ref-multipaz-developer-website",
+    "video-86mpu44pw-m"
   ],
   "aplicada": [
     "doc-ai-provider-connectors",
@@ -1676,7 +1765,8 @@
     "doc-ai-development-orchestration",
     "doc-ai-executor-implementation",
     "doc-video-research-index",
-    "doc-project-status"
+    "doc-project-status",
+    "bgn015-local-iot"
   ],
   "aprovada": [
     "doc-ai-provider-connectors",
@@ -1721,6 +1811,9 @@
   "aqui": [
     "doc-ai-development-orchestration"
   ],
+  "ar": [
+    "bgn015-local-iot"
+  ],
   "arbitrary": [
     "local-inference-hardware-fit",
     "networked-gpu-versus-task-federation"
@@ -1733,6 +1826,11 @@
   ],
   "architectures": [
     "networked-gpu-versus-task-federation"
+  ],
+  "arduino": [
+    "doc-video-research-index",
+    "bgn015-local-iot",
+    "video-86mpu44pw-m"
   ],
   "are": [
     "local-inference-hardware-fit",
@@ -1777,6 +1875,7 @@
   "arquitetura": [
     "doc-ai-provider-connectors",
     "doc-ai-development-orchestration",
+    "doc-video-research-index",
     "doc-project-status",
     "doc-vision"
   ],
@@ -1833,6 +1932,7 @@
     "doc-project-roadmap",
     "doc-vision",
     "ai-gateway-security-boundaries",
+    "bgn015-local-iot",
     "local-inference-hardware-fit",
     "networked-gpu-versus-task-federation",
     "video-z3wpoywp358",
@@ -1860,7 +1960,10 @@
     "doc-project-roadmap"
   ],
   "assist": [
-    "doc-vision"
+    "doc-video-research-index",
+    "doc-vision",
+    "bgn015-local-iot",
+    "video-86mpu44pw-m"
   ],
   "assistant": [
     "doc-ai-context",
@@ -1870,9 +1973,11 @@
     "doc-project-status",
     "doc-project-roadmap",
     "doc-vision",
+    "bgn015-local-iot",
     "nivus-mobile-battery-relay",
     "multimodal-assistant-demo",
-    "video-wgqdaqqto90"
+    "video-wgqdaqqto90",
+    "video-86mpu44pw-m"
   ],
   "assisted": [
     "multimodal-assistant-demo"
@@ -1936,6 +2041,15 @@
   ],
   "ativas": [
     "doc-ai-executor-implementation"
+  ],
+  "atividade": [
+    "doc-video-research-index",
+    "bgn015-local-iot",
+    "video-86mpu44pw-m"
+  ],
+  "atividades": [
+    "doc-video-research-index",
+    "bgn015-local-iot"
   ],
   "ativo": [
     "doc-ai-provider-connectors",
@@ -2063,7 +2177,8 @@
     "doc-ai-provider-connectors",
     "doc-video-research-index",
     "doc-module-map",
-    "doc-node-registry"
+    "doc-node-registry",
+    "bgn015-local-iot"
   ],
   "ausente": [
     "doc-ai-context",
@@ -2138,7 +2253,8 @@
   ],
   "auto": [
     "local-inference-hardware-fit",
-    "video-o6d15v1zy0"
+    "video-o6d15v1zy0",
+    "video-86mpu44pw-m"
   ],
   "autom": [
     "doc-ai-provider-connectors",
@@ -2158,6 +2274,7 @@
     "doc-project-status",
     "doc-project-roadmap",
     "doc-vision",
+    "bgn015-local-iot",
     "nivus-mobile-battery-relay"
   ],
   "automatically": [
@@ -2172,11 +2289,14 @@
     "doc-vision"
   ],
   "automation": [
+    "doc-video-research-index",
+    "bgn015-local-iot",
     "nivus-mobile-battery-relay",
     "multimodal-assistant-demo",
     "video-z3wpoywp358",
     "video-gq3bewdjeos",
-    "video-wgqdaqqto90"
+    "video-wgqdaqqto90",
+    "video-86mpu44pw-m"
   ],
   "automatizar": [
     "doc-vision"
@@ -2184,7 +2304,12 @@
   "autor": [
     "doc-ai-context",
     "doc-ai-workflow",
-    "doc-video-research-index"
+    "doc-video-research-index",
+    "bgn015-local-iot",
+    "video-86mpu44pw-m"
+  ],
+  "autores": [
+    "bgn015-local-iot"
   ],
   "autoria": [
     "doc-ai-development-orchestration"
@@ -2235,13 +2360,21 @@
     "doc-ai-development-orchestration"
   ],
   "avaliar": [
-    "doc-project-roadmap"
+    "doc-video-research-index",
+    "doc-project-roadmap",
+    "bgn015-local-iot"
   ],
   "avan": [
     "doc-project-roadmap"
   ],
   "avatar": [
     "multimodal-assistant-demo"
+  ],
+  "aviso": [
+    "bgn015-local-iot"
+  ],
+  "avisos": [
+    "bgn015-local-iot"
   ],
   "b": [
     "doc-ai-provider-connectors",
@@ -2430,6 +2563,13 @@
   "best_practices": [
     "doc-vision"
   ],
+  "bgn": [
+    "doc-video-research-index",
+    "video-86mpu44pw-m"
+  ],
+  "bgn015": [
+    "doc-video-research-index"
+  ],
   "biblioteca": [
     "doc-ai-context",
     "doc-ai-provider-connectors",
@@ -2533,8 +2673,11 @@
   ],
   "borda": [
     "doc-ai-development-orchestration",
+    "doc-video-research-index",
     "doc-module-map",
-    "doc-project-roadmap"
+    "doc-project-roadmap",
+    "bgn015-local-iot",
+    "video-86mpu44pw-m"
   ],
   "bordas": [
     "doc-node-registry"
@@ -2590,6 +2733,9 @@
   "breaking": [
     "doc-ai-provider-connectors"
   ],
+  "bricogeek": [
+    "doc-video-research-index"
+  ],
   "bridge": [
     "doc-vision"
   ],
@@ -2637,6 +2783,10 @@
   "builds": [
     "doc-ai-development-orchestration"
   ],
+  "bus": [
+    "doc-video-research-index",
+    "bgn015-local-iot"
+  ],
   "busca": [
     "doc-ai-workflow",
     "doc-video-research-index",
@@ -2675,11 +2825,16 @@
     "doc-project-status",
     "doc-project-roadmap",
     "doc-vision",
+    "bgn015-local-iot",
     "ref-multipaz-developer-website",
-    "video-z3wpoywp358"
+    "video-z3wpoywp358",
+    "video-86mpu44pw-m"
   ],
   "c0de53e": [
     "doc-project-status"
+  ],
+  "c3": [
+    "bgn015-local-iot"
   ],
   "cabe": [
     "doc-node-registry"
@@ -2793,7 +2948,8 @@
     "doc-ai-provider-connectors",
     "doc-node-registry",
     "doc-hardware-telemetry",
-    "doc-project-status"
+    "doc-project-status",
+    "bgn015-local-iot"
   ],
   "can": [
     "doc-node-registry",
@@ -2844,6 +3000,9 @@
     "doc-node-registry",
     "doc-project-roadmap"
   ],
+  "cap": [
+    "doc-video-research-index"
+  ],
   "capabilities": [
     "doc-node-registry",
     "ai-development-persistent-worker"
@@ -2872,7 +3031,8 @@
     "networked-gpu-versus-task-federation"
   ],
   "capaz": [
-    "doc-vision"
+    "doc-vision",
+    "bgn015-local-iot"
   ],
   "caption": [
     "networked-gpu-versus-task-federation",
@@ -2882,6 +3042,9 @@
   "captions": [
     "local-inference-hardware-fit",
     "video-o6d15v1zy0"
+  ],
+  "captura": [
+    "bgn015-local-iot"
   ],
   "caracteres": [
     "ref-multipaz-developer-website"
@@ -3059,7 +3222,8 @@
   ],
   "check": [
     "doc-project-roadmap",
-    "video-o6d15v1zy0"
+    "video-o6d15v1zy0",
+    "video-86mpu44pw-m"
   ],
   "checked": [
     "ai-gateway-security-boundaries"
@@ -3205,10 +3369,14 @@
     "doc-vision"
   ],
   "classificar": [
-    "doc-project-roadmap"
+    "doc-project-roadmap",
+    "bgn015-local-iot"
   ],
   "classification": [
     "video-yc5sg321g0y"
+  ],
+  "claude": [
+    "bgn015-local-iot"
   ],
   "cli": [
     "doc-ai-development-orchestration",
@@ -3229,6 +3397,18 @@
     "doc-hardware-telemetry",
     "doc-vision"
   ],
+  "climate": [
+    "bgn015-local-iot",
+    "video-86mpu44pw-m"
+  ],
+  "climate_ir": [
+    "bgn015-local-iot"
+  ],
+  "climatiza": [
+    "doc-video-research-index",
+    "bgn015-local-iot",
+    "video-86mpu44pw-m"
+  ],
   "clipes": [
     "doc-project-roadmap",
     "doc-vision"
@@ -3240,7 +3420,9 @@
   "cloud": [
     "doc-ai-provider-connectors",
     "doc-ai-development-orchestration",
-    "doc-project-status"
+    "doc-video-research-index",
+    "doc-project-status",
+    "bgn015-local-iot"
   ],
   "cloudflare": [
     "doc-project-status"
@@ -3274,6 +3456,7 @@
   ],
   "code": [
     "doc-node-registry",
+    "bgn015-local-iot",
     "ai-development-persistent-worker",
     "video-z3wpoywp358"
   ],
@@ -3333,19 +3516,23 @@
     "doc-project-roadmap",
     "doc-vision",
     "ai-gateway-security-boundaries",
+    "bgn015-local-iot",
     "nivus-mobile-battery-relay",
     "local-inference-hardware-fit",
     "ref-multipaz-developer-website",
     "ai-development-persistent-worker",
     "video-q-yobcyc71a",
     "video-z3wpoywp358",
-    "video-gq3bewdjeos"
+    "video-gq3bewdjeos",
+    "video-86mpu44pw-m"
   ],
   "comando": [
     "doc-ai-development-orchestration",
+    "doc-video-research-index",
     "doc-module-map",
     "doc-node-registry",
-    "doc-project-status"
+    "doc-project-status",
+    "bgn015-local-iot"
   ],
   "comandos": [
     "doc-ai-context",
@@ -3355,7 +3542,8 @@
     "doc-node-registry",
     "doc-project-status",
     "doc-project-roadmap",
-    "doc-vision"
+    "doc-vision",
+    "bgn015-local-iot"
   ],
   "combina": [
     "doc-ai-workflow",
@@ -3380,8 +3568,11 @@
   "come": [
     "doc-ai-provider-connectors",
     "doc-ai-module-workplan",
+    "doc-video-research-index",
     "doc-project-roadmap",
-    "doc-vision"
+    "doc-vision",
+    "bgn015-local-iot",
+    "video-86mpu44pw-m"
   ],
   "coment": [
     "doc-ai-development-orchestration",
@@ -3442,6 +3633,7 @@
     "doc-project-status",
     "doc-project-roadmap",
     "doc-vision",
+    "bgn015-local-iot",
     "ref-multipaz-developer-website"
   ],
   "compactou": [
@@ -3503,7 +3695,8 @@
     "doc-ai-workflow",
     "doc-ai-development-orchestration",
     "doc-video-research-index",
-    "doc-vision"
+    "doc-vision",
+    "bgn015-local-iot"
   ],
   "compatibilidade": [
     "doc-ai-context",
@@ -3513,7 +3706,8 @@
     "doc-node-registry",
     "doc-project-status",
     "doc-project-roadmap",
-    "doc-vision"
+    "doc-vision",
+    "bgn015-local-iot"
   ],
   "compatibility": [
     "local-inference-hardware-fit",
@@ -3562,6 +3756,7 @@
   ],
   "components": [
     "doc-hardware-telemetry",
+    "bgn015-local-iot",
     "video-q-yobcyc71a"
   ],
   "comportamento": [
@@ -3629,7 +3824,11 @@
     "doc-vision"
   ],
   "comunica": [
-    "doc-project-status"
+    "doc-project-status",
+    "bgn015-local-iot"
+  ],
+  "con": [
+    "video-86mpu44pw-m"
   ],
   "concede": [
     "doc-ai-development-orchestration",
@@ -3649,7 +3848,8 @@
     "doc-ai-provider-connectors",
     "doc-node-registry",
     "doc-project-status",
-    "doc-project-roadmap"
+    "doc-project-roadmap",
+    "bgn015-local-iot"
   ],
   "concluir": [
     "doc-ai-provider-connectors",
@@ -3672,7 +3872,8 @@
   ],
   "condicionado": [
     "doc-project-status",
-    "doc-project-roadmap"
+    "doc-project-roadmap",
+    "bgn015-local-iot"
   ],
   "conecta": [
     "doc-project-status",
@@ -3742,6 +3943,7 @@
     "doc-video-research-index",
     "doc-node-registry",
     "doc-project-roadmap",
+    "bgn015-local-iot",
     "ref-multipaz-developer-website"
   ],
   "confiar": [
@@ -3812,11 +4014,13 @@
     "doc-ai-provider-connectors",
     "doc-ai-development-orchestration",
     "doc-ai-executor-implementation",
+    "doc-video-research-index",
     "doc-node-registry",
     "doc-hardware-telemetry",
     "doc-project-status",
     "doc-project-roadmap",
     "doc-vision",
+    "bgn015-local-iot",
     "nivus-mobile-battery-relay"
   ],
   "confirmada": [
@@ -3829,7 +4033,9 @@
     "doc-ai-development-orchestration",
     "doc-video-research-index",
     "doc-project-status",
-    "doc-project-roadmap"
+    "doc-project-roadmap",
+    "bgn015-local-iot",
+    "video-86mpu44pw-m"
   ],
   "confirmados": [
     "doc-video-research-index"
@@ -4011,7 +4217,8 @@
     "doc-node-registry"
   ],
   "consumir": [
-    "doc-ai-provider-connectors"
+    "doc-ai-provider-connectors",
+    "bgn015-local-iot"
   ],
   "consumo": [
     "doc-ai-development-orchestration",
@@ -4176,7 +4383,8 @@
     "doc-module-map",
     "doc-hardware-telemetry",
     "doc-project-status",
-    "doc-vision"
+    "doc-vision",
+    "bgn015-local-iot"
   ],
   "controlar": [
     "doc-node-registry"
@@ -4185,7 +4393,8 @@
     "doc-ai-provider-connectors",
     "doc-video-research-index",
     "doc-project-roadmap",
-    "doc-vision"
+    "doc-vision",
+    "bgn015-local-iot"
   ],
   "controles": [
     "doc-project-roadmap",
@@ -4208,6 +4417,11 @@
   ],
   "converter": [
     "doc-ai-development-orchestration"
+  ],
+  "coop": [
+    "doc-video-research-index",
+    "bgn015-local-iot",
+    "video-86mpu44pw-m"
   ],
   "coordena": [
     "doc-project-status"
@@ -4412,7 +4626,8 @@
     "doc-node-registry"
   ],
   "criptografia": [
-    "doc-vision"
+    "doc-vision",
+    "bgn015-local-iot"
   ],
   "crit": [
     "doc-ai-context",
@@ -4428,7 +4643,8 @@
   ],
   "cross": [
     "ai-development-persistent-worker",
-    "video-o6d15v1zy0"
+    "video-o6d15v1zy0",
+    "video-86mpu44pw-m"
   ],
   "cryptography": [
     "doc-ai-provider-connectors"
@@ -4478,6 +4694,10 @@
   "cycles": [
     "video-q-yobcyc71a"
   ],
+  "cz": [
+    "bgn015-local-iot",
+    "video-86mpu44pw-m"
+  ],
   "d": [
     "doc-ai-provider-connectors",
     "doc-ai-development-orchestration",
@@ -4500,7 +4720,9 @@
     "doc-project-status",
     "doc-project-roadmap",
     "doc-vision",
-    "ref-multipaz-developer-website"
+    "bgn015-local-iot",
+    "ref-multipaz-developer-website",
+    "video-86mpu44pw-m"
   ],
   "dac6146": [
     "doc-project-status"
@@ -4583,9 +4805,11 @@
     "doc-project-status",
     "doc-project-roadmap",
     "doc-vision",
+    "bgn015-local-iot",
     "nivus-mobile-battery-relay",
     "ref-multipaz-developer-website",
-    "video-o6d15v1zy0"
+    "video-o6d15v1zy0",
+    "video-86mpu44pw-m"
   ],
   "debug": [
     "doc-ai-development-orchestration"
@@ -4779,6 +5003,9 @@
   "dependencies": [
     "doc-module-map"
   ],
+  "dependente": [
+    "bgn015-local-iot"
+  ],
   "dependentes": [
     "doc-project-status"
   ],
@@ -4821,6 +5048,7 @@
     "doc-project-status",
     "doc-project-roadmap",
     "doc-vision",
+    "bgn015-local-iot",
     "ref-multipaz-developer-website"
   ],
   "deriva": [
@@ -4894,7 +5122,8 @@
     "ref-multipaz-developer-website"
   ],
   "descrevem": [
-    "doc-video-research-index"
+    "doc-video-research-index",
+    "bgn015-local-iot"
   ],
   "descri": [
     "doc-ai-development-orchestration",
@@ -4951,7 +5180,8 @@
     "doc-ai-executor-implementation",
     "doc-ai-module-workplan",
     "doc-module-map",
-    "doc-project-status"
+    "doc-project-status",
+    "bgn015-local-iot"
   ],
   "design": [
     "ai-gateway-security-boundaries"
@@ -5027,6 +5257,8 @@
     "doc-node-registry"
   ],
   "details": [
+    "doc-video-research-index",
+    "bgn015-local-iot",
     "video-wgqdaqqto90",
     "video-o6d15v1zy0"
   ],
@@ -5036,13 +5268,18 @@
     "doc-project-roadmap"
   ],
   "detec": [
-    "doc-vision"
+    "doc-video-research-index",
+    "doc-vision",
+    "bgn015-local-iot"
   ],
   "detect": [
     "doc-hardware-telemetry"
   ],
   "detecta": [
     "doc-ai-executor-implementation"
+  ],
+  "detectar": [
+    "bgn015-local-iot"
   ],
   "detectores": [
     "doc-vision"
@@ -5144,6 +5381,7 @@
   "diferente": [
     "doc-ai-module-workplan",
     "doc-project-status",
+    "bgn015-local-iot",
     "ref-multipaz-developer-website"
   ],
   "diferentes": [
@@ -5270,6 +5508,7 @@
   "dispositivos": [
     "doc-ai-context",
     "doc-ai-executor-implementation",
+    "doc-video-research-index",
     "doc-node-registry",
     "doc-project-status",
     "doc-project-roadmap",
@@ -5282,6 +5521,9 @@
     "doc-video-research-index",
     "doc-module-map"
   ],
+  "distinguir": [
+    "doc-video-research-index"
+  ],
   "distinguish": [
     "local-inference-hardware-fit"
   ],
@@ -5293,7 +5535,8 @@
   ],
   "distintos": [
     "doc-ai-executor-implementation",
-    "doc-project-status"
+    "doc-project-status",
+    "bgn015-local-iot"
   ],
   "distribu": [
     "doc-ai-context",
@@ -5366,11 +5609,13 @@
     "doc-project-roadmap",
     "doc-vision",
     "ai-gateway-security-boundaries",
+    "bgn015-local-iot",
     "nivus-mobile-battery-relay",
     "local-inference-hardware-fit",
     "ref-multipaz-developer-website",
     "ai-development-persistent-worker",
-    "video-o6d15v1zy0"
+    "video-o6d15v1zy0",
+    "video-86mpu44pw-m"
   ],
   "docker": [
     "doc-ai-provider-connectors",
@@ -5392,6 +5637,7 @@
     "doc-project-status",
     "doc-vision",
     "ai-gateway-security-boundaries",
+    "bgn015-local-iot",
     "nivus-mobile-battery-relay",
     "local-inference-hardware-fit",
     "ref-multipaz-developer-website",
@@ -5409,7 +5655,9 @@
     "doc-project-status",
     "doc-project-roadmap",
     "doc-vision",
-    "ref-multipaz-developer-website"
+    "bgn015-local-iot",
+    "ref-multipaz-developer-website",
+    "video-86mpu44pw-m"
   ],
   "documentada": [
     "doc-project-roadmap"
@@ -5483,7 +5731,8 @@
     "doc-module-map",
     "doc-project-status",
     "doc-project-roadmap",
-    "doc-vision"
+    "doc-vision",
+    "bgn015-local-iot"
   ],
   "dos": [
     "doc-ai-development-orchestration",
@@ -5496,6 +5745,11 @@
     "doc-project-roadmap",
     "doc-vision",
     "ref-multipaz-developer-website"
+  ],
+  "dot": [
+    "doc-video-research-index",
+    "bgn015-local-iot",
+    "video-86mpu44pw-m"
   ],
   "draft": [
     "doc-ai-context",
@@ -5522,7 +5776,8 @@
     "doc-ai-module-workplan",
     "doc-node-registry",
     "doc-project-status",
-    "doc-vision"
+    "doc-vision",
+    "bgn015-local-iot"
   ],
   "duplica": [
     "doc-ai-provider-connectors",
@@ -5562,7 +5817,8 @@
     "doc-ai-development-orchestration",
     "doc-hardware-telemetry",
     "doc-project-roadmap",
-    "doc-vision"
+    "doc-vision",
+    "bgn015-local-iot"
   ],
   "duration": [
     "ai-gateway-security-boundaries"
@@ -5584,13 +5840,20 @@
     "doc-project-status",
     "doc-project-roadmap",
     "doc-vision",
+    "bgn015-local-iot",
     "nivus-mobile-battery-relay",
     "ref-multipaz-developer-website",
     "video-z3wpoywp358",
-    "video-gq3bewdjeos"
+    "video-gq3bewdjeos",
+    "video-86mpu44pw-m"
   ],
   "each": [
     "ai-gateway-security-boundaries"
+  ],
+  "echo": [
+    "doc-video-research-index",
+    "bgn015-local-iot",
+    "video-86mpu44pw-m"
   ],
   "econ": [
     "doc-ai-context"
@@ -5600,7 +5863,8 @@
     "doc-module-map",
     "doc-node-registry",
     "doc-project-status",
-    "ai-development-persistent-worker"
+    "ai-development-persistent-worker",
+    "video-86mpu44pw-m"
   ],
   "edi": [
     "doc-ai-context",
@@ -5662,6 +5926,7 @@
     "doc-project-status",
     "doc-project-roadmap",
     "doc-vision",
+    "bgn015-local-iot",
     "nivus-mobile-battery-relay",
     "ref-multipaz-developer-website",
     "video-o6d15v1zy0"
@@ -5774,7 +6039,8 @@
     "doc-node-registry",
     "doc-project-status",
     "doc-project-roadmap",
-    "doc-vision"
+    "doc-vision",
+    "bgn015-local-iot"
   ],
   "enfileirar": [
     "doc-ai-executor-implementation"
@@ -5782,12 +6048,18 @@
   "engine": [
     "doc-vision"
   ],
+  "engineer": [
+    "doc-video-research-index",
+    "bgn015-local-iot",
+    "video-86mpu44pw-m"
+  ],
   "enquanto": [
     "doc-ai-context",
     "doc-ai-development-orchestration",
     "doc-ai-executor-implementation",
     "doc-ai-module-workplan",
-    "doc-hardware-telemetry"
+    "doc-hardware-telemetry",
+    "bgn015-local-iot"
   ],
   "enroll": [
     "doc-node-registry"
@@ -5807,7 +6079,10 @@
     "doc-hardware-telemetry"
   ],
   "entidade": [
-    "nivus-mobile-battery-relay"
+    "doc-video-research-index",
+    "bgn015-local-iot",
+    "nivus-mobile-battery-relay",
+    "video-86mpu44pw-m"
   ],
   "entidades": [
     "doc-project-status",
@@ -5887,6 +6162,7 @@
   "enviado": [
     "doc-ai-executor-implementation",
     "doc-video-research-index",
+    "bgn015-local-iot",
     "ref-multipaz-developer-website"
   ],
   "enviados": [
@@ -5898,6 +6174,7 @@
     "doc-node-registry",
     "doc-project-status",
     "doc-project-roadmap",
+    "bgn015-local-iot",
     "nivus-mobile-battery-relay"
   ],
   "envie": [
@@ -5913,12 +6190,21 @@
   "ephemeral": [
     "ai-development-persistent-worker"
   ],
+  "epis": [
+    "doc-video-research-index",
+    "bgn015-local-iot",
+    "video-86mpu44pw-m"
+  ],
   "epoch": [
     "doc-node-registry"
   ],
   "equipamento": [
     "doc-project-status",
-    "doc-vision"
+    "doc-vision",
+    "bgn015-local-iot"
+  ],
+  "equipamentos": [
+    "bgn015-local-iot"
   ],
   "equivale": [
     "doc-ai-provider-connectors"
@@ -6005,6 +6291,11 @@
   "escrito": [
     "doc-ai-development-orchestration"
   ],
+  "esp32": [
+    "doc-video-research-index",
+    "bgn015-local-iot",
+    "video-86mpu44pw-m"
+  ],
   "espa": [
     "doc-node-registry",
     "doc-project-roadmap",
@@ -6040,6 +6331,11 @@
   "espera": [
     "doc-ai-workflow",
     "doc-project-status"
+  ],
+  "esphome": [
+    "doc-video-research-index",
+    "bgn015-local-iot",
+    "video-86mpu44pw-m"
   ],
   "esquema": [
     "doc-ai-workflow",
@@ -6078,7 +6374,8 @@
     "doc-ai-module-workplan",
     "doc-hardware-telemetry",
     "doc-project-roadmap",
-    "doc-vision"
+    "doc-vision",
+    "bgn015-local-iot"
   ],
   "est": [
     "doc-ai-context",
@@ -6102,7 +6399,8 @@
     "doc-node-registry",
     "doc-hardware-telemetry",
     "doc-project-status",
-    "doc-vision"
+    "doc-vision",
+    "bgn015-local-iot"
   ],
   "estabelece": [
     "doc-node-registry"
@@ -6130,12 +6428,16 @@
     "doc-project-status",
     "doc-project-roadmap",
     "doc-vision",
-    "nivus-mobile-battery-relay"
+    "bgn015-local-iot",
+    "nivus-mobile-battery-relay",
+    "video-86mpu44pw-m"
   ],
   "estados": [
     "doc-ai-module-workplan",
+    "doc-video-research-index",
     "doc-node-registry",
-    "doc-project-roadmap"
+    "doc-project-roadmap",
+    "bgn015-local-iot"
   ],
   "estamos": [
     "doc-project-roadmap"
@@ -6240,11 +6542,15 @@
   "evento": [
     "doc-ai-executor-implementation",
     "doc-ai-module-workplan",
-    "doc-vision"
+    "doc-vision",
+    "bgn015-local-iot"
   ],
   "eventos": [
+    "doc-video-research-index",
     "doc-project-roadmap",
-    "doc-vision"
+    "doc-vision",
+    "bgn015-local-iot",
+    "video-86mpu44pw-m"
   ],
   "every": [
     "doc-video-research-index",
@@ -6339,7 +6645,8 @@
     "doc-node-registry",
     "doc-project-status",
     "doc-project-roadmap",
-    "doc-vision"
+    "doc-vision",
+    "bgn015-local-iot"
   ],
   "execut": [
     "doc-module-map",
@@ -6400,6 +6707,7 @@
     "doc-module-map",
     "doc-project-status",
     "doc-project-roadmap",
+    "bgn015-local-iot",
     "ai-development-persistent-worker"
   ],
   "executorledger": [
@@ -6408,7 +6716,8 @@
   "exemplo": [
     "doc-ai-development-orchestration",
     "doc-ai-module-workplan",
-    "doc-vision"
+    "doc-vision",
+    "bgn015-local-iot"
   ],
   "exemplos": [
     "doc-node-registry"
@@ -6515,7 +6824,8 @@
     "doc-project-status",
     "doc-project-roadmap",
     "doc-vision",
-    "ref-multipaz-developer-website"
+    "ref-multipaz-developer-website",
+    "video-86mpu44pw-m"
   ],
   "explain": [
     "local-inference-hardware-fit"
@@ -6585,12 +6895,16 @@
     "doc-hardware-telemetry",
     "doc-project-status"
   ],
+  "express": [
+    "bgn015-local-iot"
+  ],
   "ext4": [
     "doc-project-status",
     "doc-project-roadmap"
   ],
   "extens": [
-    "doc-vision"
+    "doc-vision",
+    "bgn015-local-iot"
   ],
   "extensions": [
     "doc-ai-development-orchestration"
@@ -6656,6 +6970,7 @@
     "doc-project-status",
     "doc-project-roadmap",
     "doc-vision",
+    "bgn015-local-iot",
     "nivus-mobile-battery-relay"
   ],
   "f896de8": [
@@ -6668,7 +6983,8 @@
   ],
   "fabricante": [
     "doc-project-roadmap",
-    "doc-vision"
+    "doc-vision",
+    "bgn015-local-iot"
   ],
   "face": [
     "doc-vision"
@@ -6732,7 +7048,8 @@
     "doc-ai-executor-implementation",
     "doc-ai-module-workplan",
     "doc-module-map",
-    "doc-project-status"
+    "doc-project-status",
+    "bgn015-local-iot"
   ],
   "fallback": [
     "doc-ai-context",
@@ -6752,7 +7069,8 @@
     "doc-project-status"
   ],
   "falsos": [
-    "doc-vision"
+    "doc-vision",
+    "bgn015-local-iot"
   ],
   "falta": [
     "doc-ai-context",
@@ -6785,10 +7103,12 @@
     "doc-module-map",
     "doc-project-status",
     "doc-project-roadmap",
-    "doc-vision"
+    "doc-vision",
+    "bgn015-local-iot"
   ],
   "fases": [
     "doc-ai-context",
+    "doc-video-research-index",
     "doc-project-status",
     "doc-project-roadmap",
     "doc-vision"
@@ -6824,7 +7144,8 @@
   ],
   "fazer": [
     "doc-ai-development-orchestration",
-    "doc-project-status"
+    "doc-project-status",
+    "bgn015-local-iot"
   ],
   "feat": [
     "doc-project-status"
@@ -6926,7 +7247,8 @@
     "doc-ai-provider-connectors"
   ],
   "filtro": [
-    "doc-project-status"
+    "doc-project-status",
+    "bgn015-local-iot"
   ],
   "filtros": [
     "doc-project-status"
@@ -6945,6 +7267,9 @@
   ],
   "fingerprint": [
     "doc-node-registry"
+  ],
+  "fio": [
+    "bgn015-local-iot"
   ],
   "firewall": [
     "doc-vision"
@@ -6993,6 +7318,7 @@
     "doc-project-status",
     "doc-project-roadmap",
     "doc-vision",
+    "bgn015-local-iot",
     "ref-multipaz-developer-website"
   ],
   "fluxos": [
@@ -7066,7 +7392,8 @@
     "doc-video-research-index",
     "doc-node-registry",
     "doc-project-status",
-    "doc-project-roadmap"
+    "doc-project-roadmap",
+    "bgn015-local-iot"
   ],
   "forem": [
     "doc-ai-development-orchestration"
@@ -7246,6 +7573,9 @@
     "doc-ai-provider-connectors",
     "doc-vision"
   ],
+  "galinheiro": [
+    "doc-video-research-index"
+  ],
   "garante": [
     "doc-ai-provider-connectors",
     "doc-ai-development-orchestration"
@@ -7334,9 +7664,11 @@
   ],
   "gera": [
     "doc-ai-workflow",
+    "doc-video-research-index",
     "doc-project-status",
     "doc-project-roadmap",
-    "doc-vision"
+    "doc-vision",
+    "bgn015-local-iot"
   ],
   "gerada": [
     "doc-ai-executor-implementation",
@@ -7400,6 +7732,9 @@
   "gib": [
     "doc-ai-development-orchestration"
   ],
+  "giga": [
+    "bgn015-local-iot"
+  ],
   "git": [
     "doc-project-status"
   ],
@@ -7417,6 +7752,7 @@
     "doc-project-status",
     "doc-project-roadmap",
     "ai-gateway-security-boundaries",
+    "bgn015-local-iot",
     "local-inference-hardware-fit",
     "ref-multipaz-developer-website",
     "ai-development-persistent-worker",
@@ -7615,6 +7951,16 @@
   "habilite": [
     "doc-ai-provider-connectors"
   ],
+  "hackaday": [
+    "doc-video-research-index",
+    "bgn015-local-iot"
+  ],
+  "hackeado": [
+    "video-86mpu44pw-m"
+  ],
+  "han": [
+    "video-86mpu44pw-m"
+  ],
   "handles": [
     "ai-development-persistent-worker"
   ],
@@ -7730,13 +8076,16 @@
   ],
   "home": [
     "doc-ai-context",
+    "doc-video-research-index",
     "doc-module-map",
     "doc-project-status",
     "doc-project-roadmap",
     "doc-vision",
+    "bgn015-local-iot",
     "nivus-mobile-battery-relay",
     "multimodal-assistant-demo",
-    "video-wgqdaqqto90"
+    "video-wgqdaqqto90",
+    "video-86mpu44pw-m"
   ],
   "homologa": [
     "doc-ai-development-orchestration",
@@ -7746,7 +8095,8 @@
     "doc-ai-provider-connectors",
     "doc-module-map",
     "doc-node-registry",
-    "doc-hardware-telemetry"
+    "doc-hardware-telemetry",
+    "bgn015-local-iot"
   ],
   "hora": [
     "doc-ai-context",
@@ -7842,6 +8192,8 @@
   ],
   "how": [
     "doc-ai-development-orchestration",
+    "doc-video-research-index",
+    "bgn015-local-iot",
     "ai-development-persistent-worker"
   ],
   "html": [
@@ -7857,6 +8209,7 @@
     "doc-module-map",
     "doc-node-registry",
     "doc-project-status",
+    "bgn015-local-iot",
     "nivus-mobile-battery-relay",
     "ref-multipaz-developer-website"
   ],
@@ -7873,6 +8226,7 @@
     "doc-project-roadmap",
     "doc-vision",
     "ai-gateway-security-boundaries",
+    "bgn015-local-iot",
     "local-inference-hardware-fit",
     "ref-multipaz-developer-website",
     "ai-development-persistent-worker"
@@ -7883,6 +8237,14 @@
   "hub": [
     "doc-project-roadmap",
     "doc-vision"
+  ],
+  "hugo": [
+    "doc-video-research-index",
+    "bgn015-local-iot"
+  ],
+  "hugojm": [
+    "doc-video-research-index",
+    "bgn015-local-iot"
   ],
   "human": [
     "doc-ai-development-orchestration",
@@ -7905,6 +8267,10 @@
   ],
   "humano": [
     "doc-ai-development-orchestration"
+  ],
+  "hvac": [
+    "bgn015-local-iot",
+    "video-86mpu44pw-m"
   ],
   "hwinfo": [
     "doc-hardware-telemetry"
@@ -7954,6 +8320,7 @@
   "ideia": [
     "doc-ai-context",
     "doc-vision",
+    "bgn015-local-iot",
     "ref-multipaz-developer-website"
   ],
   "idempot": [
@@ -7992,7 +8359,8 @@
   "identifica": [
     "doc-video-research-index",
     "doc-hardware-telemetry",
-    "doc-project-roadmap"
+    "doc-project-roadmap",
+    "bgn015-local-iot"
   ],
   "identificada": [
     "nivus-mobile-battery-relay"
@@ -8047,7 +8415,8 @@
     "doc-node-registry"
   ],
   "imagem": [
-    "doc-vision"
+    "doc-vision",
+    "bgn015-local-iot"
   ],
   "imagens": [
     "doc-ai-workflow",
@@ -8265,6 +8634,10 @@
     "doc-video-research-index",
     "doc-project-status"
   ],
+  "indicador": [
+    "doc-video-research-index",
+    "bgn015-local-iot"
+  ],
   "indique": [
     "doc-ai-context"
   ],
@@ -8274,11 +8647,13 @@
   "indispon": [
     "doc-ai-context",
     "doc-ai-module-workplan",
+    "doc-video-research-index",
     "doc-module-map",
     "doc-node-registry",
     "doc-hardware-telemetry",
     "doc-project-status",
-    "doc-vision"
+    "doc-vision",
+    "bgn015-local-iot"
   ],
   "induzido": [
     "doc-project-status"
@@ -8350,6 +8725,10 @@
   ],
   "infraestrutura": [
     "doc-ai-executor-implementation"
+  ],
+  "infravermelho": [
+    "bgn015-local-iot",
+    "video-86mpu44pw-m"
   ],
   "ingerir": [
     "doc-project-roadmap"
@@ -8510,7 +8889,8 @@
     "doc-node-registry",
     "doc-project-status",
     "doc-project-roadmap",
-    "doc-vision"
+    "doc-vision",
+    "bgn015-local-iot"
   ],
   "integrada": [
     "doc-ai-context",
@@ -8571,7 +8951,8 @@
     "video-wgqdaqqto90"
   ],
   "integrations": [
-    "doc-vision"
+    "doc-vision",
+    "bgn015-local-iot"
   ],
   "integre": [
     "doc-project-roadmap"
@@ -8686,7 +9067,8 @@
     "doc-ai-provider-connectors"
   ],
   "interpreta": [
-    "doc-vision"
+    "doc-vision",
+    "bgn015-local-iot"
   ],
   "interpretar": [
     "doc-ai-module-workplan",
@@ -8750,14 +9132,22 @@
     "doc-ai-development-orchestration"
   ],
   "io": [
-    "doc-vision"
+    "doc-video-research-index",
+    "doc-vision",
+    "bgn015-local-iot"
   ],
   "iot": [
-    "doc-vision"
+    "doc-video-research-index",
+    "doc-vision",
+    "bgn015-local-iot",
+    "video-86mpu44pw-m"
   ],
   "ip": [
     "doc-node-registry",
     "ref-multipaz-developer-website"
+  ],
+  "ir": [
+    "bgn015-local-iot"
   ],
   "irrestrito": [
     "doc-vision"
@@ -8846,6 +9236,7 @@
   "it": [
     "doc-video-research-index",
     "ai-gateway-security-boundaries",
+    "bgn015-local-iot",
     "local-inference-hardware-fit",
     "multimodal-assistant-demo",
     "networked-gpu-versus-task-federation",
@@ -8875,8 +9266,16 @@
     "doc-project-roadmap",
     "doc-vision"
   ],
+  "jamro": [
+    "doc-video-research-index",
+    "bgn015-local-iot"
+  ],
   "javascript": [
     "doc-project-status"
+  ],
+  "jim": [
+    "doc-video-research-index",
+    "bgn015-local-iot"
   ],
   "jira": [
     "doc-ai-context",
@@ -9009,7 +9408,8 @@
   "lat": [
     "doc-ai-development-orchestration",
     "doc-project-roadmap",
-    "doc-vision"
+    "doc-vision",
+    "bgn015-local-iot"
   ],
   "latency": [
     "local-inference-hardware-fit",
@@ -9061,7 +9461,8 @@
     "doc-module-map"
   ],
   "legendas": [
-    "doc-video-research-index"
+    "doc-video-research-index",
+    "bgn015-local-iot"
   ],
   "leia": [
     "doc-ai-context",
@@ -9072,13 +9473,16 @@
     "doc-ai-development-orchestration",
     "doc-ai-executor-implementation",
     "doc-ai-module-workplan",
+    "doc-video-research-index",
     "doc-module-map",
     "doc-node-registry",
     "doc-hardware-telemetry",
     "doc-project-status",
     "doc-project-roadmap",
     "doc-vision",
-    "nivus-mobile-battery-relay"
+    "bgn015-local-iot",
+    "nivus-mobile-battery-relay",
+    "video-86mpu44pw-m"
   ],
   "leituras": [
     "doc-module-map",
@@ -9090,7 +9494,8 @@
     "doc-ai-context",
     "doc-ai-executor-implementation",
     "doc-hardware-telemetry",
-    "doc-project-roadmap"
+    "doc-project-roadmap",
+    "bgn015-local-iot"
   ],
   "let": [
     "ai-development-persistent-worker"
@@ -9242,6 +9647,7 @@
     "doc-project-status",
     "doc-project-roadmap",
     "doc-vision",
+    "bgn015-local-iot",
     "nivus-mobile-battery-relay",
     "ref-multipaz-developer-website"
   ],
@@ -9389,12 +9795,14 @@
     "doc-project-roadmap",
     "doc-vision",
     "ai-gateway-security-boundaries",
+    "bgn015-local-iot",
     "local-inference-hardware-fit",
     "ref-multipaz-developer-website",
     "video-rpgjhrunbxo",
     "video-cfdoXn6yvE4",
     "video-vqxbftjq0m4",
-    "video-o6d15v1zy0"
+    "video-o6d15v1zy0",
+    "video-86mpu44pw-m"
   ],
   "locally": [
     "local-inference-hardware-fit"
@@ -9403,7 +9811,8 @@
     "doc-ai-workflow",
     "doc-video-research-index",
     "doc-project-status",
-    "doc-vision"
+    "doc-vision",
+    "bgn015-local-iot"
   ],
   "log": [
     "doc-ai-provider-connectors",
@@ -9578,7 +9987,8 @@
     "doc-ai-executor-implementation",
     "doc-project-status",
     "doc-project-roadmap",
-    "doc-vision"
+    "doc-vision",
+    "bgn015-local-iot"
   ],
   "manualmente": [
     "doc-ai-provider-connectors",
@@ -9599,6 +10009,9 @@
   ],
   "mapeia": [
     "doc-ai-workflow"
+  ],
+  "maquete": [
+    "doc-video-research-index"
   ],
   "marca": [
     "doc-ai-development-orchestration",
@@ -9639,6 +10052,7 @@
     "doc-hardware-telemetry",
     "doc-project-status",
     "doc-vision",
+    "bgn015-local-iot",
     "ref-multipaz-developer-website"
   ],
   "massa": [
@@ -9652,6 +10066,7 @@
     "doc-module-map",
     "doc-node-registry",
     "doc-project-status",
+    "bgn015-local-iot",
     "ai-development-persistent-worker"
   ],
   "matching": [
@@ -9686,6 +10101,7 @@
     "doc-project-status",
     "doc-project-roadmap",
     "ai-gateway-security-boundaries",
+    "bgn015-local-iot",
     "nivus-mobile-battery-relay",
     "local-inference-hardware-fit",
     "multimodal-assistant-demo",
@@ -9734,6 +10150,7 @@
     "doc-ai-provider-connectors",
     "doc-project-roadmap",
     "doc-vision",
+    "bgn015-local-iot",
     "ref-multipaz-developer-website"
   ],
   "mediu": [
@@ -9878,7 +10295,8 @@
   ],
   "microfone": [
     "doc-video-research-index",
-    "doc-vision"
+    "doc-vision",
+    "bgn015-local-iot"
   ],
   "microphone": [
     "multimodal-assistant-demo",
@@ -9988,7 +10406,8 @@
   "modo": [
     "doc-ai-provider-connectors",
     "doc-project-status",
-    "doc-project-roadmap"
+    "doc-project-roadmap",
+    "bgn015-local-iot"
   ],
   "modos": [
     "doc-hardware-telemetry"
@@ -10036,6 +10455,7 @@
   ],
   "mostra": [
     "doc-ai-provider-connectors",
+    "doc-video-research-index",
     "doc-hardware-telemetry",
     "doc-vision"
   ],
@@ -10049,7 +10469,8 @@
   "mostrar": [
     "doc-node-registry",
     "doc-hardware-telemetry",
-    "doc-project-roadmap"
+    "doc-project-roadmap",
+    "bgn015-local-iot"
   ],
   "mostrarem": [
     "doc-vision"
@@ -10077,7 +10498,9 @@
     "doc-project-roadmap"
   ],
   "movimento": [
-    "doc-project-status"
+    "doc-video-research-index",
+    "doc-project-status",
+    "bgn015-local-iot"
   ],
   "mqtt": [
     "doc-ai-development-orchestration",
@@ -10160,6 +10583,7 @@
     "doc-project-status",
     "doc-project-roadmap",
     "doc-vision",
+    "bgn015-local-iot",
     "nivus-mobile-battery-relay",
     "ref-multipaz-developer-website"
   ],
@@ -10169,13 +10593,16 @@
     "doc-ai-workflow",
     "doc-ai-development-orchestration",
     "doc-ai-executor-implementation",
+    "doc-video-research-index",
     "doc-module-map",
     "doc-node-registry",
     "doc-hardware-telemetry",
     "doc-project-status",
     "doc-project-roadmap",
     "doc-vision",
-    "ref-multipaz-developer-website"
+    "bgn015-local-iot",
+    "ref-multipaz-developer-website",
+    "video-86mpu44pw-m"
   ],
   "name": [
     "doc-node-registry"
@@ -10197,6 +10624,9 @@
     "doc-module-map",
     "doc-node-registry",
     "doc-project-roadmap"
+  ],
+  "nativa": [
+    "bgn015-local-iot"
   ],
   "naturalmente": [
     "doc-project-roadmap",
@@ -10342,6 +10772,7 @@
     "doc-project-roadmap",
     "doc-vision",
     "ai-gateway-security-boundaries",
+    "bgn015-local-iot",
     "nivus-mobile-battery-relay",
     "local-inference-hardware-fit",
     "ref-multipaz-developer-website",
@@ -10349,7 +10780,8 @@
     "networked-gpu-versus-task-federation",
     "ai-development-persistent-worker",
     "video-rpgjhrunbxo",
-    "video-o6d15v1zy0"
+    "video-o6d15v1zy0",
+    "video-86mpu44pw-m"
   ],
   "nivus_ai_budget_mode": [
     "doc-ai-development-orchestration",
@@ -10378,10 +10810,12 @@
     "doc-project-roadmap",
     "doc-vision",
     "ai-gateway-security-boundaries",
+    "bgn015-local-iot",
     "nivus-mobile-battery-relay",
     "local-inference-hardware-fit",
     "ref-multipaz-developer-website",
-    "video-rpgjhrunbxo"
+    "video-rpgjhrunbxo",
+    "video-86mpu44pw-m"
   ],
   "nocloud": [
     "doc-project-status",
@@ -10499,7 +10933,8 @@
   ],
   "nota": [
     "doc-ai-workflow",
-    "doc-video-research-index"
+    "doc-video-research-index",
+    "bgn015-local-iot"
   ],
   "notas": [
     "doc-ai-workflow",
@@ -10529,7 +10964,8 @@
   ],
   "notifica": [
     "doc-project-roadmap",
-    "doc-vision"
+    "doc-vision",
+    "bgn015-local-iot"
   ],
   "nousresearch": [
     "doc-ai-development-orchestration",
@@ -10632,9 +11068,11 @@
     "doc-project-status",
     "doc-project-roadmap",
     "doc-vision",
+    "bgn015-local-iot",
     "nivus-mobile-battery-relay",
     "ref-multipaz-developer-website",
-    "video-z3wpoywp358"
+    "video-z3wpoywp358",
+    "video-86mpu44pw-m"
   ],
   "o6_d15v1zy0": [
     "doc-video-research-index"
@@ -10766,9 +11204,11 @@
     "doc-ai-provider-connectors",
     "doc-ai-workflow",
     "doc-ai-development-orchestration",
+    "doc-video-research-index",
     "doc-hardware-telemetry",
     "doc-project-status",
-    "doc-vision"
+    "doc-vision",
+    "bgn015-local-iot"
   ],
   "ol": [
     "doc-hardware-telemetry",
@@ -11014,7 +11454,8 @@
     "doc-vision"
   ],
   "original": [
-    "doc-hardware-telemetry"
+    "doc-hardware-telemetry",
+    "bgn015-local-iot"
   ],
   "orquestra": [
     "doc-ai-context",
@@ -11037,6 +11478,7 @@
     "doc-project-status",
     "doc-project-roadmap",
     "doc-vision",
+    "bgn015-local-iot",
     "ref-multipaz-developer-website"
   ],
   "other": [
@@ -11056,6 +11498,7 @@
     "doc-project-status",
     "doc-project-roadmap",
     "doc-vision",
+    "bgn015-local-iot",
     "nivus-mobile-battery-relay",
     "ref-multipaz-developer-website"
   ],
@@ -11111,6 +11554,9 @@
   ],
   "overview": [
     "doc-ai-executor-implementation"
+  ],
+  "ovos": [
+    "bgn015-local-iot"
   ],
   "p": [
     "doc-ai-context",
@@ -11189,13 +11635,20 @@
     "doc-ai-context",
     "doc-ai-provider-connectors",
     "doc-ai-development-orchestration",
+    "doc-video-research-index",
     "doc-hardware-telemetry",
     "doc-project-status",
     "doc-project-roadmap",
-    "doc-vision"
+    "doc-vision",
+    "bgn015-local-iot"
   ],
   "pair": [
     "doc-node-registry"
+  ],
+  "panasonic": [
+    "doc-video-research-index",
+    "bgn015-local-iot",
+    "video-86mpu44pw-m"
   ],
   "papel": [
     "doc-node-registry"
@@ -11214,6 +11667,7 @@
     "doc-project-status",
     "doc-project-roadmap",
     "doc-vision",
+    "bgn015-local-iot",
     "ref-multipaz-developer-website"
   ],
   "parada": [
@@ -11285,6 +11739,10 @@
   "parear": [
     "doc-node-registry"
   ],
+  "parede": [
+    "doc-video-research-index",
+    "bgn015-local-iot"
+  ],
   "pareie": [
     "doc-node-registry"
   ],
@@ -11293,6 +11751,9 @@
   ],
   "part": [
     "doc-vision"
+  ],
+  "parte": [
+    "doc-video-research-index"
   ],
   "parti": [
     "doc-project-status"
@@ -11428,7 +11889,8 @@
     "doc-project-status",
     "doc-project-roadmap",
     "doc-vision",
-    "nivus-mobile-battery-relay"
+    "nivus-mobile-battery-relay",
+    "video-86mpu44pw-m"
   ],
   "pelo": [
     "doc-ai-context",
@@ -11496,8 +11958,12 @@
     "doc-module-map",
     "doc-hardware-telemetry"
   ],
+  "percep": [
+    "bgn015-local-iot"
+  ],
   "perda": [
-    "doc-project-roadmap"
+    "doc-project-roadmap",
+    "bgn015-local-iot"
   ],
   "perde": [
     "doc-vision"
@@ -11788,6 +12254,7 @@
     "doc-project-status",
     "doc-project-roadmap",
     "doc-vision",
+    "bgn015-local-iot",
     "ref-multipaz-developer-website"
   ],
   "podem": [
@@ -11836,7 +12303,9 @@
     "doc-vision"
   ],
   "ponte": [
-    "doc-ai-development-orchestration"
+    "doc-ai-development-orchestration",
+    "bgn015-local-iot",
+    "video-86mpu44pw-m"
   ],
   "ponto": [
     "doc-ai-development-orchestration",
@@ -11865,6 +12334,7 @@
     "doc-project-status",
     "doc-project-roadmap",
     "doc-vision",
+    "bgn015-local-iot",
     "nivus-mobile-battery-relay",
     "ref-multipaz-developer-website"
   ],
@@ -11905,10 +12375,14 @@
   ],
   "portugu": [
     "doc-video-research-index",
+    "bgn015-local-iot",
     "ref-multipaz-developer-website"
   ],
   "positivos": [
     "doc-vision"
+  ],
+  "poss": [
+    "bgn015-local-iot"
   ],
   "possa": [
     "doc-ai-workflow"
@@ -12006,6 +12480,9 @@
     "doc-ai-provider-connectors",
     "ref-multipaz-developer-website"
   ],
+  "predadores": [
+    "bgn015-local-iot"
+  ],
   "preenche": [
     "doc-ai-provider-connectors"
   ],
@@ -12065,7 +12542,9 @@
     "doc-project-status"
   ],
   "preservado": [
-    "doc-ai-provider-connectors"
+    "doc-ai-provider-connectors",
+    "doc-video-research-index",
+    "bgn015-local-iot"
   ],
   "preservam": [
     "doc-video-research-index"
@@ -12088,6 +12567,11 @@
   "preset": [
     "doc-ai-provider-connectors"
   ],
+  "presumido": [
+    "doc-video-research-index",
+    "bgn015-local-iot",
+    "video-86mpu44pw-m"
+  ],
   "previs": [
     "doc-project-roadmap"
   ],
@@ -12100,14 +12584,16 @@
   ],
   "primary": [
     "doc-ai-workflow",
-    "video-o6d15v1zy0"
+    "video-o6d15v1zy0",
+    "video-86mpu44pw-m"
   ],
   "primeira": [
     "doc-ai-executor-implementation",
     "doc-node-registry",
     "doc-project-status",
     "doc-project-roadmap",
-    "doc-vision"
+    "doc-vision",
+    "bgn015-local-iot"
   ],
   "primeiro": [
     "doc-ai-provider-connectors",
@@ -12178,6 +12664,12 @@
     "doc-project-status",
     "doc-project-roadmap"
   ],
+  "processamento": [
+    "doc-video-research-index"
+  ],
+  "processar": [
+    "bgn015-local-iot"
+  ],
   "processo": [
     "doc-ai-provider-connectors",
     "doc-ai-development-orchestration",
@@ -12229,6 +12721,9 @@
     "video-z3wpoywp358",
     "video-gq3bewdjeos"
   ],
+  "programa": [
+    "bgn015-local-iot"
+  ],
   "programas": [
     "doc-video-research-index",
     "doc-hardware-telemetry",
@@ -12240,10 +12735,15 @@
   "progresso": [
     "doc-ai-development-orchestration"
   ],
+  "project": [
+    "doc-video-research-index",
+    "bgn015-local-iot"
+  ],
   "project_roadmap": [
     "doc-ai-context",
     "doc-ai-workflow",
     "doc-project-status",
+    "bgn015-local-iot",
     "local-inference-hardware-fit",
     "networked-gpu-versus-task-federation"
   ],
@@ -12263,7 +12763,8 @@
     "doc-video-research-index",
     "doc-hardware-telemetry",
     "doc-project-status",
-    "doc-vision"
+    "doc-vision",
+    "bgn015-local-iot"
   ],
   "projetos": [
     "doc-ai-provider-connectors"
@@ -12313,6 +12814,7 @@
     "doc-ai-development-orchestration",
     "doc-ai-executor-implementation",
     "doc-ai-module-workplan",
+    "doc-video-research-index",
     "doc-node-registry",
     "doc-project-status",
     "nivus-mobile-battery-relay"
@@ -12322,7 +12824,8 @@
     "doc-ai-development-orchestration",
     "doc-ai-module-workplan",
     "doc-module-map",
-    "doc-vision"
+    "doc-vision",
+    "bgn015-local-iot"
   ],
   "proposto": [
     "doc-ai-development-orchestration"
@@ -12332,7 +12835,8 @@
   ],
   "prot": [
     "doc-video-research-index",
-    "doc-vision"
+    "doc-vision",
+    "bgn015-local-iot"
   ],
   "prote": [
     "doc-ai-context",
@@ -12521,7 +13025,9 @@
   ],
   "q": [
     "doc-ai-development-orchestration",
-    "doc-video-research-index"
+    "doc-video-research-index",
+    "bgn015-local-iot",
+    "video-86mpu44pw-m"
   ],
   "qdc": [
     "doc-vision"
@@ -12543,7 +13049,9 @@
     "doc-node-registry",
     "doc-project-status",
     "doc-project-roadmap",
-    "doc-vision"
+    "doc-vision",
+    "bgn015-local-iot",
+    "video-86mpu44pw-m"
   ],
   "qualidades": [
     "doc-node-registry"
@@ -12602,6 +13110,7 @@
   "quatro": [
     "doc-ai-context",
     "doc-ai-executor-implementation",
+    "doc-video-research-index",
     "doc-node-registry",
     "doc-project-status",
     "doc-project-roadmap"
@@ -12620,6 +13129,7 @@
     "doc-project-status",
     "doc-project-roadmap",
     "doc-vision",
+    "bgn015-local-iot",
     "ref-multipaz-developer-website"
   ],
   "quebrar": [
@@ -12723,8 +13233,17 @@
     "ai-gateway-security-boundaries",
     "video-o6d15v1zy0"
   ],
+  "rd": [
+    "doc-video-research-index",
+    "bgn015-local-iot"
+  ],
+  "rd514c": [
+    "bgn015-local-iot",
+    "video-86mpu44pw-m"
+  ],
   "re": [
-    "doc-ai-provider-connectors"
+    "doc-ai-provider-connectors",
+    "video-86mpu44pw-m"
   ],
   "react": [
     "doc-module-map",
@@ -12778,6 +13297,7 @@
     "doc-project-status",
     "doc-project-roadmap",
     "doc-vision",
+    "bgn015-local-iot",
     "video-wgqdaqqto90"
   ],
   "realmente": [
@@ -12785,6 +13305,12 @@
   ],
   "reaplica": [
     "doc-ai-executor-implementation"
+  ],
+  "reaproveitamento": [
+    "bgn015-local-iot"
+  ],
+  "reaproveitar": [
+    "doc-video-research-index"
   ],
   "rearma": [
     "doc-module-map",
@@ -12809,9 +13335,11 @@
     "doc-ai-workflow",
     "doc-ai-development-orchestration",
     "doc-ai-module-workplan",
+    "doc-video-research-index",
     "doc-node-registry",
     "doc-project-roadmap",
     "doc-vision",
+    "bgn015-local-iot",
     "nivus-mobile-battery-relay"
   ],
   "recebem": [
@@ -12821,7 +13349,8 @@
   ],
   "receber": [
     "doc-project-status",
-    "doc-project-roadmap"
+    "doc-project-roadmap",
+    "bgn015-local-iot"
   ],
   "receberem": [
     "doc-project-roadmap"
@@ -12855,6 +13384,9 @@
     "doc-project-roadmap",
     "nivus-mobile-battery-relay"
   ],
+  "receptor": [
+    "bgn015-local-iot"
+  ],
   "recognition": [
     "local-inference-hardware-fit"
   ],
@@ -12879,8 +13411,12 @@
   "reconcilia": [
     "doc-project-status"
   ],
+  "reconhecer": [
+    "bgn015-local-iot"
+  ],
   "reconhecimento": [
-    "doc-vision"
+    "doc-vision",
+    "bgn015-local-iot"
   ],
   "reconstru": [
     "ref-multipaz-developer-website"
@@ -12914,7 +13450,8 @@
     "doc-ai-provider-connectors"
   ],
   "recurso": [
-    "doc-project-status"
+    "doc-project-status",
+    "bgn015-local-iot"
   ],
   "recursos": [
     "doc-ai-development-orchestration",
@@ -12971,6 +13508,7 @@
     "doc-hardware-telemetry",
     "doc-project-roadmap",
     "doc-vision",
+    "bgn015-local-iot",
     "nivus-mobile-battery-relay",
     "ref-multipaz-developer-website"
   ],
@@ -12998,7 +13536,8 @@
     "doc-module-map",
     "doc-node-registry",
     "doc-project-status",
-    "doc-vision"
+    "doc-vision",
+    "bgn015-local-iot"
   ],
   "registrada": [
     "doc-ai-provider-connectors",
@@ -13100,6 +13639,9 @@
   "rela": [
     "doc-ai-provider-connectors"
   ],
+  "relaciona": [
+    "doc-video-research-index"
+  ],
   "relacionadas": [
     "doc-ai-development-orchestration",
     "ref-multipaz-developer-website"
@@ -13113,11 +13655,13 @@
     "doc-project-roadmap"
   ],
   "relata": [
-    "doc-video-research-index"
+    "doc-video-research-index",
+    "bgn015-local-iot"
   ],
   "relatado": [
     "doc-ai-development-orchestration",
-    "doc-node-registry"
+    "doc-node-registry",
+    "bgn015-local-iot"
   ],
   "relativos": [
     "doc-module-map"
@@ -13175,6 +13719,7 @@
   ],
   "remote": [
     "ai-gateway-security-boundaries",
+    "bgn015-local-iot",
     "local-inference-hardware-fit",
     "networked-gpu-versus-task-federation",
     "video-cfdoXn6yvE4"
@@ -13183,6 +13728,7 @@
     "doc-ai-module-workplan",
     "doc-video-research-index",
     "doc-vision",
+    "bgn015-local-iot",
     "ref-multipaz-developer-website"
   ],
   "remotos": [
@@ -13291,10 +13837,14 @@
     "doc-project-status",
     "doc-project-roadmap",
     "doc-vision",
+    "bgn015-local-iot",
     "ref-multipaz-developer-website"
   ],
   "repository": [
     "ai-development-persistent-worker"
+  ],
+  "representa": [
+    "doc-video-research-index"
   ],
   "representam": [
     "doc-hardware-telemetry"
@@ -13314,7 +13864,8 @@
     "doc-ai-module-workplan",
     "doc-video-research-index",
     "doc-module-map",
-    "doc-project-roadmap"
+    "doc-project-roadmap",
+    "bgn015-local-iot"
   ],
   "requer": [
     "doc-ai-context",
@@ -13514,6 +14065,9 @@
     "doc-project-status",
     "doc-vision"
   ],
+  "restritos": [
+    "bgn015-local-iot"
+  ],
   "result": [
     "ai-gateway-security-boundaries"
   ],
@@ -13523,13 +14077,15 @@
     "doc-module-map",
     "doc-project-roadmap",
     "doc-vision",
+    "bgn015-local-iot",
     "ref-multipaz-developer-website"
   ],
   "resultados": [
     "doc-ai-provider-connectors",
     "doc-ai-development-orchestration",
     "doc-ai-module-workplan",
-    "doc-project-roadmap"
+    "doc-project-roadmap",
+    "bgn015-local-iot"
   ],
   "results": [
     "local-inference-hardware-fit"
@@ -13580,7 +14136,8 @@
     "doc-ai-provider-connectors"
   ],
   "retorno": [
-    "doc-project-status"
+    "doc-project-status",
+    "bgn015-local-iot"
   ],
   "retries": [
     "doc-project-roadmap",
@@ -13605,6 +14162,9 @@
   ],
   "reuso": [
     "doc-node-registry"
+  ],
+  "reutiliz": [
+    "doc-video-research-index"
   ],
   "reutiliza": [
     "doc-node-registry",
@@ -13638,7 +14198,8 @@
     "video-q-yobcyc71a"
   ],
   "reviewed": [
-    "video-o6d15v1zy0"
+    "video-o6d15v1zy0",
+    "video-86mpu44pw-m"
   ],
   "reviewed_and_authorized": [
     "doc-ai-executor-implementation"
@@ -13757,6 +14318,7 @@
   ],
   "rota": [
     "doc-ai-provider-connectors",
+    "doc-video-research-index",
     "doc-node-registry",
     "doc-project-status",
     "doc-vision"
@@ -13789,7 +14351,8 @@
     "doc-ai-provider-connectors"
   ],
   "roteiro": [
-    "doc-project-roadmap"
+    "doc-project-roadmap",
+    "bgn015-local-iot"
   ],
   "rotulada": [
     "doc-hardware-telemetry"
@@ -13891,6 +14454,7 @@
     "doc-project-roadmap",
     "doc-vision",
     "ai-gateway-security-boundaries",
+    "bgn015-local-iot",
     "nivus-mobile-battery-relay",
     "local-inference-hardware-fit",
     "ref-multipaz-developer-website",
@@ -13973,6 +14537,10 @@
   "sanitizados": [
     "doc-ai-executor-implementation",
     "doc-project-roadmap"
+  ],
+  "sat": [
+    "doc-video-research-index",
+    "bgn015-local-iot"
   ],
   "scada": [
     "doc-project-status"
@@ -14206,6 +14774,7 @@
     "doc-project-status",
     "doc-project-roadmap",
     "doc-vision",
+    "bgn015-local-iot",
     "ref-multipaz-developer-website",
     "video-vqxbftjq0m4"
   ],
@@ -14361,7 +14930,8 @@
     "ref-multipaz-developer-website"
   ],
   "serial": [
-    "doc-project-status"
+    "doc-project-status",
+    "bgn015-local-iot"
   ],
   "serializa": [
     "doc-node-registry"
@@ -14571,14 +15141,19 @@
   "sin": [
     "ref-multipaz-developer-website"
   ],
+  "sinais": [
+    "bgn015-local-iot"
+  ],
   "sinal": [
     "doc-hardware-telemetry",
     "doc-project-status",
-    "doc-project-roadmap"
+    "doc-project-roadmap",
+    "bgn015-local-iot"
   ],
   "sincroniza": [
     "doc-project-status",
-    "doc-project-roadmap"
+    "doc-project-roadmap",
+    "bgn015-local-iot"
   ],
   "sincronizada": [
     "doc-project-status"
@@ -14631,8 +15206,11 @@
     "ai-development-persistent-worker"
   ],
   "smart": [
+    "doc-video-research-index",
+    "bgn015-local-iot",
     "multimodal-assistant-demo",
-    "video-wgqdaqqto90"
+    "video-wgqdaqqto90",
+    "video-86mpu44pw-m"
   ],
   "smoke": [
     "doc-ai-provider-connectors",
@@ -14699,6 +15277,10 @@
     "doc-video-research-index",
     "video-cfdoXn6yvE4"
   ],
+  "som": [
+    "doc-video-research-index",
+    "bgn015-local-iot"
+  ],
   "soma": [
     "doc-project-roadmap",
     "doc-vision"
@@ -14716,8 +15298,12 @@
     "doc-project-status",
     "doc-project-roadmap",
     "doc-vision",
+    "bgn015-local-iot",
     "nivus-mobile-battery-relay",
     "ref-multipaz-developer-website"
+  ],
+  "sons": [
+    "bgn015-local-iot"
   ],
   "source": [
     "doc-ai-provider-connectors",
@@ -15016,6 +15602,7 @@
     "doc-project-status",
     "doc-project-roadmap",
     "doc-vision",
+    "bgn015-local-iot",
     "ref-multipaz-developer-website"
   ],
   "tabela": [
@@ -15050,6 +15637,7 @@
     "doc-hardware-telemetry",
     "doc-project-status",
     "doc-vision",
+    "bgn015-local-iot",
     "ref-multipaz-developer-website"
   ],
   "tanto": [
@@ -15169,6 +15757,7 @@
     "ref-multipaz-developer-website"
   ],
   "temas": [
+    "doc-video-research-index",
     "doc-project-status",
     "doc-project-roadmap"
   ],
@@ -15176,7 +15765,8 @@
     "doc-node-registry",
     "doc-hardware-telemetry",
     "doc-project-status",
-    "doc-project-roadmap"
+    "doc-project-roadmap",
+    "bgn015-local-iot"
   ],
   "temperaturas": [
     "doc-node-registry",
@@ -15236,6 +15826,10 @@
     "doc-vision",
     "ref-multipaz-developer-website"
   ],
+  "terceira": [
+    "doc-video-research-index",
+    "bgn015-local-iot"
+  ],
   "terceiro": [
     "doc-ai-workflow"
   ],
@@ -15277,6 +15871,10 @@
   ],
   "testadas": [
     "doc-ai-provider-connectors"
+  ],
+  "testado": [
+    "doc-video-research-index",
+    "video-86mpu44pw-m"
   ],
   "testar": [
     "doc-ai-context",
@@ -15426,6 +16024,11 @@
   ],
   "tinha": [
     "doc-ai-module-workplan"
+  ],
+  "tiny": [
+    "doc-video-research-index",
+    "bgn015-local-iot",
+    "video-86mpu44pw-m"
   ],
   "tipo": [
     "doc-ai-provider-connectors",
@@ -15611,7 +16214,8 @@
     "video-vqxbftjq0m4",
     "video-yc5sg321g0y",
     "video-gq3bewdjeos",
-    "video-o6d15v1zy0"
+    "video-o6d15v1zy0",
+    "video-86mpu44pw-m"
   ],
   "transcrito": [
     "doc-video-research-index"
@@ -15622,7 +16226,8 @@
     "local-inference-hardware-fit"
   ],
   "transforma": [
-    "doc-project-roadmap"
+    "doc-project-roadmap",
+    "bgn015-local-iot"
   ],
   "transformar": [
     "doc-vision"
@@ -15658,7 +16263,8 @@
   "tratar": [
     "doc-ai-development-orchestration",
     "doc-project-roadmap",
-    "doc-vision"
+    "doc-vision",
+    "bgn015-local-iot"
   ],
   "trate": [
     "ref-multipaz-developer-website"
@@ -15671,7 +16277,8 @@
     "networked-gpu-versus-task-federation"
   ],
   "trecho": [
-    "doc-video-research-index"
+    "doc-video-research-index",
+    "bgn015-local-iot"
   ],
   "trechos": [
     "doc-ai-context",
@@ -15764,8 +16371,10 @@
     "doc-project-status",
     "doc-project-roadmap",
     "doc-vision",
+    "bgn015-local-iot",
     "nivus-mobile-battery-relay",
-    "ref-multipaz-developer-website"
+    "ref-multipaz-developer-website",
+    "video-86mpu44pw-m"
   ],
   "uma": [
     "doc-ai-context",
@@ -15781,9 +16390,14 @@
     "doc-project-status",
     "doc-project-roadmap",
     "doc-vision",
+    "bgn015-local-iot",
     "nivus-mobile-battery-relay",
     "ref-multipaz-developer-website",
-    "video-o6d15v1zy0"
+    "video-o6d15v1zy0",
+    "video-86mpu44pw-m"
+  ],
+  "un": [
+    "video-86mpu44pw-m"
   ],
   "unapproved": [
     "ai-gateway-security-boundaries"
@@ -15828,6 +16442,11 @@
   ],
   "unless": [
     "ai-gateway-security-boundaries"
+  ],
+  "uno": [
+    "doc-video-research-index",
+    "bgn015-local-iot",
+    "video-86mpu44pw-m"
   ],
   "unrestricted": [
     "video-vqxbftjq0m4"
@@ -15921,6 +16540,7 @@
     "doc-project-status",
     "doc-project-roadmap",
     "doc-vision",
+    "bgn015-local-iot",
     "ref-multipaz-developer-website"
   ],
   "usb": [
@@ -15929,6 +16549,7 @@
     "doc-project-status",
     "doc-project-roadmap",
     "doc-vision",
+    "bgn015-local-iot",
     "local-inference-hardware-fit"
   ],
   "use": [
@@ -15973,6 +16594,9 @@
     "doc-project-status",
     "doc-project-roadmap"
   ],
+  "usou": [
+    "bgn015-local-iot"
+  ],
   "usu": [
     "doc-node-registry",
     "doc-hardware-telemetry",
@@ -16006,6 +16630,7 @@
     "doc-project-status",
     "doc-project-roadmap",
     "doc-vision",
+    "bgn015-local-iot",
     "nivus-mobile-battery-relay"
   ],
   "v0": [
@@ -16016,6 +16641,9 @@
     "doc-video-research-index",
     "doc-node-registry",
     "ai-gateway-security-boundaries"
+  ],
+  "vai": [
+    "bgn015-local-iot"
   ],
   "vale": [
     "doc-node-registry",
@@ -16057,7 +16685,8 @@
   ],
   "validados": [
     "doc-ai-development-orchestration",
-    "doc-module-map"
+    "doc-module-map",
+    "bgn015-local-iot"
   ],
   "validam": [
     "doc-project-status"
@@ -16105,6 +16734,9 @@
     "doc-video-research-index",
     "doc-hardware-telemetry"
   ],
+  "variante": [
+    "bgn015-local-iot"
+  ],
   "variou": [
     "doc-hardware-telemetry"
   ],
@@ -16130,6 +16762,9 @@
   "vencidos": [
     "doc-module-map",
     "doc-node-registry"
+  ],
+  "ventila": [
+    "bgn015-local-iot"
   ],
   "ver": [
     "doc-ai-module-workplan",
@@ -16164,7 +16799,8 @@
     "doc-project-status"
   ],
   "verificadas": [
-    "doc-ai-executor-implementation"
+    "doc-ai-executor-implementation",
+    "bgn015-local-iot"
   ],
   "verificado": [
     "doc-ai-provider-connectors",
@@ -16318,7 +16954,9 @@
     "doc-hardware-telemetry",
     "doc-project-roadmap",
     "doc-vision",
-    "ref-multipaz-developer-website"
+    "bgn015-local-iot",
+    "ref-multipaz-developer-website",
+    "video-86mpu44pw-m"
   ],
   "vision": [
     "doc-ai-context",
@@ -16374,10 +17012,14 @@
     "video-wgqdaqqto90"
   ],
   "voice_control": [
-    "doc-vision"
+    "doc-video-research-index",
+    "doc-vision",
+    "bgn015-local-iot"
   ],
   "voice_remote_local_assistant": [
-    "doc-vision"
+    "doc-video-research-index",
+    "doc-vision",
+    "bgn015-local-iot"
   ],
   "vol": [
     "doc-module-map"
@@ -16394,7 +17036,9 @@
   ],
   "voz": [
     "doc-video-research-index",
-    "doc-vision"
+    "doc-vision",
+    "bgn015-local-iot",
+    "video-86mpu44pw-m"
   ],
   "vpn": [
     "doc-project-status",
@@ -16424,6 +17068,10 @@
     "doc-ai-provider-connectors",
     "doc-hardware-telemetry"
   ],
+  "w18bd3p": [
+    "bgn015-local-iot",
+    "video-86mpu44pw-m"
+  ],
   "wait": [
     "ai-development-persistent-worker"
   ],
@@ -16436,7 +17084,8 @@
   "watch": [
     "doc-ai-development-orchestration",
     "doc-video-research-index",
-    "doc-vision"
+    "doc-vision",
+    "bgn015-local-iot"
   ],
   "web": [
     "doc-project-status"
@@ -16564,6 +17213,10 @@
   "workloads": [
     "local-inference-hardware-fit"
   ],
+  "works": [
+    "doc-video-research-index",
+    "bgn015-local-iot"
+  ],
   "workspace": [
     "ai-development-persistent-worker"
   ],
@@ -16580,7 +17233,8 @@
   "www": [
     "doc-ai-development-orchestration",
     "doc-video-research-index",
-    "doc-vision"
+    "doc-vision",
+    "bgn015-local-iot"
   ],
   "x": [
     "doc-node-registry",
@@ -16617,6 +17271,7 @@
     "doc-ai-development-orchestration",
     "doc-video-research-index",
     "doc-vision",
+    "bgn015-local-iot",
     "video-yc5sg321g0y"
   ],
   "z": [
@@ -16657,7 +17312,8 @@
     "ref-multipaz-developer-website"
   ],
   "às": [
-    "doc-ai-development-orchestration"
+    "doc-ai-development-orchestration",
+    "doc-video-research-index"
   ],
   "á": [
     "doc-ai-context",
@@ -16788,6 +17444,7 @@
     "doc-project-status",
     "doc-project-roadmap",
     "doc-vision",
+    "bgn015-local-iot",
     "ref-multipaz-developer-website"
   ],
   "ários": [
@@ -16835,6 +17492,11 @@
     "doc-module-map",
     "doc-project-roadmap"
   ],
+  "áudio": [
+    "doc-video-research-index",
+    "bgn015-local-iot",
+    "video-86mpu44pw-m"
+  ],
   "áveis": [
     "doc-ai-context",
     "doc-ai-development-orchestration",
@@ -16851,12 +17513,14 @@
     "doc-ai-development-orchestration",
     "doc-ai-executor-implementation",
     "doc-ai-module-workplan",
+    "doc-video-research-index",
     "doc-module-map",
     "doc-node-registry",
     "doc-hardware-telemetry",
     "doc-project-status",
     "doc-project-roadmap",
-    "doc-vision"
+    "doc-vision",
+    "bgn015-local-iot"
   ],
   "áxima": [
     "doc-ai-provider-connectors"
@@ -16879,7 +17543,8 @@
     "doc-ai-provider-connectors",
     "doc-project-status",
     "doc-project-roadmap",
-    "doc-vision"
+    "doc-vision",
+    "bgn015-local-iot"
   ],
   "âmico": [
     "doc-vision"
@@ -16918,8 +17583,10 @@
     "doc-project-status",
     "doc-project-roadmap",
     "doc-vision",
+    "bgn015-local-iot",
     "nivus-mobile-battery-relay",
-    "ref-multipaz-developer-website"
+    "ref-multipaz-developer-website",
+    "video-86mpu44pw-m"
   ],
   "ça": [
     "doc-ai-context",
@@ -16934,7 +17601,9 @@
     "doc-project-status",
     "doc-project-roadmap",
     "doc-vision",
-    "ref-multipaz-developer-website"
+    "bgn015-local-iot",
+    "ref-multipaz-developer-website",
+    "video-86mpu44pw-m"
   ],
   "çalho": [
     "doc-node-registry"
@@ -16958,8 +17627,10 @@
   ],
   "çar": [
     "doc-ai-module-workplan",
+    "doc-video-research-index",
     "doc-project-roadmap",
-    "doc-vision"
+    "doc-vision",
+    "bgn015-local-iot"
   ],
   "ças": [
     "doc-ai-context",
@@ -17007,11 +17678,13 @@
     "doc-project-status",
     "doc-project-roadmap",
     "doc-vision",
+    "bgn015-local-iot",
     "nivus-mobile-battery-relay",
     "ref-multipaz-developer-website",
     "video-z3wpoywp358",
     "video-vqxbftjq0m4",
-    "video-gq3bewdjeos"
+    "video-gq3bewdjeos",
+    "video-86mpu44pw-m"
   ],
   "ções": [
     "doc-ai-context",
@@ -17026,6 +17699,7 @@
     "doc-project-status",
     "doc-project-roadmap",
     "doc-vision",
+    "bgn015-local-iot",
     "ref-multipaz-developer-website"
   ],
   "é": [
@@ -17042,6 +17716,7 @@
     "doc-project-status",
     "doc-project-roadmap",
     "doc-vision",
+    "bgn015-local-iot",
     "nivus-mobile-battery-relay",
     "ref-multipaz-developer-website"
   ],
@@ -17062,6 +17737,10 @@
   "égio": [
     "doc-hardware-telemetry"
   ],
+  "élite": [
+    "doc-video-research-index",
+    "bgn015-local-iot"
+  ],
   "ém": [
     "doc-ai-provider-connectors",
     "doc-ai-workflow",
@@ -17074,7 +17753,12 @@
     "doc-project-status",
     "doc-project-roadmap",
     "doc-vision",
+    "bgn015-local-iot",
     "ref-multipaz-developer-website"
+  ],
+  "énez": [
+    "doc-video-research-index",
+    "bgn015-local-iot"
   ],
   "érica": [
     "doc-video-research-index",
@@ -17131,7 +17815,8 @@
     "doc-project-status"
   ],
   "ésticas": [
-    "doc-project-roadmap"
+    "doc-project-roadmap",
+    "bgn015-local-iot"
   ],
   "éstico": [
     "doc-video-research-index"
@@ -17219,6 +17904,7 @@
     "doc-project-status",
     "doc-project-roadmap",
     "doc-vision",
+    "bgn015-local-iot",
     "nivus-mobile-battery-relay",
     "ref-multipaz-developer-website"
   ],
@@ -17233,7 +17919,8 @@
     "doc-hardware-telemetry",
     "doc-project-status",
     "doc-project-roadmap",
-    "doc-vision"
+    "doc-vision",
+    "bgn015-local-iot"
   ],
   "ênticas": [
     "doc-node-registry"
@@ -17243,6 +17930,7 @@
     "doc-ai-provider-connectors",
     "doc-video-research-index",
     "doc-project-status",
+    "bgn015-local-iot",
     "ref-multipaz-developer-website"
   ],
   "íbrido": [
@@ -17265,7 +17953,8 @@
     "doc-module-map",
     "doc-hardware-telemetry",
     "doc-project-status",
-    "doc-project-roadmap"
+    "doc-project-roadmap",
+    "video-86mpu44pw-m"
   ],
   "ícitas": [
     "doc-ai-module-workplan",
@@ -17328,6 +18017,7 @@
     "doc-module-map",
     "doc-project-status",
     "doc-vision",
+    "bgn015-local-iot",
     "ref-multipaz-developer-website"
   ],
   "ídos": [
@@ -17414,6 +18104,9 @@
   "ínios": [
     "doc-vision"
   ],
+  "íntese": [
+    "bgn015-local-iot"
+  ],
   "ínua": [
     "doc-ai-development-orchestration",
     "doc-project-status"
@@ -17440,6 +18133,7 @@
     "doc-hardware-telemetry",
     "doc-project-status",
     "doc-project-roadmap",
+    "bgn015-local-iot",
     "nivus-mobile-battery-relay"
   ],
   "ísicos": [
@@ -17447,7 +18141,8 @@
     "doc-ai-executor-implementation",
     "doc-project-status",
     "doc-project-roadmap",
-    "doc-vision"
+    "doc-vision",
+    "bgn015-local-iot"
   ],
   "ística": [
     "doc-module-map",
@@ -17489,6 +18184,7 @@
     "ref-multipaz-developer-website"
   ],
   "ítulos": [
+    "doc-video-research-index",
     "ref-multipaz-developer-website"
   ],
   "íveis": [
@@ -17500,7 +18196,8 @@
     "doc-node-registry",
     "doc-project-status",
     "doc-project-roadmap",
-    "doc-vision"
+    "doc-vision",
+    "bgn015-local-iot"
   ],
   "ível": [
     "doc-ai-context",
@@ -17515,6 +18212,7 @@
     "doc-project-status",
     "doc-project-roadmap",
     "doc-vision",
+    "bgn015-local-iot",
     "ref-multipaz-developer-website"
   ],
   "ó": [
@@ -17530,6 +18228,7 @@
     "doc-project-status",
     "doc-project-roadmap",
     "doc-vision",
+    "bgn015-local-iot",
     "nivus-mobile-battery-relay"
   ],
   "ódigo": [
@@ -17548,6 +18247,11 @@
   "ódigos": [
     "doc-module-map",
     "doc-node-registry"
+  ],
+  "ódio": [
+    "doc-video-research-index",
+    "bgn015-local-iot",
+    "video-86mpu44pw-m"
   ],
   "ódulo": [
     "doc-module-map",
@@ -17572,6 +18276,9 @@
   "ói": [
     "doc-ai-development-orchestration",
     "doc-project-status"
+  ],
+  "ómo": [
+    "video-86mpu44pw-m"
   ],
   "ópia": [
     "doc-ai-provider-connectors",
@@ -17659,6 +18366,7 @@
     "doc-project-status",
     "doc-project-roadmap",
     "doc-vision",
+    "bgn015-local-iot",
     "ref-multipaz-developer-website"
   ],
   "órios": [
@@ -17680,14 +18388,16 @@
     "doc-node-registry",
     "doc-project-status",
     "doc-project-roadmap",
-    "doc-vision"
+    "doc-vision",
+    "bgn015-local-iot"
   ],
   "óstico": [
     "doc-hardware-telemetry"
   ],
   "ótipo": [
     "doc-video-research-index",
-    "doc-vision"
+    "doc-vision",
+    "bgn015-local-iot"
   ],
   "ótulo": [
     "doc-video-research-index",
@@ -17758,6 +18468,7 @@
     "doc-project-status",
     "doc-project-roadmap",
     "doc-vision",
+    "bgn015-local-iot",
     "ref-multipaz-developer-website"
   ],
   "ública": [
@@ -17808,12 +18519,14 @@
   ],
   "última": [
     "doc-ai-provider-connectors",
-    "doc-hardware-telemetry"
+    "doc-hardware-telemetry",
+    "bgn015-local-iot"
   ],
   "último": [
     "doc-node-registry",
     "doc-project-status",
-    "doc-project-roadmap"
+    "doc-project-roadmap",
+    "bgn015-local-iot"
   ],
   "últimos": [
     "doc-ai-provider-connectors",
@@ -17825,6 +18538,9 @@
   ],
   "úmeros": [
     "doc-video-research-index"
+  ],
+  "úne": [
+    "video-86mpu44pw-m"
   ],
   "únel": [
     "doc-video-research-index"
