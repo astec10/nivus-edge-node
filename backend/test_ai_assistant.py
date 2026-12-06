@@ -135,7 +135,7 @@ class AIAssistantRouteTests(unittest.IsolatedAsyncioTestCase):
             headers.append((b"authorization", b"Bearer test-token"))
         path = "/api/ai/assistant/chat"
         scope = {
-            "type": "http", "asgi": {"version": "3.0"},
+            "type": "http", "asgi": {"version": "3.0", "spec_version": "2.4"},
             "http_version": "1.1", "method": "POST", "scheme": "https",
             "path": path, "raw_path": path.encode(), "root_path": "",
             "query_string": b"", "headers": headers,
@@ -153,7 +153,8 @@ class AIAssistantRouteTests(unittest.IsolatedAsyncioTestCase):
             "sub": "tester", "role": authenticated_role, "password_change_required": password_change_required,
         }):
             await app(scope, receive, send)
-        return events[0]["status"], dict(events[0]["headers"]), events[-1]["body"]
+        response_body = b"".join(event["body"] for event in events if event["type"] == "http.response.body")
+        return events[0]["status"], dict(events[0]["headers"]), response_body
 
     async def test_chat_rejects_missing_session_and_viewers(self):
         for role, expected in [(None, 401), ("viewer", 403)]:

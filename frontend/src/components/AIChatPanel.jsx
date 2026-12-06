@@ -165,9 +165,12 @@ export default function AIChatPanel({ token, onOpenSettings }) {
         history: previous,
         data_class: dataClass,
         attachments: attachments.map(({ filename, content }) => ({ filename, content })),
-      }, { headers, timeout: 90000, signal: controller.signal });
+      }, { headers, timeout: 210000, signal: controller.signal });
       if (activeRequest.current?.id !== id) return;
       const answer = response.data;
+      if (answer.detail) {
+        throw Object.assign(new Error(answer.detail.message), { chatError: answer.detail });
+      }
       if (typeof answer.output !== 'string' || !answer.output.trim()) {
         throw new Error('O Qwen retornou uma resposta vazia; nenhuma nova chamada foi feita.');
       }
@@ -185,10 +188,10 @@ export default function AIChatPanel({ token, onOpenSettings }) {
       setStatus(`Resposta local recebida de ${answer.assistant || 'ianivus'} · ${(answer.duration_ms / 1000).toFixed(1)} s.`);
     } catch (err) {
       if (activeRequest.current?.id !== id) return;
-      if (err.response?.data?.detail?.code === 'cancelled') {
+      if ((err.chatError || err.response?.data?.detail)?.code === 'cancelled') {
         setStatus('Solicitação cancelada. Mensagem e anexos continuam no campo de edição.');
       } else {
-        setError(errorMessage(err));
+        setError(err.chatError?.message || errorMessage(err));
         setStatus('Sua mensagem e os anexos selecionados continuam disponíveis para edição.');
       }
     } finally {

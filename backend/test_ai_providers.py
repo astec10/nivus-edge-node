@@ -75,6 +75,16 @@ class ProviderSecretTests(unittest.TestCase):
         values.update(overrides)
         return AIProviderCreate(**values)
 
+    def test_longer_wait_is_limited_to_embedded_llama_cpp_profile(self):
+        with self.assertRaisesRegex(ValueError, "llama.cpp"):
+            ai_providers.create_connection(self.create_payload(timeout_seconds=180), "admin")
+        result = ai_providers.create_connection(self.create_payload(
+            provider_type="llama_cpp", name="Qwen", base_url="http://llama-cpp:9931/v1",
+            model_name="nivus-local-qwen3.5-0.8b", auth_method="none", api_key=None,
+            timeout_seconds=180,
+        ), "admin")
+        self.assertEqual(result["timeout_seconds"], 180)
+
     def test_credential_is_encrypted_and_never_in_public_record_or_audit(self):
         public = ai_providers.create_connection(self.create_payload(), "admin")
         self.assertTrue(public["credential_configured"])

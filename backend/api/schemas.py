@@ -111,7 +111,7 @@ class AIProviderCreate(BaseModel):
     output_cost_per_million_usd: float | None = Field(default=None, ge=0, le=10000)
     pricing_verified_on: date | None = None
     max_requests_per_hour: int = Field(default=30, ge=1, le=10000)
-    timeout_seconds: int = Field(default=10, ge=2, le=60)
+    timeout_seconds: int = Field(default=10, ge=2, le=180)
     allowed_data_classes: list[ProviderDataClass] = Field(
         default_factory=lambda: ["public", "synthetic"], max_length=6
     )
@@ -144,7 +144,7 @@ class AIProviderUpdate(BaseModel):
     output_cost_per_million_usd: float | None = Field(default=None, ge=0, le=10000)
     pricing_verified_on: date | None = None
     max_requests_per_hour: int | None = Field(default=None, ge=1, le=10000)
-    timeout_seconds: int | None = Field(default=None, ge=2, le=60)
+    timeout_seconds: int | None = Field(default=None, ge=2, le=180)
     allowed_data_classes: list[ProviderDataClass] | None = Field(default=None, max_length=6)
 
     @field_validator("name", "model_name", "responsible", "purpose")

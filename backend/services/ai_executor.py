@@ -553,7 +553,8 @@ def _perform_provider_request(
     ).encode("utf-8")
     host = target["hostname"]
     port = target["port"]
-    timeout = min(max(int(connection["timeout_seconds"]), 2), 60)
+    timeout_limit = 180 if connection.get("provider_type") == "llama_cpp" and connection["endpoint_scope"] == "local" else 60
+    timeout = min(max(int(connection["timeout_seconds"]), 2), timeout_limit)
     http_connection = (
         _CancellableHTTPS(host, target["pinned_address"], port, timeout, context)
         if target["scheme"] == "https"

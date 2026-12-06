@@ -450,6 +450,8 @@ def create_connection(payload, actor: str) -> dict:
     else:
         raise ValueError("Provedor desconhecido.")
 
+    if provider_type != "llama_cpp" and payload.timeout_seconds > 60:
+        raise ValueError("Somente o preset llama.cpp local permite mais de 60 segundos.")
     if scope == "cloud" and any(
         item not in {"public", "synthetic"} for item in payload.allowed_data_classes
     ):
@@ -541,6 +543,8 @@ def update_connection(provider_id: str, payload, actor: str) -> dict:
         }
         if any(value is None for key, value in changes.items() if key not in nullable_fields):
             raise ValueError("Um campo de configuração não pode ser apagado.")
+        if row["provider_type"] != "llama_cpp" and merged["timeout_seconds"] > 60:
+            raise ValueError("Somente o preset llama.cpp local permite mais de 60 segundos.")
         if row["provider_type"] == "openrouter" and merged["model_name"] != "openrouter/free":
             raise ValueError("OpenRouter Free aceita somente o modelo roteador openrouter/free.")
         if row["endpoint_scope"] == "cloud" and any(

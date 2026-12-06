@@ -1,8 +1,10 @@
+import asyncio
+import json
 import logging
 
 from fastapi import APIRouter, Depends, Request
 from fastapi.exceptions import RequestValidationError
-from fastapi.responses import JSONResponse
+from fastapi.responses import JSONResponse, StreamingResponse
 from fastapi.routing import APIRoute
 
 from api.dependencies import get_current_admin
@@ -41,11 +43,26 @@ def get_providers(admin: str = Depends(get_current_admin)):
 
 @router.post("/chat")
 def chat(payload: AIChatRequest, admin: str = Depends(get_current_admin)):
-    try:
-        return ai_assistant.chat(payload, admin)
-    except (ai_assistant.AssistantError, ai_executor.InferenceRequestError) as error:
-        logger.info("Assistant request ended: %s.", error.code)
-        return JSONResponse(
-            status_code=error.http_status,
-            content={"detail": {"code": error.code, "message": error.public_message}},
-        )
+    async def send_answer():
+        work = asyncio.create_task(asyncio.to_thread(ai_assistant.chat, payload, admin))
+        try:
+            while not work.done():
+                finished, _ = await asyncio.wait({work}, timeout=8)
+                if not finished:
+                    yield b"\n"
+            try:
+                answer = work.result()
+            except (ai_assistant.AssistantError, ai_executor.InferenceRequestError) as error:
+                logger.info("Assistant request ended: %s.", error.code)
+                answer = {"detail": {"code": error.code, "message": error.public_message}}
+            yield json.dumps(answer, ensure_ascii=False).encode("utf-8")
+        finally:
+            if not work.done():
+                # The separate cancel endpoint can also interrupt the same executor request.
+                await asyncio.to_thread(ai_executor.cancel_request, str(payload.request_id), admin)
+
+    return StreamingResponse(
+        send_answer(),
+        media_type="application/json",
+        headers={"X-Accel-Buffering": "no"},
+    )
