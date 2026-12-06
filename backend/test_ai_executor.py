@@ -52,7 +52,53 @@ class AIExecutorTests(unittest.TestCase):
             "llama_cpp",
         )
         self.assertEqual(body["reasoning_effort"], "none")
+        self.assertEqual(body["chat_template_kwargs"], {"enable_thinking": False})
         self.assertEqual(body["max_completion_tokens"], 64)
+        other = ai_executor._request_body(
+            "openai-compatible", "another-llama", "synthetic prompt", 64, "llama_cpp"
+        )
+        self.assertNotIn("chat_template_kwargs", other)
+
+    def test_local_slot_blocks_inference_before_sending(self):
+        local = ai_providers.create_connection(AIProviderCreate(
+            provider_type="llama_cpp", name="Qwen", protocol="openai-compatible", endpoint_scope="local",
+            base_url="http://llama-cpp:9931/v1", model_name="nivus-local-qwen3.5-0.8b",
+            auth_method="none", responsible="unit tests", purpose="synthetic fixtures only",
+        ), "admin")
+        conn = database.get_db_connection()
+        try:
+            conn.execute(
+                "UPDATE ai_provider_connections SET enabled=1, last_test_status='success' WHERE id=?",
+                (local["id"],),
+            )
+            conn.commit()
+        finally:
+            conn.close()
+        with patch.object(ai_executor, "_target", side_effect=self.fake_target), patch.object(
+            ai_executor, "_perform_provider_request", side_effect=self.fake_completion
+        ) as perform:
+            with ai_executor._LOCAL_INFERENCE_SLOT:
+                with self.assertRaises(ai_executor.InferenceRequestError) as result:
+                    ai_executor.execute(self.request(local["id"]), "admin")
+            self.assertEqual(result.exception.code, "local_inference_busy")
+            perform.assert_not_called()
+            self.assertEqual(ai_executor.execute(self.request(local["id"]), "admin")["output"], "synthetic")
+
+    def test_cancel_during_prompt_preparation_never_reaches_provider(self):
+        provider = self.create_provider()
+        request = self.request(provider["id"])
+
+        def prepare():
+            self.assertTrue(ai_executor.cancel_request(str(request.request_id), "admin"))
+            return "Local context prepared"
+
+        with patch.object(ai_executor, "_target", side_effect=self.fake_target), patch.object(
+            ai_executor, "_perform_provider_request"
+        ) as perform:
+            with self.assertRaises(ai_executor.InferenceRequestError) as result:
+                ai_executor.execute(request, "admin", prepare_prompt=prepare)
+        self.assertEqual(result.exception.code, "cancelled")
+        perform.assert_not_called()
 
     def create_provider(self, *, enabled=True, monthly_budget=5.0, max_requests_per_hour=30):
         today = dt.datetime.now(dt.timezone.utc).date()

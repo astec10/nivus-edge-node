@@ -7,6 +7,7 @@ automatic fallback or retry.
 from __future__ import annotations
 
 import datetime as dt
+from collections.abc import Callable
 from concurrent.futures import ThreadPoolExecutor, as_completed
 from types import SimpleNamespace
 from uuid import uuid5
@@ -56,6 +57,7 @@ class _RequestContext:
 _ACTIVE_LOCK = threading.RLock()
 _ACTIVE: dict[str, _RequestContext] = {}
 _PARALLEL_LOCK = threading.Lock()
+_LOCAL_INFERENCE_SLOT = threading.Lock()
 _ACTIVE_PARALLEL_CALLS = 0
 _MAX_PARALLEL_CALLS = 3
 
@@ -228,7 +230,7 @@ def _reserve_request(
             _raise("provider_not_found", 404, "Provedor não encontrado.")
         current = dict(row)
         policy_fields = (
-            "model_name", "base_url", "protocol", "endpoint_scope", "auth_method",
+            "provider_type", "model_name", "base_url", "protocol", "endpoint_scope", "auth_method",
             "credential_ciphertext", "enabled", "last_test_status",
             "allowed_data_classes_json", "monthly_budget_usd",
             "input_cost_per_million_usd", "output_cost_per_million_usd",
@@ -385,6 +387,8 @@ def _request_body(
             }
         if provider_type == "llama_cpp":
             body["reasoning_effort"] = "none"
+        if provider_type == "llama_cpp" and model == "nivus-local-qwen3.5-0.8b":
+            body["chat_template_kwargs"] = {"enable_thinking": False}
         return body
     if protocol == "anthropic":
         return {
@@ -549,7 +553,8 @@ def _perform_provider_request(
     ).encode("utf-8")
     host = target["hostname"]
     port = target["port"]
-    timeout = min(max(int(connection["timeout_seconds"]), 2), 60)
+    timeout_limit = 180 if connection.get("provider_type") == "llama_cpp" and connection["endpoint_scope"] == "local" else 60
+    timeout = min(max(int(connection["timeout_seconds"]), 2), timeout_limit)
     http_connection = (
         _CancellableHTTPS(host, target["pinned_address"], port, timeout, context)
         if target["scheme"] == "https"
@@ -676,7 +681,13 @@ def _finish_request(
         conn.close()
 
 
-def execute(payload, actor: str) -> dict:
+def execute(
+    payload,
+    actor: str,
+    *,
+    provider_guard: Callable[[dict], bool] | None = None,
+    prepare_prompt: Callable[[], str] | None = None,
+) -> dict:
     request_id = str(payload.request_id)
     provider_id = payload.provider_id
     context = _RequestContext(actor=actor)
@@ -687,6 +698,7 @@ def execute(payload, actor: str) -> dict:
 
     reserved = 0
     reserved_ok = False
+    local_slot_acquired = False
     started = time.monotonic()
     model_name = "unknown"
     try:
@@ -702,11 +714,6 @@ def execute(payload, actor: str) -> dict:
                 )
         finally:
             db.close()
-        prompt_bytes = payload.prompt.encode("utf-8")
-        if not payload.prompt.strip() or len(prompt_bytes) > MAX_PROMPT_UTF8_BYTES:
-            _record_blocked(request_id, payload.task_id, provider_id, actor,
-                            model_name, payload.data_class, "prompt_size")
-            _raise("prompt_size", 422, "A instrução está vazia ou excede 48 KB UTF-8.")
         if payload.max_output_tokens > MAX_OUTPUT_TOKENS:
             _record_blocked(request_id, payload.task_id, provider_id, actor,
                             model_name, payload.data_class, "output_limit")
@@ -718,6 +725,9 @@ def execute(payload, actor: str) -> dict:
             _record_blocked(request_id, payload.task_id, provider_id, actor,
                             model_name, payload.data_class, "provider_not_found")
             _raise("provider_not_found", 404, "Provedor não encontrado.")
+        if provider_guard is not None and not provider_guard(connection):
+            _raise("local_provider_unavailable", 409,
+                   "O perfil selecionado precisa ser a conexão local do Qwen.")
         if not connection["enabled"]:
             _record_blocked(request_id, payload.task_id, provider_id, actor,
                             model_name, payload.data_class, "provider_disabled")
@@ -776,6 +786,20 @@ def execute(payload, actor: str) -> dict:
             _record_blocked(request_id, payload.task_id, provider_id, actor,
                             model_name, payload.data_class, "cancelled_before_call")
             _raise("cancelled", 409, "A solicitação foi cancelada antes do envio.")
+        if connection["endpoint_scope"] == "local":
+            local_slot_acquired = _LOCAL_INFERENCE_SLOT.acquire(blocking=False)
+            if not local_slot_acquired:
+                _raise("local_inference_busy", 429, "O modelo local está ocupado. Aguarde a resposta em andamento.")
+        prompt = prepare_prompt() if prepare_prompt is not None else payload.prompt
+        if context.cancelled.is_set():
+            _record_blocked(request_id, payload.task_id, provider_id, actor,
+                            model_name, payload.data_class, "cancelled_before_call")
+            _raise("cancelled", 409, "A solicitação foi cancelada durante a preparação.")
+        prompt_bytes = prompt.encode("utf-8")
+        if not prompt.strip() or len(prompt_bytes) > MAX_PROMPT_UTF8_BYTES:
+            _record_blocked(request_id, payload.task_id, provider_id, actor,
+                            model_name, payload.data_class, "prompt_size")
+            _raise("prompt_size", 422, "A instrução está vazia ou excede 48 KB UTF-8.")
         input_bound = len(prompt_bytes) + INPUT_TOKEN_OVERHEAD
         if connection["endpoint_scope"] == "cloud":
             reserved = _cost_micro_usd(
@@ -799,7 +823,7 @@ def execute(payload, actor: str) -> dict:
 
         try:
             result = _perform_provider_request(
-                connection, secret, target, payload.prompt,
+                connection, secret, target, prompt,
                 payload.max_output_tokens, context, request_id,
             )
         except _CancelledDuringCall:
@@ -893,6 +917,8 @@ def execute(payload, actor: str) -> dict:
                     except OSError:
                         pass
                 _ACTIVE.pop(request_id, None)
+        if local_slot_acquired:
+            _LOCAL_INFERENCE_SLOT.release()
 
 
 

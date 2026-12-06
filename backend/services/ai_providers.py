@@ -216,15 +216,7 @@ def _resolve_pinned_address(hostname: str, port: int, scope: str) -> str:
     return addresses[0]
 
 
-def _hostport(host: str, port: int, default_port: int) -> str:
-    display_host = f"[{host}]" if ":" in host else host
-    return display_host if port == default_port else f"{display_host}:{port}"
-
-
 class _PinnedHTTPConnection(http.client.HTTPConnection):
-    def _get_hostport(self) -> str:
-        return _hostport(self.host, self.port, self.default_port)
-
     def __init__(self, host: str, address: str, port: int, timeout: int):
         super().__init__(host, port=port, timeout=timeout)
         self._pinned_address = address
@@ -236,9 +228,6 @@ class _PinnedHTTPConnection(http.client.HTTPConnection):
 
 
 class _PinnedHTTPSConnection(http.client.HTTPSConnection):
-    def _get_hostport(self) -> str:
-        return _hostport(self.host, self.port, self.default_port)
-
     def __init__(self, host: str, address: str, port: int, timeout: int):
         super().__init__(host, port=port, timeout=timeout, context=ssl.create_default_context())
         self._pinned_address = address
@@ -461,6 +450,8 @@ def create_connection(payload, actor: str) -> dict:
     else:
         raise ValueError("Provedor desconhecido.")
 
+    if provider_type != "llama_cpp" and payload.timeout_seconds > 60:
+        raise ValueError("Somente o preset llama.cpp local permite mais de 60 segundos.")
     if scope == "cloud" and any(
         item not in {"public", "synthetic"} for item in payload.allowed_data_classes
     ):
@@ -552,6 +543,8 @@ def update_connection(provider_id: str, payload, actor: str) -> dict:
         }
         if any(value is None for key, value in changes.items() if key not in nullable_fields):
             raise ValueError("Um campo de configuração não pode ser apagado.")
+        if row["provider_type"] != "llama_cpp" and merged["timeout_seconds"] > 60:
+            raise ValueError("Somente o preset llama.cpp local permite mais de 60 segundos.")
         if row["provider_type"] == "openrouter" and merged["model_name"] != "openrouter/free":
             raise ValueError("OpenRouter Free aceita somente o modelo roteador openrouter/free.")
         if row["endpoint_scope"] == "cloud" and any(

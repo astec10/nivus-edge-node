@@ -1,5 +1,5 @@
 import React from 'react';
-import { Network, Settings, Users } from 'lucide-react';
+import { MessageCircle, Network, Settings, Users } from 'lucide-react';
 import ClockDisplay from './ClockDisplay';
 import { DEFAULT_DISPLAY_PREFERENCES } from '../utils/displayPreferences';
 
@@ -48,6 +48,15 @@ export default function DashboardNavigation({
           onClick={() => setActiveTab('nodes')}
         >
           <Network size={16} aria-hidden="true" /> Nós
+        </NavigationButton>
+      )}
+      {isAdmin && (
+        <NavigationButton
+          active={activeTab === 'assistant'}
+          className="dashboard-nav-button--assistant"
+          onClick={() => setActiveTab('assistant')}
+        >
+          <MessageCircle size={16} aria-hidden="true" /> Assistente IA
         </NavigationButton>
       )}
       <ClockDisplay preferences={displayPreferences} />

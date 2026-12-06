@@ -68,7 +68,7 @@ function presetForm(providerType, catalog) {
     model_name: item.id === 'openrouter'
       ? 'openrouter/free'
       : item.id === 'llama_cpp' ? 'nivus-local-qwen3.5-0.8b' : '',
-    timeout_seconds: item.id === 'llama_cpp' ? '60' : EMPTY_FORM.timeout_seconds,
+    timeout_seconds: item.id === 'llama_cpp' ? '180' : EMPTY_FORM.timeout_seconds,
     input_cost_per_million_usd: item.id === 'openrouter' ? '0' : '',
     output_cost_per_million_usd: item.id === 'openrouter' ? '0' : '',
   };
@@ -456,7 +456,7 @@ export default function ProviderSettingsPanel({ token }) {
             </label>
             <label className="display-preference-field">
               <span>Timeout (segundos)</span>
-              <input type="number" min="2" max="60" value={form.timeout_seconds} onChange={event => setForm({ ...form, timeout_seconds: event.target.value })} />
+              <input type="number" min="2" max={form.provider_type === 'llama_cpp' ? 180 : 60} value={form.timeout_seconds} onChange={event => setForm({ ...form, timeout_seconds: event.target.value })} />
             </label>
           </div>
 
@@ -582,7 +582,7 @@ export default function ProviderSettingsPanel({ token }) {
                   </label>
                   <label className="display-preference-field">
                     <span>Timeout (segundos)</span>
-                    <input type="number" min="2" max="60" value={editForm.timeout_seconds} onChange={event => setEditForm({ ...editForm, timeout_seconds: event.target.value })} />
+                    <input type="number" min="2" max={provider.provider_type === 'llama_cpp' ? 180 : 60} value={editForm.timeout_seconds} onChange={event => setEditForm({ ...editForm, timeout_seconds: event.target.value })} />
                   </label>
                 </div>
                 <fieldset className="provider-data-policy">
