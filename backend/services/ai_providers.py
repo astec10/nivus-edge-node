@@ -216,15 +216,7 @@ def _resolve_pinned_address(hostname: str, port: int, scope: str) -> str:
     return addresses[0]
 
 
-def _hostport(host: str, port: int, default_port: int) -> str:
-    display_host = f"[{host}]" if ":" in host else host
-    return display_host if port == default_port else f"{display_host}:{port}"
-
-
 class _PinnedHTTPConnection(http.client.HTTPConnection):
-    def _get_hostport(self) -> str:
-        return _hostport(self.host, self.port, self.default_port)
-
     def __init__(self, host: str, address: str, port: int, timeout: int):
         super().__init__(host, port=port, timeout=timeout)
         self._pinned_address = address
@@ -236,9 +228,6 @@ class _PinnedHTTPConnection(http.client.HTTPConnection):
 
 
 class _PinnedHTTPSConnection(http.client.HTTPSConnection):
-    def _get_hostport(self) -> str:
-        return _hostport(self.host, self.port, self.default_port)
-
     def __init__(self, host: str, address: str, port: int, timeout: int):
         super().__init__(host, port=port, timeout=timeout, context=ssl.create_default_context())
         self._pinned_address = address
