@@ -1,0 +1,49 @@
+.ai-chat-panel__section { display: grid; gap: 1rem; }
+.ai-chat-panel__header,
+.ai-chat-panel__composer-actions,
+.ai-chat-panel__file-actions,
+.ai-chat-panel__send-actions { display: flex; align-items: center; justify-content: space-between; gap: 0.75rem; }
+.ai-chat-panel__header h2 { display: flex; align-items: center; gap: 0.5rem; margin: 0; }
+.ai-chat-panel__header p { margin: 0.45rem 0 0; color: var(--text-secondary, #94a3b8); }
+.ai-chat-panel__settings { display: flex; flex-wrap: wrap; gap: 0.8rem; align-items: end; }
+.ai-chat-panel__settings > label { display: grid; gap: 0.3rem; min-width: min(16rem, 100%); }
+.ai-chat-panel__settings select,
+.ai-chat-panel__composer textarea { width: 100%; min-width: 0; padding: 0.65rem 0.75rem; border: 1px solid var(--border-color, #475569); border-radius: 0.55rem; background: var(--surface-primary, #0f172a); color: inherit; font: inherit; }
+.ai-chat-panel__not-ready { display: flex; flex-wrap: wrap; align-items: center; gap: 0.75rem; padding: 0.8rem; border: 1px solid var(--border-color, #475569); border-radius: 0.65rem; }
+.ai-chat-panel__not-ready p { flex: 1 1 24rem; margin: 0; }
+.ai-chat-panel__transcript { display: flex; flex-direction: column; gap: 0.8rem; min-height: 18rem; max-height: min(58vh, 44rem); overflow-y: auto; overscroll-behavior: contain; padding: 0.85rem; border: 1px solid var(--border-color, #475569); border-radius: 0.75rem; background: var(--surface-secondary, rgba(15, 23, 42, 0.45)); }
+.ai-chat-panel__empty { display: grid; place-content: center; justify-items: center; flex: 1; gap: 0.5rem; color: var(--text-secondary, #94a3b8); text-align: center; }
+.ai-chat-panel__empty p { max-width: 32rem; margin: 0; }
+.ai-chat-message { width: min(90%, 54rem); padding: 0.75rem 0.9rem; border: 1px solid var(--border-color, #475569); border-radius: 0.7rem; overflow-wrap: anywhere; }
+.ai-chat-message--user { align-self: flex-end; background: var(--surface-primary, #0f172a); }
+.ai-chat-message--assistant { align-self: flex-start; background: var(--surface-secondary, rgba(15, 23, 42, 0.65)); }
+.ai-chat-message > p { margin: 0.45rem 0; white-space: pre-wrap; overflow-wrap: anywhere; }
+.ai-chat-message > small { display: block; margin-top: 0.35rem; color: var(--text-secondary, #94a3b8); }
+.ai-chat-message__sources { margin-top: 0.7rem; padding-top: 0.6rem; border-top: 1px solid var(--border-color, #475569); }
+.ai-chat-message__sources ul { display: grid; gap: 0.25rem; margin: 0.35rem 0 0; padding-left: 1.15rem; }
+.ai-chat-message__sources a { overflow-wrap: anywhere; }
+.ai-chat-panel__thinking { display: flex; align-items: center; gap: 0.5rem; margin: 0; color: var(--text-secondary, #94a3b8); }
+.ai-chat-panel__composer { display: grid; gap: 0.55rem; }
+.ai-chat-panel__input-label { font-weight: 600; }
+.ai-chat-panel__composer textarea { resize: vertical; min-height: 5rem; }
+.ai-chat-panel__file-actions { flex-wrap: wrap; justify-content: flex-start; }
+.ai-chat-panel__file-chip { display: inline-flex; align-items: center; gap: 0.3rem; max-width: 100%; padding: 0.25rem 0.45rem; border: 1px solid var(--border-color, #475569); border-radius: 999px; overflow-wrap: anywhere; }
+.ai-chat-panel__file-chip button { display: inline-flex; padding: 0.1rem; border: 0; background: transparent; color: inherit; cursor: pointer; }
+.ai-chat-panel__send-actions { justify-content: flex-end; }
+.ai-chat-panel__cancel { display: inline-flex; align-items: center; gap: 0.35rem; min-height: 2.35rem; padding: 0.4rem 0.75rem; border: 1px solid #f87171; border-radius: 0.55rem; background: transparent; color: #fca5a5; cursor: pointer; }
+.ai-chat-panel__privacy,
+.ai-chat-panel__status { margin: 0; color: var(--text-secondary, #94a3b8); font-size: 0.88rem; }
+.ai-chat-panel__error { margin: 0; color: #fca5a5; }
+.ai-chat-spin { animation: ai-chat-spin 1s linear infinite; flex: none; }
+@keyframes ai-chat-spin { to { transform: rotate(360deg); } }
+@media (max-width: 640px) {
+  .ai-chat-panel__header { align-items: flex-start; flex-direction: column; }
+  .ai-chat-panel__transcript { min-height: 14rem; max-height: 52vh; padding: 0.55rem; }
+  .ai-chat-message { width: 100%; }
+  .ai-chat-panel__composer-actions { align-items: flex-start; flex-direction: column; }
+  .ai-chat-panel__file-actions { width: 100%; }
+  .ai-chat-panel__send-actions { width: 100%; justify-content: flex-end; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .ai-chat-spin { animation: none; }
+}

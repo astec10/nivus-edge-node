@@ -8,12 +8,13 @@ import UserManagementPanel from './components/UserManagementPanel';
 import DashboardPanel from './components/DashboardPanel';
 import SettingsPanel from './components/SettingsPanel';
 import NodesPanel from './components/NodesPanel';
-const LegacyDashboardPanel = lazy(() => import('./components/LegacyDashboardPanel'));
 import LegalNotice from './components/LegalNotice';
 import { thresholdOrDefault } from './utils/telemetry';
 import { DEFAULT_DISPLAY_PREFERENCES, loadDisplayPreferences, normalizeDisplayPreferences, saveDisplayPreferences } from './utils/displayPreferences';
 
 const API_BASE = '';
+const LegacyDashboardPanel = lazy(() => import('./components/LegacyDashboardPanel'));
+const AIChatPanel = lazy(() => import('./components/AIChatPanel'));
 
 function App() {
   const [activeTab, setActiveTab] = useState('dashboard');
@@ -529,6 +530,11 @@ function App() {
           <UserManagementPanel token={token} isAdmin={isAdmin} activeTab={activeTab} newUsername={newUsername} setNewUsername={setNewUsername} newPassword={newPassword} setNewPassword={setNewPassword} newRole={newRole} setNewRole={setNewRole} handleSaveUser={handleSaveUser} usersList={usersList} setEditingUser={setEditingUser} setTargetNewPassword={setTargetNewPassword} setTargetConfirmPassword={setTargetConfirmPassword} setAdminAuthPassword={setAdminAuthPassword} handleDeleteUser={handleDeleteUser} />
           {activeTab === 'nodes' && token && isAdmin && (
             <NodesPanel token={token} displayPreferences={displayPreferences} />
+          )}
+          {activeTab === 'assistant' && token && isAdmin && (
+            <Suspense fallback={<div role="status">Carregando o assistente…</div>}>
+              <AIChatPanel key={token} token={token} onOpenSettings={() => setActiveTab('settings')} />
+            </Suspense>
           )}
           {activeTab === 'settings' && token && (
             <SettingsPanel

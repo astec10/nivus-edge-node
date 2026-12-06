@@ -1,5 +1,6 @@
 {
   "0": [
+    "doc-ai-assistant-chat",
     "doc-ai-development-orchestration",
     "doc-video-research-index",
     "doc-node-registry",
@@ -13,6 +14,9 @@
   "00": [
     "doc-video-research-index",
     "doc-node-registry"
+  ],
+  "000": [
+    "doc-ai-assistant-chat"
   ],
   "00z": [
     "doc-node-registry"
@@ -37,7 +41,8 @@
     "video-yc5sg321g0y"
   ],
   "06": [
-    "doc-video-research-index"
+    "doc-video-research-index",
+    "doc-project-status"
   ],
   "0600": [
     "doc-node-registry",
@@ -60,6 +65,7 @@
   ],
   "1": [
     "doc-ai-context",
+    "doc-ai-assistant-chat",
     "doc-ai-workflow",
     "doc-ai-development-orchestration",
     "doc-ai-executor-implementation",
@@ -119,12 +125,19 @@
     "doc-video-research-index",
     "ai-gateway-security-boundaries"
   ],
+  "128": [
+    "doc-ai-assistant-chat"
+  ],
   "13": [
     "doc-video-research-index",
     "doc-vision"
   ],
   "133": [
     "doc-ai-provider-connectors"
+  ],
+  "137": [
+    "doc-ai-context",
+    "doc-project-status"
   ],
   "14": [
     "doc-ai-context",
@@ -147,6 +160,9 @@
     "doc-project-status",
     "local-inference-hardware-fit"
   ],
+  "162": [
+    "doc-project-status"
+  ],
   "16gb": [
     "video-o6d15v1zy0"
   ],
@@ -165,6 +181,7 @@
   "2": [
     "doc-ai-context",
     "doc-ai-provider-connectors",
+    "doc-ai-assistant-chat",
     "doc-ai-workflow",
     "doc-ai-development-orchestration",
     "doc-ai-executor-implementation",
@@ -274,6 +291,7 @@
   "3": [
     "doc-ai-context",
     "doc-ai-provider-connectors",
+    "doc-ai-assistant-chat",
     "doc-ai-workflow",
     "doc-ai-development-orchestration",
     "doc-ai-executor-implementation",
@@ -346,6 +364,7 @@
   ],
   "4": [
     "doc-ai-context",
+    "doc-ai-assistant-chat",
     "doc-ai-workflow",
     "doc-ai-development-orchestration",
     "doc-ai-executor-implementation",
@@ -368,9 +387,13 @@
   ],
   "401": [
     "doc-ai-context",
+    "doc-ai-assistant-chat",
     "doc-node-registry",
     "doc-project-status",
     "doc-project-roadmap"
+  ],
+  "403": [
+    "doc-ai-assistant-chat"
   ],
   "409": [
     "doc-node-registry"
@@ -416,6 +439,7 @@
   ],
   "5": [
     "doc-ai-context",
+    "doc-ai-assistant-chat",
     "doc-ai-workflow",
     "doc-ai-development-orchestration",
     "doc-ai-executor-implementation",
@@ -478,6 +502,7 @@
     "doc-vision"
   ],
   "60": [
+    "doc-ai-assistant-chat",
     "doc-hardware-telemetry",
     "doc-project-status"
   ],
@@ -555,10 +580,12 @@
     "doc-project-roadmap"
   ],
   "75": [
+    "doc-ai-assistant-chat",
     "doc-ai-executor-implementation"
   ],
   "8": [
     "doc-ai-provider-connectors",
+    "doc-ai-assistant-chat",
     "doc-ai-development-orchestration",
     "doc-ai-executor-implementation",
     "doc-hardware-telemetry",
@@ -589,6 +616,9 @@
   "87": [
     "doc-project-status",
     "doc-project-roadmap"
+  ],
+  "8b": [
+    "doc-ai-assistant-chat"
   ],
   "8efb1ec9eff6c79af2193be18e2b3dba67e9c64f": [
     "ref-multipaz-developer-website"
@@ -625,11 +655,13 @@
     "doc-project-roadmap"
   ],
   "9931": [
-    "doc-ai-provider-connectors"
+    "doc-ai-provider-connectors",
+    "doc-ai-assistant-chat"
   ],
   "a": [
     "doc-ai-context",
     "doc-ai-provider-connectors",
+    "doc-ai-assistant-chat",
     "doc-ai-workflow",
     "doc-ai-development-orchestration",
     "doc-ai-executor-implementation",
@@ -655,6 +687,9 @@
     "video-wgqdaqqto90",
     "video-o6d15v1zy0"
   ],
+  "aba": [
+    "doc-ai-assistant-chat"
+  ],
   "abaixo": [
     "doc-ai-context",
     "doc-ai-development-orchestration",
@@ -666,6 +701,7 @@
   ],
   "aberta": [
     "doc-ai-provider-connectors",
+    "doc-ai-assistant-chat",
     "doc-project-status"
   ],
   "aberto": [
@@ -687,6 +723,7 @@
     "doc-project-status"
   ],
   "abra": [
+    "doc-ai-assistant-chat",
     "doc-ai-module-workplan",
     "doc-vision"
   ],
@@ -697,6 +734,7 @@
     "doc-ai-module-workplan"
   ],
   "abrir": [
+    "doc-ai-assistant-chat",
     "doc-ai-module-workplan",
     "doc-project-roadmap"
   ],
@@ -737,6 +775,7 @@
   ],
   "aceita": [
     "doc-ai-provider-connectors",
+    "doc-ai-assistant-chat",
     "doc-node-registry",
     "doc-project-status"
   ],
@@ -776,6 +815,7 @@
   ],
   "acess": [
     "doc-ai-provider-connectors",
+    "doc-ai-assistant-chat",
     "doc-ai-workflow",
     "doc-vision"
   ],
@@ -982,6 +1022,7 @@
   "administrador": [
     "doc-ai-context",
     "doc-ai-provider-connectors",
+    "doc-ai-assistant-chat",
     "doc-ai-executor-implementation",
     "doc-module-map",
     "doc-node-registry",
@@ -996,6 +1037,7 @@
   "administrativa": [
     "doc-ai-context",
     "doc-ai-provider-connectors",
+    "doc-ai-assistant-chat",
     "doc-module-map",
     "doc-project-status",
     "doc-project-roadmap"
@@ -1099,6 +1141,7 @@
   ],
   "aguarda": [
     "doc-ai-provider-connectors",
+    "doc-ai-assistant-chat",
     "doc-ai-workflow",
     "doc-module-map",
     "doc-project-status"
@@ -1125,6 +1168,9 @@
     "video-gq3bewdjeos",
     "video-wgqdaqqto90",
     "video-o6d15v1zy0"
+  ],
+  "ai_assistant_chat": [
+    "doc-ai-context"
   ],
   "ai_development_orchestration": [
     "doc-ai-context",
@@ -1165,6 +1211,7 @@
   ],
   "ai_provider_connectors": [
     "doc-ai-context",
+    "doc-ai-assistant-chat",
     "doc-project-status",
     "doc-project-roadmap"
   ],
@@ -1246,7 +1293,8 @@
     "doc-vision"
   ],
   "alias": [
-    "doc-ai-provider-connectors"
+    "doc-ai-provider-connectors",
+    "doc-ai-assistant-chat"
   ],
   "alimenta": [
     "doc-hardware-telemetry",
@@ -1431,6 +1479,12 @@
     "doc-project-status",
     "doc-project-roadmap"
   ],
+  "anexados": [
+    "doc-ai-assistant-chat"
+  ],
+  "anexos": [
+    "doc-ai-assistant-chat"
+  ],
   "another": [
     "ai-gateway-security-boundaries",
     "local-inference-hardware-fit"
@@ -1449,6 +1503,7 @@
     "doc-project-status"
   ],
   "anteriores": [
+    "doc-ai-assistant-chat",
     "doc-ai-development-orchestration",
     "doc-ai-executor-implementation",
     "doc-project-status"
@@ -1484,6 +1539,7 @@
     "doc-node-registry"
   ],
   "antigo": [
+    "doc-ai-assistant-chat",
     "doc-node-registry",
     "doc-project-status",
     "doc-vision"
@@ -1514,6 +1570,7 @@
   ],
   "ao": [
     "doc-ai-provider-connectors",
+    "doc-ai-assistant-chat",
     "doc-ai-development-orchestration",
     "doc-ai-executor-implementation",
     "doc-ai-module-workplan",
@@ -1554,6 +1611,9 @@
     "doc-ai-development-orchestration",
     "doc-hardware-telemetry"
   ],
+  "aparece": [
+    "doc-ai-assistant-chat"
+  ],
   "aparecem": [
     "doc-hardware-telemetry"
   ],
@@ -1573,6 +1633,7 @@
   "api": [
     "doc-ai-context",
     "doc-ai-provider-connectors",
+    "doc-ai-assistant-chat",
     "doc-ai-development-orchestration",
     "doc-ai-executor-implementation",
     "doc-ai-module-workplan",
@@ -1783,6 +1844,7 @@
   "arquivo": [
     "doc-ai-context",
     "doc-ai-provider-connectors",
+    "doc-ai-assistant-chat",
     "doc-ai-module-workplan",
     "doc-module-map",
     "doc-node-registry",
@@ -1790,6 +1852,7 @@
     "ref-multipaz-developer-website"
   ],
   "arquivos": [
+    "doc-ai-assistant-chat",
     "doc-ai-workflow",
     "doc-ai-development-orchestration",
     "doc-ai-executor-implementation",
@@ -1823,6 +1886,7 @@
   ],
   "as": [
     "doc-ai-provider-connectors",
+    "doc-ai-assistant-chat",
     "doc-ai-development-orchestration",
     "doc-ai-executor-implementation",
     "doc-ai-module-workplan",
@@ -1878,6 +1942,7 @@
     "multimodal-assistant-demo"
   ],
   "assistente": [
+    "doc-ai-assistant-chat",
     "doc-vision"
   ],
   "associa": [
@@ -1903,12 +1968,14 @@
   ],
   "astec10": [
     "doc-ai-provider-connectors",
-    "doc-node-registry"
+    "doc-node-registry",
+    "doc-project-status"
   ],
   "asynchronous": [
     "ai-development-persistent-worker"
   ],
   "at": [
+    "doc-ai-assistant-chat",
     "doc-ai-workflow",
     "doc-ai-executor-implementation",
     "doc-module-map",
@@ -2178,6 +2245,9 @@
     "video-gq3bewdjeos",
     "video-wgqdaqqto90"
   ],
+  "automatizados": [
+    "doc-ai-assistant-chat"
+  ],
   "automatizar": [
     "doc-vision"
   ],
@@ -2252,7 +2322,9 @@
     "doc-project-roadmap"
   ],
   "backend": [
+    "doc-ai-context",
     "doc-ai-provider-connectors",
+    "doc-ai-assistant-chat",
     "doc-ai-module-workplan",
     "doc-module-map",
     "doc-node-registry",
@@ -2540,6 +2612,7 @@
     "doc-node-registry"
   ],
   "bot": [
+    "doc-ai-assistant-chat",
     "doc-project-status"
   ],
   "boundaries": [
@@ -2622,6 +2695,7 @@
     "doc-hardware-telemetry"
   ],
   "build": [
+    "doc-ai-context",
     "doc-ai-module-workplan",
     "doc-video-research-index",
     "doc-project-status",
@@ -2638,6 +2712,7 @@
     "doc-ai-development-orchestration"
   ],
   "busca": [
+    "doc-ai-assistant-chat",
     "doc-ai-workflow",
     "doc-video-research-index",
     "doc-vision",
@@ -2660,6 +2735,7 @@
   ],
   "bytes": [
     "doc-ai-provider-connectors",
+    "doc-ai-assistant-chat",
     "ref-multipaz-developer-website"
   ],
   "c": [
@@ -2698,6 +2774,7 @@
   ],
   "cada": [
     "doc-ai-provider-connectors",
+    "doc-ai-assistant-chat",
     "doc-ai-workflow",
     "doc-ai-development-orchestration",
     "doc-ai-executor-implementation",
@@ -2730,6 +2807,7 @@
   "cadastro": [
     "doc-ai-context",
     "doc-ai-provider-connectors",
+    "doc-ai-assistant-chat",
     "doc-ai-executor-implementation",
     "doc-ai-module-workplan",
     "doc-module-map",
@@ -2772,6 +2850,7 @@
     "video-wgqdaqqto90"
   ],
   "caminho": [
+    "doc-ai-assistant-chat",
     "doc-ai-development-orchestration",
     "doc-ai-executor-implementation",
     "doc-ai-module-workplan",
@@ -2821,6 +2900,7 @@
   "cancelamento": [
     "doc-ai-context",
     "doc-ai-provider-connectors",
+    "doc-ai-assistant-chat",
     "doc-ai-development-orchestration",
     "doc-ai-executor-implementation",
     "doc-module-map",
@@ -2839,9 +2919,11 @@
     "doc-project-status"
   ],
   "candidato": [
+    "doc-ai-context",
     "doc-ai-provider-connectors",
     "doc-module-map",
     "doc-node-registry",
+    "doc-project-status",
     "doc-project-roadmap"
   ],
   "capabilities": [
@@ -2953,6 +3035,7 @@
     "doc-vision"
   ],
   "celeron": [
+    "doc-ai-assistant-chat",
     "doc-hardware-telemetry"
   ],
   "celular": [
@@ -2993,6 +3076,7 @@
   "chamada": [
     "doc-ai-context",
     "doc-ai-provider-connectors",
+    "doc-ai-assistant-chat",
     "doc-ai-development-orchestration",
     "doc-ai-executor-implementation",
     "doc-ai-module-workplan",
@@ -3017,6 +3101,9 @@
   "chamador": [
     "doc-ai-provider-connectors"
   ],
+  "chamados": [
+    "doc-ai-assistant-chat"
+  ],
   "chamar": [
     "doc-ai-provider-connectors",
     "doc-ai-executor-implementation",
@@ -3031,7 +3118,9 @@
   ],
   "chat": [
     "doc-ai-provider-connectors",
+    "doc-ai-assistant-chat",
     "doc-ai-executor-implementation",
+    "doc-project-status",
     "ref-multipaz-developer-website",
     "ai-development-persistent-worker"
   ],
@@ -3168,6 +3257,7 @@
     "doc-ai-development-orchestration"
   ],
   "cita": [
+    "doc-ai-assistant-chat",
     "doc-ai-workflow",
     "doc-module-map",
     "doc-project-status",
@@ -3195,10 +3285,12 @@
   ],
   "classes": [
     "doc-ai-provider-connectors",
+    "doc-ai-assistant-chat",
     "doc-video-research-index",
     "video-rpgjhrunbxo"
   ],
   "classifica": [
+    "doc-ai-assistant-chat",
     "doc-ai-executor-implementation",
     "doc-hardware-telemetry",
     "doc-project-roadmap",
@@ -3263,6 +3355,7 @@
     "doc-ai-provider-connectors"
   ],
   "cobre": [
+    "doc-ai-assistant-chat",
     "doc-project-status"
   ],
   "cobrem": [
@@ -3297,6 +3390,7 @@
   ],
   "coleta": [
     "doc-ai-provider-connectors",
+    "doc-ai-assistant-chat",
     "doc-module-map",
     "doc-node-registry",
     "doc-hardware-telemetry",
@@ -3321,6 +3415,7 @@
   "com": [
     "doc-ai-context",
     "doc-ai-provider-connectors",
+    "doc-ai-assistant-chat",
     "doc-ai-workflow",
     "doc-ai-development-orchestration",
     "doc-ai-executor-implementation",
@@ -3342,6 +3437,7 @@
     "video-gq3bewdjeos"
   ],
   "comando": [
+    "doc-ai-assistant-chat",
     "doc-ai-development-orchestration",
     "doc-module-map",
     "doc-node-registry",
@@ -3432,6 +3528,7 @@
   "como": [
     "doc-ai-context",
     "doc-ai-provider-connectors",
+    "doc-ai-assistant-chat",
     "doc-ai-workflow",
     "doc-ai-development-orchestration",
     "doc-ai-executor-implementation",
@@ -3523,6 +3620,9 @@
     "doc-ai-provider-connectors",
     "video-o6d15v1zy0"
   ],
+  "compila": [
+    "doc-project-status"
+  ],
   "completa": [
     "doc-ai-context",
     "doc-ai-module-workplan",
@@ -3572,6 +3672,7 @@
   ],
   "compose": [
     "doc-ai-provider-connectors",
+    "doc-ai-assistant-chat",
     "doc-ai-development-orchestration",
     "doc-ai-module-workplan",
     "doc-module-map",
@@ -3657,6 +3758,7 @@
     "doc-project-roadmap"
   ],
   "concorr": [
+    "doc-project-status",
     "doc-project-roadmap"
   ],
   "concorrentes": [
@@ -3694,6 +3796,7 @@
   ],
   "conex": [
     "doc-ai-provider-connectors",
+    "doc-ai-assistant-chat",
     "doc-module-map",
     "doc-node-registry",
     "doc-vision"
@@ -3757,6 +3860,7 @@
   "configura": [
     "doc-ai-context",
     "doc-ai-provider-connectors",
+    "doc-ai-assistant-chat",
     "doc-ai-workflow",
     "doc-ai-development-orchestration",
     "doc-ai-executor-implementation",
@@ -3810,6 +3914,7 @@
   ],
   "confirma": [
     "doc-ai-provider-connectors",
+    "doc-ai-assistant-chat",
     "doc-ai-development-orchestration",
     "doc-ai-executor-implementation",
     "doc-node-registry",
@@ -3851,6 +3956,7 @@
   ],
   "confirme": [
     "doc-ai-provider-connectors",
+    "doc-ai-assistant-chat",
     "doc-ai-executor-implementation"
   ],
   "confirmed": [
@@ -3884,7 +3990,8 @@
     "doc-ai-workflow"
   ],
   "conhecidos": [
-    "doc-ai-provider-connectors"
+    "doc-ai-provider-connectors",
+    "doc-ai-assistant-chat"
   ],
   "conhecimento": [
     "doc-ai-workflow",
@@ -3928,6 +4035,9 @@
   "conservar": [
     "doc-ai-workflow"
   ],
+  "considera": [
+    "doc-ai-assistant-chat"
+  ],
   "consistente": [
     "doc-ai-context",
     "doc-project-status",
@@ -3969,6 +4079,7 @@
   ],
   "consulta": [
     "doc-ai-provider-connectors",
+    "doc-ai-assistant-chat",
     "doc-ai-workflow",
     "doc-ai-executor-implementation",
     "doc-module-map",
@@ -4000,6 +4111,7 @@
   "consulte": [
     "doc-ai-context",
     "doc-ai-provider-connectors",
+    "doc-ai-assistant-chat",
     "doc-ai-development-orchestration",
     "doc-video-research-index",
     "doc-module-map",
@@ -4054,6 +4166,7 @@
   ],
   "conte": [
     "doc-ai-provider-connectors",
+    "doc-ai-assistant-chat",
     "doc-ai-workflow",
     "doc-ai-development-orchestration",
     "doc-ai-executor-implementation",
@@ -4104,6 +4217,7 @@
   "continuam": [
     "doc-ai-context",
     "doc-ai-provider-connectors",
+    "doc-ai-assistant-chat",
     "doc-ai-development-orchestration",
     "doc-node-registry",
     "doc-project-status",
@@ -4114,6 +4228,9 @@
     "doc-hardware-telemetry",
     "doc-vision",
     "ref-multipaz-developer-website"
+  ],
+  "continuidade": [
+    "doc-ai-assistant-chat"
   ],
   "contornar": [
     "doc-ai-development-orchestration",
@@ -4198,10 +4315,15 @@
     "multimodal-assistant-demo"
   ],
   "conversa": [
+    "doc-ai-assistant-chat",
     "doc-ai-workflow"
   ],
   "conversacional": [
     "doc-vision"
+  ],
+  "conversar": [
+    "doc-ai-context",
+    "doc-ai-assistant-chat"
   ],
   "conversas": [
     "doc-ai-module-workplan"
@@ -4243,6 +4365,7 @@
     "doc-project-status"
   ],
   "corpo": [
+    "doc-ai-assistant-chat",
     "doc-node-registry",
     "ref-multipaz-developer-website"
   ],
@@ -4314,7 +4437,8 @@
     "local-inference-hardware-fit"
   ],
   "cpp": [
-    "doc-ai-provider-connectors"
+    "doc-ai-provider-connectors",
+    "doc-ai-assistant-chat"
   ],
   "cpu": [
     "doc-ai-provider-connectors",
@@ -4403,6 +4527,7 @@
     "doc-vision"
   ],
   "crie": [
+    "doc-ai-assistant-chat",
     "doc-ai-executor-implementation"
   ],
   "criou": [
@@ -4456,6 +4581,7 @@
   ],
   "curta": [
     "doc-ai-context",
+    "doc-ai-assistant-chat",
     "doc-ai-workflow",
     "doc-ai-development-orchestration",
     "doc-hardware-telemetry"
@@ -4465,6 +4591,9 @@
   ],
   "curto": [
     "doc-ai-development-orchestration"
+  ],
+  "curtos": [
+    "doc-ai-assistant-chat"
   ],
   "custo": [
     "doc-ai-provider-connectors",
@@ -4489,6 +4618,7 @@
   "da": [
     "doc-ai-context",
     "doc-ai-provider-connectors",
+    "doc-ai-assistant-chat",
     "doc-ai-workflow",
     "doc-ai-development-orchestration",
     "doc-ai-executor-implementation",
@@ -4511,6 +4641,7 @@
   "dados": [
     "doc-ai-context",
     "doc-ai-provider-connectors",
+    "doc-ai-assistant-chat",
     "doc-ai-workflow",
     "doc-ai-development-orchestration",
     "doc-ai-executor-implementation",
@@ -4531,7 +4662,9 @@
     "ref-multipaz-developer-website"
   ],
   "dashboard": [
+    "doc-ai-context",
     "doc-ai-provider-connectors",
+    "doc-ai-assistant-chat",
     "doc-ai-workflow",
     "doc-ai-executor-implementation",
     "doc-ai-module-workplan",
@@ -4572,6 +4705,7 @@
   "de": [
     "doc-ai-context",
     "doc-ai-provider-connectors",
+    "doc-ai-assistant-chat",
     "doc-ai-workflow",
     "doc-ai-development-orchestration",
     "doc-ai-executor-implementation",
@@ -4842,6 +4976,7 @@
     "doc-module-map"
   ],
   "desativa": [
+    "doc-ai-assistant-chat",
     "doc-project-status"
   ],
   "desatualizada": [
@@ -5003,8 +5138,8 @@
     "doc-ai-context"
   ],
   "desta": [
-    "doc-node-registry",
-    "doc-project-status"
+    "doc-ai-assistant-chat",
+    "doc-node-registry"
   ],
   "deste": [
     "doc-ai-workflow",
@@ -5059,6 +5194,7 @@
   ],
   "deve": [
     "doc-ai-context",
+    "doc-ai-assistant-chat",
     "doc-ai-workflow",
     "doc-ai-development-orchestration",
     "doc-ai-executor-implementation",
@@ -5354,6 +5490,7 @@
   "do": [
     "doc-ai-context",
     "doc-ai-provider-connectors",
+    "doc-ai-assistant-chat",
     "doc-ai-workflow",
     "doc-ai-development-orchestration",
     "doc-ai-executor-implementation",
@@ -5384,6 +5521,7 @@
   ],
   "docs": [
     "doc-ai-provider-connectors",
+    "doc-ai-assistant-chat",
     "doc-ai-workflow",
     "doc-ai-development-orchestration",
     "doc-ai-executor-implementation",
@@ -5401,6 +5539,7 @@
   ],
   "documenta": [
     "doc-ai-context",
+    "doc-ai-assistant-chat",
     "doc-ai-workflow",
     "doc-ai-development-orchestration",
     "doc-ai-module-workplan",
@@ -5450,6 +5589,7 @@
   ],
   "documentos": [
     "doc-ai-context",
+    "doc-ai-assistant-chat",
     "doc-vision",
     "ref-multipaz-developer-website"
   ],
@@ -5573,6 +5713,7 @@
   "e": [
     "doc-ai-context",
     "doc-ai-provider-connectors",
+    "doc-ai-assistant-chat",
     "doc-ai-workflow",
     "doc-ai-development-orchestration",
     "doc-ai-executor-implementation",
@@ -5636,6 +5777,7 @@
     "doc-project-roadmap"
   ],
   "ele": [
+    "doc-ai-assistant-chat",
     "doc-ai-development-orchestration",
     "doc-ai-executor-implementation",
     "doc-module-map",
@@ -5651,6 +5793,7 @@
   "em": [
     "doc-ai-context",
     "doc-ai-provider-connectors",
+    "doc-ai-assistant-chat",
     "doc-ai-workflow",
     "doc-ai-development-orchestration",
     "doc-ai-executor-implementation",
@@ -5696,6 +5839,9 @@
   ],
   "empacotadas": [
     "doc-hardware-telemetry"
+  ],
+  "empacotados": [
+    "doc-ai-assistant-chat"
   ],
   "empilhados": [
     "doc-ai-context",
@@ -5754,6 +5900,7 @@
   ],
   "endpoint": [
     "doc-ai-provider-connectors",
+    "doc-ai-assistant-chat",
     "doc-ai-executor-implementation",
     "doc-ai-module-workplan",
     "doc-video-research-index",
@@ -5784,6 +5931,7 @@
   ],
   "enquanto": [
     "doc-ai-context",
+    "doc-ai-assistant-chat",
     "doc-ai-development-orchestration",
     "doc-ai-executor-implementation",
     "doc-ai-module-workplan",
@@ -5833,6 +5981,7 @@
   "entre": [
     "doc-ai-context",
     "doc-ai-provider-connectors",
+    "doc-ai-assistant-chat",
     "doc-ai-workflow",
     "doc-ai-development-orchestration",
     "doc-module-map",
@@ -5843,6 +5992,7 @@
     "ref-multipaz-developer-website"
   ],
   "entrega": [
+    "doc-ai-assistant-chat",
     "doc-ai-development-orchestration",
     "doc-ai-module-workplan",
     "doc-node-registry",
@@ -5875,6 +6025,7 @@
   "envia": [
     "doc-ai-context",
     "doc-ai-provider-connectors",
+    "doc-ai-assistant-chat",
     "doc-ai-executor-implementation",
     "doc-ai-module-workplan",
     "doc-module-map",
@@ -5893,6 +6044,7 @@
     "doc-video-research-index"
   ],
   "enviar": [
+    "doc-ai-assistant-chat",
     "doc-ai-development-orchestration",
     "doc-module-map",
     "doc-node-registry",
@@ -5933,6 +6085,7 @@
     "doc-ai-development-orchestration",
     "doc-ai-executor-implementation",
     "doc-ai-module-workplan",
+    "doc-project-status",
     "doc-project-roadmap"
   ],
   "errors": [
@@ -6038,6 +6191,7 @@
     "doc-video-research-index"
   ],
   "espera": [
+    "doc-ai-assistant-chat",
     "doc-ai-workflow",
     "doc-project-status"
   ],
@@ -6062,6 +6216,7 @@
   ],
   "esse": [
     "doc-ai-provider-connectors",
+    "doc-ai-assistant-chat",
     "doc-ai-development-orchestration",
     "doc-ai-executor-implementation",
     "doc-ai-module-workplan",
@@ -6083,6 +6238,7 @@
   "est": [
     "doc-ai-context",
     "doc-ai-provider-connectors",
+    "doc-ai-assistant-chat",
     "doc-ai-workflow",
     "doc-ai-development-orchestration",
     "doc-ai-executor-implementation",
@@ -6098,6 +6254,7 @@
   ],
   "esta": [
     "doc-ai-provider-connectors",
+    "doc-ai-assistant-chat",
     "doc-ai-development-orchestration",
     "doc-node-registry",
     "doc-hardware-telemetry",
@@ -6141,6 +6298,7 @@
     "doc-project-roadmap"
   ],
   "estar": [
+    "doc-ai-assistant-chat",
     "doc-ai-development-orchestration"
   ],
   "estava": [
@@ -6214,6 +6372,7 @@
     "doc-project-roadmap"
   ],
   "etapa": [
+    "doc-ai-assistant-chat",
     "doc-ai-development-orchestration",
     "doc-ai-executor-implementation",
     "doc-ai-module-workplan",
@@ -6331,6 +6490,7 @@
   "execu": [
     "doc-ai-context",
     "doc-ai-provider-connectors",
+    "doc-ai-assistant-chat",
     "doc-ai-development-orchestration",
     "doc-ai-executor-implementation",
     "doc-ai-module-workplan",
@@ -6358,6 +6518,7 @@
     "doc-project-roadmap"
   ],
   "executado": [
+    "doc-ai-assistant-chat",
     "doc-ai-development-orchestration",
     "doc-module-map",
     "doc-project-status"
@@ -6393,6 +6554,7 @@
   "executor": [
     "doc-ai-context",
     "doc-ai-provider-connectors",
+    "doc-ai-assistant-chat",
     "doc-ai-workflow",
     "doc-ai-development-orchestration",
     "doc-ai-executor-implementation",
@@ -6424,6 +6586,9 @@
   "exibida": [
     "doc-ai-executor-implementation"
   ],
+  "exibido": [
+    "doc-ai-assistant-chat"
+  ],
   "exibir": [
     "doc-project-status",
     "doc-project-roadmap"
@@ -6437,6 +6602,7 @@
   ],
   "exige": [
     "doc-ai-provider-connectors",
+    "doc-ai-assistant-chat",
     "doc-ai-development-orchestration",
     "doc-ai-executor-implementation",
     "doc-ai-module-workplan",
@@ -6507,6 +6673,7 @@
   "expl": [
     "doc-ai-context",
     "doc-ai-provider-connectors",
+    "doc-ai-assistant-chat",
     "doc-ai-development-orchestration",
     "doc-ai-executor-implementation",
     "doc-ai-module-workplan",
@@ -6638,6 +6805,9 @@
   "extracted": [
     "video-z3wpoywp358",
     "video-gq3bewdjeos"
+  ],
+  "extrai": [
+    "doc-ai-assistant-chat"
   ],
   "extrair": [
     "doc-ai-workflow",
@@ -6879,12 +7049,14 @@
   "fica": [
     "doc-ai-context",
     "doc-ai-provider-connectors",
+    "doc-ai-assistant-chat",
     "doc-ai-executor-implementation",
     "doc-node-registry",
     "nivus-mobile-battery-relay",
     "ref-multipaz-developer-website"
   ],
   "ficam": [
+    "doc-ai-context",
     "doc-ai-provider-connectors",
     "doc-ai-workflow",
     "doc-node-registry",
@@ -6999,6 +7171,9 @@
     "doc-ai-provider-connectors",
     "doc-vision"
   ],
+  "focados": [
+    "doc-project-status"
+  ],
   "foi": [
     "doc-ai-context",
     "doc-ai-provider-connectors",
@@ -7014,6 +7189,7 @@
   ],
   "fonte": [
     "doc-ai-context",
+    "doc-ai-assistant-chat",
     "doc-ai-workflow",
     "doc-ai-development-orchestration",
     "doc-ai-module-workplan",
@@ -7053,6 +7229,7 @@
   ],
   "fora": [
     "doc-ai-provider-connectors",
+    "doc-ai-assistant-chat",
     "doc-module-map",
     "doc-node-registry",
     "doc-project-status",
@@ -7147,6 +7324,9 @@
     "ai-gateway-security-boundaries",
     "local-inference-hardware-fit",
     "video-o6d15v1zy0"
+  ],
+  "frente": [
+    "doc-ai-assistant-chat"
   ],
   "frescor": [
     "doc-hardware-telemetry",
@@ -7406,6 +7586,7 @@
   "github": [
     "doc-ai-context",
     "doc-ai-provider-connectors",
+    "doc-ai-assistant-chat",
     "doc-ai-workflow",
     "doc-ai-development-orchestration",
     "doc-ai-executor-implementation",
@@ -7603,6 +7784,7 @@
   ],
   "habilitado": [
     "doc-ai-provider-connectors",
+    "doc-ai-assistant-chat",
     "doc-ai-development-orchestration",
     "doc-vision"
   ],
@@ -7613,7 +7795,8 @@
     "doc-vision"
   ],
   "habilite": [
-    "doc-ai-provider-connectors"
+    "doc-ai-provider-connectors",
+    "doc-ai-assistant-chat"
   ],
   "handles": [
     "ai-development-persistent-worker"
@@ -7714,6 +7897,7 @@
   ],
   "hist": [
     "doc-ai-context",
+    "doc-ai-assistant-chat",
     "doc-ai-development-orchestration",
     "doc-module-map",
     "doc-node-registry",
@@ -7836,6 +8020,7 @@
     "doc-module-map"
   ],
   "houver": [
+    "doc-ai-assistant-chat",
     "doc-ai-workflow",
     "doc-project-status",
     "doc-vision"
@@ -7852,6 +8037,7 @@
   ],
   "http": [
     "doc-ai-provider-connectors",
+    "doc-ai-assistant-chat",
     "doc-ai-development-orchestration",
     "doc-ai-executor-implementation",
     "doc-module-map",
@@ -7863,6 +8049,7 @@
   "https": [
     "doc-ai-context",
     "doc-ai-provider-connectors",
+    "doc-ai-assistant-chat",
     "doc-ai-development-orchestration",
     "doc-ai-executor-implementation",
     "doc-video-research-index",
@@ -7920,6 +8107,7 @@
   "ia": [
     "doc-ai-context",
     "doc-ai-provider-connectors",
+    "doc-ai-assistant-chat",
     "doc-ai-workflow",
     "doc-ai-development-orchestration",
     "doc-ai-executor-implementation",
@@ -7931,6 +8119,11 @@
     "video-o6d15v1zy0"
   ],
   "iana": [
+    "doc-project-status"
+  ],
+  "ianivus": [
+    "doc-ai-context",
+    "doc-ai-assistant-chat",
     "doc-project-status"
   ],
   "ias": [
@@ -8047,6 +8240,7 @@
     "doc-node-registry"
   ],
   "imagem": [
+    "doc-ai-assistant-chat",
     "doc-vision"
   ],
   "imagens": [
@@ -8077,6 +8271,7 @@
   ],
   "implanta": [
     "doc-ai-provider-connectors",
+    "doc-ai-assistant-chat",
     "doc-ai-development-orchestration",
     "doc-ai-executor-implementation",
     "doc-module-map",
@@ -8286,6 +8481,7 @@
   "infer": [
     "doc-ai-context",
     "doc-ai-provider-connectors",
+    "doc-ai-assistant-chat",
     "doc-ai-workflow",
     "doc-ai-development-orchestration",
     "doc-ai-executor-implementation",
@@ -8395,6 +8591,7 @@
   ],
   "iniciar": [
     "doc-ai-provider-connectors",
+    "doc-ai-assistant-chat",
     "doc-ai-module-workplan",
     "doc-node-registry",
     "doc-project-status"
@@ -8445,6 +8642,7 @@
   "instalado": [
     "doc-ai-context",
     "doc-ai-provider-connectors",
+    "doc-ai-assistant-chat",
     "doc-ai-module-workplan",
     "doc-module-map",
     "doc-project-status",
@@ -8632,6 +8830,7 @@
   "interface": [
     "doc-ai-context",
     "doc-ai-provider-connectors",
+    "doc-ai-assistant-chat",
     "doc-ai-development-orchestration",
     "doc-ai-module-workplan",
     "doc-video-research-index",
@@ -8659,6 +8858,7 @@
   ],
   "interna": [
     "doc-ai-provider-connectors",
+    "doc-ai-assistant-chat",
     "doc-video-research-index",
     "doc-hardware-telemetry",
     "doc-project-status",
@@ -8680,6 +8880,7 @@
   ],
   "interno": [
     "doc-ai-provider-connectors",
+    "doc-ai-assistant-chat",
     "doc-project-status"
   ],
   "internos": [
@@ -8940,8 +9141,12 @@
   "keyless": [
     "ai-gateway-security-boundaries"
   ],
+  "kib": [
+    "doc-ai-assistant-chat"
+  ],
   "knowledge": [
     "doc-ai-context",
+    "doc-ai-assistant-chat",
     "doc-ai-workflow",
     "doc-video-research-index",
     "doc-module-map",
@@ -9066,6 +9271,9 @@
   "leia": [
     "doc-ai-context",
     "doc-ai-workflow"
+  ],
+  "leitor": [
+    "doc-ai-assistant-chat"
   ],
   "leitura": [
     "doc-ai-context",
@@ -9232,6 +9440,7 @@
   "limites": [
     "doc-ai-context",
     "doc-ai-provider-connectors",
+    "doc-ai-assistant-chat",
     "doc-ai-workflow",
     "doc-ai-development-orchestration",
     "doc-ai-executor-implementation",
@@ -9254,6 +9463,7 @@
     "ai-development-persistent-worker"
   ],
   "limpa": [
+    "doc-ai-assistant-chat",
     "doc-project-status"
   ],
   "limpar": [
@@ -9277,6 +9487,7 @@
     "doc-hardware-telemetry"
   ],
   "linhas": [
+    "doc-ai-assistant-chat",
     "doc-node-registry"
   ],
   "link": [
@@ -9350,7 +9561,8 @@
     "doc-ai-workflow"
   ],
   "llama": [
-    "doc-ai-provider-connectors"
+    "doc-ai-provider-connectors",
+    "doc-ai-assistant-chat"
   ],
   "llc": [
     "doc-ai-development-orchestration"
@@ -9367,6 +9579,7 @@
   "locais": [
     "doc-ai-context",
     "doc-ai-provider-connectors",
+    "doc-ai-assistant-chat",
     "doc-ai-development-orchestration",
     "doc-video-research-index",
     "doc-module-map",
@@ -9379,6 +9592,7 @@
   "local": [
     "doc-ai-context",
     "doc-ai-provider-connectors",
+    "doc-ai-assistant-chat",
     "doc-ai-workflow",
     "doc-ai-development-orchestration",
     "doc-ai-executor-implementation",
@@ -9528,6 +9742,7 @@
     "ai-development-persistent-worker"
   ],
   "mant": [
+    "doc-ai-assistant-chat",
     "doc-ai-development-orchestration",
     "doc-video-research-index",
     "doc-module-map",
@@ -9548,6 +9763,7 @@
   ],
   "mantenha": [
     "doc-ai-context",
+    "doc-ai-assistant-chat",
     "doc-ai-development-orchestration"
   ],
   "manter": [
@@ -9626,11 +9842,13 @@
     "doc-module-map"
   ],
   "marque": [
+    "doc-ai-assistant-chat",
     "doc-ai-executor-implementation"
   ],
   "mas": [
     "doc-ai-context",
     "doc-ai-provider-connectors",
+    "doc-ai-assistant-chat",
     "doc-ai-development-orchestration",
     "doc-ai-executor-implementation",
     "doc-ai-module-workplan",
@@ -9677,6 +9895,7 @@
   "md": [
     "doc-ai-context",
     "doc-ai-provider-connectors",
+    "doc-ai-assistant-chat",
     "doc-ai-workflow",
     "doc-ai-development-orchestration",
     "doc-ai-module-workplan",
@@ -9751,6 +9970,7 @@
     "doc-project-status"
   ],
   "mem": [
+    "doc-ai-assistant-chat",
     "doc-ai-workflow",
     "doc-ai-development-orchestration",
     "doc-ai-executor-implementation",
@@ -9780,6 +10000,7 @@
     "nivus-mobile-battery-relay"
   ],
   "mensagens": [
+    "doc-ai-assistant-chat",
     "doc-ai-development-orchestration",
     "doc-ai-module-workplan"
   ],
@@ -9825,6 +10046,7 @@
     "doc-vision"
   ],
   "mesma": [
+    "doc-ai-assistant-chat",
     "doc-ai-development-orchestration",
     "doc-ai-executor-implementation",
     "doc-ai-module-workplan",
@@ -9833,6 +10055,7 @@
   ],
   "mesmo": [
     "doc-ai-provider-connectors",
+    "doc-ai-assistant-chat",
     "doc-ai-development-orchestration",
     "doc-module-map",
     "doc-node-registry",
@@ -9860,6 +10083,7 @@
   "metadados": [
     "doc-ai-context",
     "doc-ai-provider-connectors",
+    "doc-ai-assistant-chat",
     "doc-ai-workflow",
     "doc-ai-development-orchestration",
     "doc-ai-executor-implementation",
@@ -9961,6 +10185,7 @@
   "modelo": [
     "doc-ai-context",
     "doc-ai-provider-connectors",
+    "doc-ai-assistant-chat",
     "doc-ai-workflow",
     "doc-ai-development-orchestration",
     "doc-ai-executor-implementation",
@@ -10036,6 +10261,7 @@
   ],
   "mostra": [
     "doc-ai-provider-connectors",
+    "doc-ai-assistant-chat",
     "doc-hardware-telemetry",
     "doc-vision"
   ],
@@ -10149,6 +10375,7 @@
   "n": [
     "doc-ai-context",
     "doc-ai-provider-connectors",
+    "doc-ai-assistant-chat",
     "doc-ai-workflow",
     "doc-ai-development-orchestration",
     "doc-ai-executor-implementation",
@@ -10166,6 +10393,7 @@
   "na": [
     "doc-ai-context",
     "doc-ai-provider-connectors",
+    "doc-ai-assistant-chat",
     "doc-ai-workflow",
     "doc-ai-development-orchestration",
     "doc-ai-executor-implementation",
@@ -10208,6 +10436,7 @@
   "navegador": [
     "doc-ai-context",
     "doc-ai-provider-connectors",
+    "doc-ai-assistant-chat",
     "doc-video-research-index",
     "doc-node-registry",
     "doc-project-status",
@@ -10241,6 +10470,7 @@
   "nem": [
     "doc-ai-context",
     "doc-ai-provider-connectors",
+    "doc-ai-assistant-chat",
     "doc-ai-development-orchestration",
     "doc-ai-executor-implementation",
     "doc-ai-module-workplan",
@@ -10271,6 +10501,7 @@
     "doc-vision"
   ],
   "nessa": [
+    "doc-ai-assistant-chat",
     "doc-video-research-index"
   ],
   "nesse": [
@@ -10282,6 +10513,7 @@
   ],
   "nesta": [
     "doc-ai-development-orchestration",
+    "doc-project-status",
     "doc-vision"
   ],
   "neste": [
@@ -10330,6 +10562,7 @@
   "nivus": [
     "doc-ai-context",
     "doc-ai-provider-connectors",
+    "doc-ai-assistant-chat",
     "doc-ai-workflow",
     "doc-ai-development-orchestration",
     "doc-ai-executor-implementation",
@@ -10367,6 +10600,7 @@
   "no": [
     "doc-ai-context",
     "doc-ai-provider-connectors",
+    "doc-ai-assistant-chat",
     "doc-ai-development-orchestration",
     "doc-ai-executor-implementation",
     "doc-ai-module-workplan",
@@ -10390,6 +10624,7 @@
   "node": [
     "doc-ai-provider-connectors",
     "doc-node-registry",
+    "doc-project-status",
     "local-inference-hardware-fit",
     "ref-multipaz-developer-website",
     "networked-gpu-versus-task-federation",
@@ -10470,6 +10705,7 @@
     "doc-vision"
   ],
   "nos": [
+    "doc-ai-context",
     "doc-ai-provider-connectors",
     "doc-ai-workflow",
     "doc-ai-development-orchestration",
@@ -10516,6 +10752,7 @@
   "notebook": [
     "doc-ai-context",
     "doc-ai-provider-connectors",
+    "doc-ai-assistant-chat",
     "doc-ai-development-orchestration",
     "doc-ai-executor-implementation",
     "doc-ai-module-workplan",
@@ -10538,6 +10775,7 @@
   "nova": [
     "doc-ai-context",
     "doc-ai-provider-connectors",
+    "doc-ai-assistant-chat",
     "doc-ai-workflow",
     "doc-ai-development-orchestration",
     "doc-ai-executor-implementation",
@@ -10583,6 +10821,7 @@
     "doc-hardware-telemetry"
   ],
   "num": [
+    "doc-ai-assistant-chat",
     "doc-ai-module-workplan",
     "doc-vision"
   ],
@@ -10597,6 +10836,7 @@
   "nunca": [
     "doc-ai-context",
     "doc-ai-provider-connectors",
+    "doc-ai-assistant-chat",
     "doc-ai-executor-implementation",
     "doc-node-registry",
     "doc-hardware-telemetry",
@@ -10621,6 +10861,7 @@
   "o": [
     "doc-ai-context",
     "doc-ai-provider-connectors",
+    "doc-ai-assistant-chat",
     "doc-ai-workflow",
     "doc-ai-development-orchestration",
     "doc-ai-executor-implementation",
@@ -10776,6 +11017,7 @@
   ],
   "ollama": [
     "doc-ai-provider-connectors",
+    "doc-ai-assistant-chat",
     "doc-vision"
   ],
   "omniroute": [
@@ -11026,6 +11268,7 @@
   "os": [
     "doc-ai-context",
     "doc-ai-provider-connectors",
+    "doc-ai-assistant-chat",
     "doc-ai-workflow",
     "doc-ai-development-orchestration",
     "doc-ai-executor-implementation",
@@ -11045,6 +11288,7 @@
   "ou": [
     "doc-ai-context",
     "doc-ai-provider-connectors",
+    "doc-ai-assistant-chat",
     "doc-ai-workflow",
     "doc-ai-development-orchestration",
     "doc-ai-executor-implementation",
@@ -11081,6 +11325,7 @@
   "outro": [
     "doc-ai-context",
     "doc-ai-provider-connectors",
+    "doc-ai-assistant-chat",
     "doc-ai-executor-implementation",
     "doc-project-status"
   ],
@@ -11115,6 +11360,7 @@
   "p": [
     "doc-ai-context",
     "doc-ai-provider-connectors",
+    "doc-ai-assistant-chat",
     "doc-ai-workflow",
     "doc-ai-development-orchestration",
     "doc-ai-executor-implementation",
@@ -11198,11 +11444,13 @@
     "doc-node-registry"
   ],
   "papel": [
-    "doc-node-registry"
+    "doc-node-registry",
+    "doc-project-status"
   ],
   "para": [
     "doc-ai-context",
     "doc-ai-provider-connectors",
+    "doc-ai-assistant-chat",
     "doc-ai-workflow",
     "doc-ai-development-orchestration",
     "doc-ai-executor-implementation",
@@ -11263,6 +11511,9 @@
   "parallelism": [
     "networked-gpu-versus-task-federation"
   ],
+  "parar": [
+    "doc-ai-assistant-chat"
+  ],
   "parcial": [
     "doc-ai-provider-connectors"
   ],
@@ -11293,6 +11544,9 @@
   ],
   "part": [
     "doc-vision"
+  ],
+  "parte": [
+    "doc-ai-assistant-chat"
   ],
   "parti": [
     "doc-project-status"
@@ -11342,6 +11596,7 @@
     "doc-node-registry"
   ],
   "passou": [
+    "doc-ai-context",
     "doc-ai-provider-connectors",
     "doc-ai-development-orchestration",
     "doc-ai-executor-implementation",
@@ -11407,6 +11662,7 @@
     "doc-ai-development-orchestration"
   ],
   "pedido": [
+    "doc-ai-assistant-chat",
     "doc-ai-development-orchestration",
     "doc-project-status"
   ],
@@ -11418,7 +11674,9 @@
     "doc-ai-module-workplan"
   ],
   "pela": [
+    "doc-ai-context",
     "doc-ai-provider-connectors",
+    "doc-ai-assistant-chat",
     "doc-ai-workflow",
     "doc-ai-executor-implementation",
     "doc-ai-module-workplan",
@@ -11433,6 +11691,7 @@
   "pelo": [
     "doc-ai-context",
     "doc-ai-provider-connectors",
+    "doc-ai-assistant-chat",
     "doc-ai-development-orchestration",
     "doc-ai-executor-implementation",
     "doc-video-research-index",
@@ -11513,6 +11772,7 @@
   "perfil": [
     "doc-ai-context",
     "doc-ai-provider-connectors",
+    "doc-ai-assistant-chat",
     "doc-ai-executor-implementation",
     "doc-hardware-telemetry",
     "doc-project-status",
@@ -11520,6 +11780,7 @@
   ],
   "perfis": [
     "doc-ai-provider-connectors",
+    "doc-ai-assistant-chat",
     "doc-ai-executor-implementation",
     "doc-project-roadmap"
   ],
@@ -11533,6 +11794,7 @@
   ],
   "pergunta": [
     "doc-ai-context",
+    "doc-ai-assistant-chat",
     "ref-multipaz-developer-website"
   ],
   "perguntas": [
@@ -11586,6 +11848,7 @@
   ],
   "permite": [
     "doc-ai-provider-connectors",
+    "doc-ai-assistant-chat",
     "doc-module-map",
     "doc-node-registry",
     "doc-project-status",
@@ -11596,7 +11859,8 @@
     "ref-multipaz-developer-website"
   ],
   "permitida": [
-    "doc-ai-provider-connectors"
+    "doc-ai-provider-connectors",
+    "doc-ai-assistant-chat"
   ],
   "permitidas": [
     "doc-ai-provider-connectors",
@@ -11628,6 +11892,7 @@
     "doc-project-roadmap"
   ],
   "persiste": [
+    "doc-ai-assistant-chat",
     "doc-module-map"
   ],
   "persisted": [
@@ -11679,6 +11944,7 @@
     "doc-vision"
   ],
   "pesquisa": [
+    "doc-ai-assistant-chat",
     "doc-video-research-index",
     "doc-vision"
   ],
@@ -11792,6 +12058,7 @@
   ],
   "podem": [
     "doc-ai-provider-connectors",
+    "doc-ai-assistant-chat",
     "doc-ai-development-orchestration",
     "doc-ai-executor-implementation",
     "doc-ai-module-workplan",
@@ -11854,6 +12121,7 @@
   "por": [
     "doc-ai-context",
     "doc-ai-provider-connectors",
+    "doc-ai-assistant-chat",
     "doc-ai-workflow",
     "doc-ai-development-orchestration",
     "doc-ai-executor-implementation",
@@ -11883,6 +12151,7 @@
   "porta": [
     "doc-ai-context",
     "doc-ai-provider-connectors",
+    "doc-ai-assistant-chat",
     "doc-project-status",
     "doc-vision"
   ],
@@ -12006,6 +12275,9 @@
     "doc-ai-provider-connectors",
     "ref-multipaz-developer-website"
   ],
+  "predefinido": [
+    "doc-ai-assistant-chat"
+  ],
   "preenche": [
     "doc-ai-provider-connectors"
   ],
@@ -12026,6 +12298,7 @@
     "doc-hardware-telemetry"
   ],
   "prefira": [
+    "doc-ai-assistant-chat",
     "doc-ai-workflow"
   ],
   "prefixo": [
@@ -12038,6 +12311,7 @@
     "doc-ai-development-orchestration"
   ],
   "preparar": [
+    "doc-ai-assistant-chat",
     "doc-ai-development-orchestration"
   ],
   "presen": [
@@ -12075,6 +12349,7 @@
     "ref-multipaz-developer-website"
   ],
   "preservar": [
+    "doc-ai-assistant-chat",
     "doc-ai-workflow",
     "doc-hardware-telemetry",
     "doc-project-roadmap"
@@ -12111,6 +12386,7 @@
   ],
   "primeiro": [
     "doc-ai-provider-connectors",
+    "doc-ai-assistant-chat",
     "doc-ai-development-orchestration",
     "doc-ai-module-workplan",
     "doc-video-research-index",
@@ -12136,6 +12412,7 @@
     "doc-vision"
   ],
   "privacidade": [
+    "doc-ai-assistant-chat",
     "doc-ai-workflow",
     "doc-video-research-index",
     "doc-vision"
@@ -12287,6 +12564,7 @@
   "prompt": [
     "doc-ai-context",
     "doc-ai-provider-connectors",
+    "doc-ai-assistant-chat",
     "doc-ai-executor-implementation",
     "doc-node-registry",
     "doc-project-status",
@@ -12339,6 +12617,7 @@
     "doc-ai-provider-connectors",
     "doc-ai-development-orchestration",
     "doc-module-map",
+    "doc-project-status",
     "doc-project-roadmap",
     "doc-vision",
     "ref-multipaz-developer-website"
@@ -12362,6 +12641,7 @@
   ],
   "protocolo": [
     "doc-ai-provider-connectors",
+    "doc-ai-assistant-chat",
     "doc-project-roadmap"
   ],
   "protocolos": [
@@ -12381,6 +12661,7 @@
   "provedor": [
     "doc-ai-context",
     "doc-ai-provider-connectors",
+    "doc-ai-assistant-chat",
     "doc-ai-development-orchestration",
     "doc-ai-executor-implementation",
     "doc-video-research-index",
@@ -12393,6 +12674,7 @@
   "provedores": [
     "doc-ai-context",
     "doc-ai-provider-connectors",
+    "doc-ai-assistant-chat",
     "doc-ai-development-orchestration",
     "doc-video-research-index",
     "doc-project-status",
@@ -12435,7 +12717,8 @@
     "doc-project-status"
   ],
   "proxy": [
-    "doc-ai-provider-connectors"
+    "doc-ai-provider-connectors",
+    "doc-ai-assistant-chat"
   ],
   "prs": [
     "doc-ai-workflow",
@@ -12496,6 +12779,7 @@
   "pull": [
     "doc-ai-development-orchestration",
     "doc-ai-executor-implementation",
+    "doc-project-status",
     "ai-development-persistent-worker",
     "video-q-yobcyc71a"
   ],
@@ -12573,6 +12857,7 @@
   "quando": [
     "doc-ai-context",
     "doc-ai-provider-connectors",
+    "doc-ai-assistant-chat",
     "doc-ai-workflow",
     "doc-ai-development-orchestration",
     "doc-ai-executor-implementation",
@@ -12609,6 +12894,7 @@
   "que": [
     "doc-ai-context",
     "doc-ai-provider-connectors",
+    "doc-ai-assistant-chat",
     "doc-ai-workflow",
     "doc-ai-development-orchestration",
     "doc-ai-executor-implementation",
@@ -12667,6 +12953,14 @@
     "local-inference-hardware-fit",
     "networked-gpu-versus-task-federation"
   ],
+  "qwen": [
+    "doc-ai-context",
+    "doc-ai-assistant-chat",
+    "doc-project-status"
+  ],
+  "qwen3": [
+    "doc-ai-assistant-chat"
+  ],
   "r": [
     "doc-ai-context",
     "doc-ai-development-orchestration",
@@ -12674,6 +12968,9 @@
     "doc-video-research-index",
     "doc-module-map",
     "doc-project-status"
+  ],
+  "racioc": [
+    "doc-ai-assistant-chat"
   ],
   "rag": [
     "doc-project-roadmap",
@@ -12705,6 +13002,7 @@
     "ref-multipaz-developer-website"
   ],
   "rascunho": [
+    "doc-ai-assistant-chat",
     "doc-ai-workflow",
     "doc-ai-development-orchestration",
     "doc-ai-executor-implementation",
@@ -12917,6 +13215,7 @@
     "doc-project-status"
   ],
   "recursos": [
+    "doc-ai-assistant-chat",
     "doc-ai-development-orchestration",
     "doc-ai-module-workplan",
     "doc-video-research-index",
@@ -12932,6 +13231,7 @@
   ],
   "rede": [
     "doc-ai-provider-connectors",
+    "doc-ai-assistant-chat",
     "doc-ai-workflow",
     "doc-ai-development-orchestration",
     "doc-video-research-index",
@@ -13006,6 +13306,9 @@
   ],
   "registrados": [
     "doc-hardware-telemetry"
+  ],
+  "registram": [
+    "doc-ai-assistant-chat"
   ],
   "registrando": [
     "doc-ai-development-orchestration"
@@ -13103,6 +13406,9 @@
   "relacionadas": [
     "doc-ai-development-orchestration",
     "ref-multipaz-developer-website"
+  ],
+  "relacionados": [
+    "doc-ai-assistant-chat"
   ],
   "relat": [
     "doc-ai-context",
@@ -13421,6 +13727,9 @@
   "responde": [
     "doc-project-roadmap"
   ],
+  "respondeu": [
+    "doc-project-status"
+  ],
   "respons": [
     "doc-ai-provider-connectors",
     "doc-ai-development-orchestration",
@@ -13445,6 +13754,7 @@
   "resposta": [
     "doc-ai-context",
     "doc-ai-provider-connectors",
+    "doc-ai-assistant-chat",
     "doc-ai-executor-implementation",
     "doc-node-registry",
     "doc-hardware-telemetry",
@@ -13518,6 +13828,7 @@
     "ai-gateway-security-boundaries"
   ],
   "resultado": [
+    "doc-ai-assistant-chat",
     "doc-ai-executor-implementation",
     "doc-ai-module-workplan",
     "doc-module-map",
@@ -13729,6 +14040,9 @@
   "roda": [
     "doc-ai-executor-implementation"
   ],
+  "rodada": [
+    "doc-project-status"
+  ],
   "rodar": [
     "doc-ai-module-workplan"
   ],
@@ -13757,6 +14071,7 @@
   ],
   "rota": [
     "doc-ai-provider-connectors",
+    "doc-ai-assistant-chat",
     "doc-node-registry",
     "doc-project-status",
     "doc-vision"
@@ -13879,6 +14194,7 @@
   "s": [
     "doc-ai-context",
     "doc-ai-provider-connectors",
+    "doc-ai-assistant-chat",
     "doc-ai-workflow",
     "doc-ai-development-orchestration",
     "doc-ai-executor-implementation",
@@ -13913,6 +14229,7 @@
   "sa": [
     "doc-ai-context",
     "doc-ai-provider-connectors",
+    "doc-ai-assistant-chat",
     "doc-ai-development-orchestration",
     "doc-ai-module-workplan",
     "doc-module-map",
@@ -14020,6 +14337,7 @@
   "se": [
     "doc-ai-context",
     "doc-ai-provider-connectors",
+    "doc-ai-assistant-chat",
     "doc-ai-workflow",
     "doc-ai-development-orchestration",
     "doc-ai-executor-implementation",
@@ -14031,6 +14349,9 @@
     "doc-project-roadmap",
     "doc-vision",
     "ref-multipaz-developer-website"
+  ],
+  "searxng": [
+    "doc-ai-assistant-chat"
   ],
   "secondary": [
     "doc-ai-workflow",
@@ -14107,6 +14428,7 @@
     "doc-project-status"
   ],
   "segundos": [
+    "doc-ai-assistant-chat",
     "doc-ai-executor-implementation",
     "doc-node-registry",
     "doc-hardware-telemetry",
@@ -14134,6 +14456,7 @@
     "doc-hardware-telemetry"
   ],
   "seis": [
+    "doc-ai-assistant-chat",
     "doc-project-status",
     "doc-project-roadmap"
   ],
@@ -14159,6 +14482,7 @@
   ],
   "selecionado": [
     "doc-ai-provider-connectors",
+    "doc-ai-assistant-chat",
     "doc-ai-executor-implementation",
     "doc-module-map",
     "doc-hardware-telemetry"
@@ -14195,6 +14519,7 @@
   "sem": [
     "doc-ai-context",
     "doc-ai-provider-connectors",
+    "doc-ai-assistant-chat",
     "doc-ai-workflow",
     "doc-ai-development-orchestration",
     "doc-ai-executor-implementation",
@@ -14348,6 +14673,7 @@
   "ser": [
     "doc-ai-context",
     "doc-ai-provider-connectors",
+    "doc-ai-assistant-chat",
     "doc-ai-workflow",
     "doc-ai-development-orchestration",
     "doc-ai-executor-implementation",
@@ -14392,6 +14718,7 @@
   "servi": [
     "doc-ai-context",
     "doc-ai-provider-connectors",
+    "doc-ai-assistant-chat",
     "doc-ai-executor-implementation",
     "doc-video-research-index",
     "doc-module-map",
@@ -14434,6 +14761,7 @@
     "doc-project-roadmap"
   ],
   "sess": [
+    "doc-ai-assistant-chat",
     "doc-module-map",
     "doc-node-registry",
     "doc-project-status",
@@ -14458,6 +14786,7 @@
   "seu": [
     "doc-ai-context",
     "doc-ai-provider-connectors",
+    "doc-ai-assistant-chat",
     "doc-node-registry",
     "doc-hardware-telemetry",
     "ref-multipaz-developer-website"
@@ -14551,6 +14880,9 @@
     "doc-ai-provider-connectors",
     "nivus-mobile-battery-relay"
   ],
+  "simulado": [
+    "doc-project-status"
+  ],
   "simulados": [
     "doc-ai-context",
     "doc-ai-development-orchestration",
@@ -14591,6 +14923,7 @@
   ],
   "sint": [
     "doc-ai-provider-connectors",
+    "doc-ai-assistant-chat",
     "doc-ai-development-orchestration",
     "doc-ai-executor-implementation",
     "doc-ai-module-workplan",
@@ -14681,6 +15014,7 @@
   ],
   "solicita": [
     "doc-ai-provider-connectors",
+    "doc-ai-assistant-chat",
     "doc-ai-development-orchestration",
     "doc-ai-executor-implementation",
     "doc-module-map",
@@ -14706,6 +15040,7 @@
   "somente": [
     "doc-ai-context",
     "doc-ai-provider-connectors",
+    "doc-ai-assistant-chat",
     "doc-ai-workflow",
     "doc-ai-development-orchestration",
     "doc-ai-executor-implementation",
@@ -15008,6 +15343,7 @@
     "doc-vision"
   ],
   "t": [
+    "doc-ai-assistant-chat",
     "doc-ai-workflow",
     "doc-ai-development-orchestration",
     "doc-video-research-index",
@@ -15044,6 +15380,7 @@
   ],
   "tamb": [
     "doc-ai-provider-connectors",
+    "doc-ai-assistant-chat",
     "doc-ai-development-orchestration",
     "doc-ai-executor-implementation",
     "doc-video-research-index",
@@ -15148,6 +15485,7 @@
   ],
   "tem": [
     "doc-ai-provider-connectors",
+    "doc-ai-assistant-chat",
     "doc-ai-executor-implementation",
     "doc-ai-module-workplan",
     "doc-video-research-index",
@@ -15188,8 +15526,12 @@
   "temperature_source": [
     "doc-hardware-telemetry"
   ],
+  "template": [
+    "doc-ai-assistant-chat"
+  ],
   "tempo": [
     "doc-ai-provider-connectors",
+    "doc-ai-assistant-chat",
     "doc-ai-development-orchestration",
     "doc-node-registry",
     "doc-hardware-telemetry",
@@ -15278,6 +15620,9 @@
   "testadas": [
     "doc-ai-provider-connectors"
   ],
+  "testado": [
+    "doc-ai-assistant-chat"
+  ],
   "testar": [
     "doc-ai-context",
     "doc-ai-provider-connectors",
@@ -15288,6 +15633,7 @@
   "teste": [
     "doc-ai-context",
     "doc-ai-provider-connectors",
+    "doc-ai-assistant-chat",
     "doc-ai-workflow",
     "doc-video-research-index",
     "doc-project-status",
@@ -15297,6 +15643,7 @@
   "testes": [
     "doc-ai-context",
     "doc-ai-provider-connectors",
+    "doc-ai-assistant-chat",
     "doc-ai-development-orchestration",
     "doc-ai-executor-implementation",
     "doc-node-registry",
@@ -15317,6 +15664,7 @@
   ],
   "texto": [
     "doc-ai-provider-connectors",
+    "doc-ai-assistant-chat",
     "doc-ai-workflow",
     "doc-ai-executor-implementation"
   ],
@@ -15390,6 +15738,7 @@
   "timeout": [
     "doc-ai-context",
     "doc-ai-provider-connectors",
+    "doc-ai-assistant-chat",
     "doc-ai-development-orchestration",
     "doc-ai-executor-implementation",
     "doc-module-map",
@@ -15507,6 +15856,7 @@
   ],
   "tokens": [
     "doc-ai-provider-connectors",
+    "doc-ai-assistant-chat",
     "doc-ai-workflow",
     "doc-ai-executor-implementation",
     "doc-module-map",
@@ -15559,6 +15909,7 @@
   "tr": [
     "doc-ai-context",
     "doc-ai-provider-connectors",
+    "doc-ai-assistant-chat",
     "doc-project-status"
   ],
   "trabalha": [
@@ -15671,10 +16022,12 @@
     "networked-gpu-versus-task-federation"
   ],
   "trecho": [
+    "doc-ai-assistant-chat",
     "doc-video-research-index"
   ],
   "trechos": [
     "doc-ai-context",
+    "doc-ai-assistant-chat",
     "ref-multipaz-developer-website"
   ],
   "triaged": [
@@ -15688,6 +16041,9 @@
   ],
   "trilho": [
     "doc-vision"
+  ],
+  "troca": [
+    "doc-ai-assistant-chat"
   ],
   "trocar": [
     "doc-ai-provider-connectors"
@@ -15713,6 +16069,9 @@
     "ai-gateway-security-boundaries",
     "local-inference-hardware-fit",
     "video-o6d15v1zy0"
+  ],
+  "txt": [
+    "doc-ai-assistant-chat"
   ],
   "type": [
     "doc-node-registry"
@@ -15753,6 +16112,7 @@
   "um": [
     "doc-ai-context",
     "doc-ai-provider-connectors",
+    "doc-ai-assistant-chat",
     "doc-ai-workflow",
     "doc-ai-development-orchestration",
     "doc-ai-executor-implementation",
@@ -15770,6 +16130,7 @@
   "uma": [
     "doc-ai-context",
     "doc-ai-provider-connectors",
+    "doc-ai-assistant-chat",
     "doc-ai-workflow",
     "doc-ai-development-orchestration",
     "doc-ai-executor-implementation",
@@ -15880,6 +16241,7 @@
   "usa": [
     "doc-ai-context",
     "doc-ai-provider-connectors",
+    "doc-ai-assistant-chat",
     "doc-ai-executor-implementation",
     "doc-ai-module-workplan",
     "doc-module-map",
@@ -15903,12 +16265,14 @@
   ],
   "usam": [
     "doc-ai-provider-connectors",
+    "doc-ai-assistant-chat",
     "doc-ai-executor-implementation",
     "doc-node-registry",
     "doc-project-status",
     "ref-multipaz-developer-website"
   ],
   "usando": [
+    "doc-ai-assistant-chat",
     "doc-ai-executor-implementation",
     "doc-project-status"
   ],
@@ -15933,6 +16297,7 @@
   ],
   "use": [
     "doc-ai-context",
+    "doc-ai-assistant-chat",
     "doc-ai-development-orchestration",
     "doc-ai-executor-implementation",
     "doc-module-map",
@@ -15974,6 +16339,7 @@
     "doc-project-roadmap"
   ],
   "usu": [
+    "doc-ai-assistant-chat",
     "doc-node-registry",
     "doc-hardware-telemetry",
     "doc-vision",
@@ -15983,7 +16349,8 @@
     "doc-node-registry"
   ],
   "utf": [
-    "doc-ai-provider-connectors"
+    "doc-ai-provider-connectors",
+    "doc-ai-assistant-chat"
   ],
   "utilizador": [
     "doc-vision"
@@ -16013,6 +16380,7 @@
   ],
   "v1": [
     "doc-ai-provider-connectors",
+    "doc-ai-assistant-chat",
     "doc-video-research-index",
     "doc-node-registry",
     "ai-gateway-security-boundaries"
@@ -16063,6 +16431,7 @@
     "doc-project-status"
   ],
   "validar": [
+    "doc-ai-assistant-chat",
     "doc-ai-development-orchestration",
     "doc-ai-module-workplan",
     "doc-node-registry",
@@ -16108,6 +16477,9 @@
   "variou": [
     "doc-hardware-telemetry"
   ],
+  "vazia": [
+    "doc-ai-assistant-chat"
+  ],
   "vazias": [
     "doc-node-registry"
   ],
@@ -16151,6 +16523,7 @@
   ],
   "verifica": [
     "doc-ai-context",
+    "doc-ai-assistant-chat",
     "doc-ai-development-orchestration",
     "doc-ai-executor-implementation",
     "doc-ai-module-workplan",
@@ -16164,7 +16537,8 @@
     "doc-project-status"
   ],
   "verificadas": [
-    "doc-ai-executor-implementation"
+    "doc-ai-executor-implementation",
+    "doc-project-status"
   ],
   "verificado": [
     "doc-ai-provider-connectors",
@@ -16244,6 +16618,7 @@
   ],
   "vez": [
     "doc-ai-provider-connectors",
+    "doc-ai-assistant-chat",
     "doc-node-registry",
     "doc-project-status"
   ],
@@ -16369,6 +16744,9 @@
     "doc-project-status",
     "doc-project-roadmap"
   ],
+  "voc": [
+    "doc-ai-assistant-chat"
+  ],
   "voice": [
     "multimodal-assistant-demo",
     "video-wgqdaqqto90"
@@ -16439,10 +16817,12 @@
     "doc-vision"
   ],
   "web": [
+    "doc-ai-assistant-chat",
     "doc-project-status"
   ],
   "web_private": [
-    "doc-ai-provider-connectors"
+    "doc-ai-provider-connectors",
+    "doc-ai-assistant-chat"
   ],
   "webhook": [
     "doc-ai-development-orchestration",
@@ -16645,6 +17025,7 @@
   "à": [
     "doc-ai-context",
     "doc-ai-provider-connectors",
+    "doc-ai-assistant-chat",
     "doc-ai-workflow",
     "doc-ai-module-workplan",
     "doc-video-research-index",
@@ -16662,6 +17043,7 @@
   "á": [
     "doc-ai-context",
     "doc-ai-provider-connectors",
+    "doc-ai-assistant-chat",
     "doc-ai-workflow",
     "doc-ai-development-orchestration",
     "doc-ai-executor-implementation",
@@ -16779,6 +17161,7 @@
   ],
   "ário": [
     "doc-ai-provider-connectors",
+    "doc-ai-assistant-chat",
     "doc-ai-development-orchestration",
     "doc-ai-executor-implementation",
     "doc-video-research-index",
@@ -16895,6 +17278,9 @@
     "doc-ai-provider-connectors",
     "doc-ai-module-workplan"
   ],
+  "ânsito": [
+    "doc-ai-assistant-chat"
+  ],
   "ântica": [
     "doc-hardware-telemetry",
     "doc-vision"
@@ -16907,6 +17293,7 @@
   "ão": [
     "doc-ai-context",
     "doc-ai-provider-connectors",
+    "doc-ai-assistant-chat",
     "doc-ai-workflow",
     "doc-ai-development-orchestration",
     "doc-ai-executor-implementation",
@@ -16972,6 +17359,7 @@
   ],
   "ço": [
     "doc-ai-provider-connectors",
+    "doc-ai-assistant-chat",
     "doc-ai-executor-implementation",
     "doc-video-research-index",
     "doc-node-registry",
@@ -16996,6 +17384,7 @@
   "ção": [
     "doc-ai-context",
     "doc-ai-provider-connectors",
+    "doc-ai-assistant-chat",
     "doc-ai-workflow",
     "doc-ai-development-orchestration",
     "doc-ai-executor-implementation",
@@ -17016,6 +17405,7 @@
   "ções": [
     "doc-ai-context",
     "doc-ai-provider-connectors",
+    "doc-ai-assistant-chat",
     "doc-ai-workflow",
     "doc-ai-development-orchestration",
     "doc-ai-executor-implementation",
@@ -17031,6 +17421,7 @@
   "é": [
     "doc-ai-context",
     "doc-ai-provider-connectors",
+    "doc-ai-assistant-chat",
     "doc-ai-workflow",
     "doc-ai-development-orchestration",
     "doc-ai-executor-implementation",
@@ -17054,6 +17445,7 @@
     "doc-vision"
   ],
   "écnicos": [
+    "doc-ai-assistant-chat",
     "ref-multipaz-developer-website"
   ],
   "éditos": [
@@ -17064,6 +17456,7 @@
   ],
   "ém": [
     "doc-ai-provider-connectors",
+    "doc-ai-assistant-chat",
     "doc-ai-workflow",
     "doc-ai-development-orchestration",
     "doc-ai-executor-implementation",
@@ -17143,6 +17536,7 @@
     "doc-vision"
   ],
   "ética": [
+    "doc-ai-assistant-chat",
     "doc-ai-executor-implementation",
     "doc-ai-module-workplan",
     "doc-module-map",
@@ -17161,6 +17555,7 @@
   ],
   "éticos": [
     "doc-ai-provider-connectors",
+    "doc-ai-assistant-chat",
     "doc-ai-executor-implementation"
   ],
   "étodo": [
@@ -17187,6 +17582,7 @@
   ],
   "ê": [
     "doc-ai-provider-connectors",
+    "doc-ai-assistant-chat",
     "doc-ai-development-orchestration",
     "doc-ai-executor-implementation",
     "doc-project-status",
@@ -17208,6 +17604,7 @@
   "ência": [
     "doc-ai-context",
     "doc-ai-provider-connectors",
+    "doc-ai-assistant-chat",
     "doc-ai-workflow",
     "doc-ai-development-orchestration",
     "doc-ai-executor-implementation",
@@ -17241,6 +17638,7 @@
   "ês": [
     "doc-ai-context",
     "doc-ai-provider-connectors",
+    "doc-ai-assistant-chat",
     "doc-video-research-index",
     "doc-project-status",
     "ref-multipaz-developer-website"
@@ -17273,6 +17671,7 @@
   ],
   "ícito": [
     "doc-ai-provider-connectors",
+    "doc-ai-assistant-chat",
     "doc-hardware-telemetry",
     "doc-project-roadmap",
     "doc-vision",
@@ -17286,6 +17685,7 @@
   "ída": [
     "doc-ai-context",
     "doc-ai-provider-connectors",
+    "doc-ai-assistant-chat",
     "doc-ai-development-orchestration",
     "doc-ai-module-workplan",
     "doc-module-map",
@@ -17408,6 +17808,7 @@
     "doc-project-status"
   ],
   "ínio": [
+    "doc-ai-assistant-chat",
     "doc-ai-module-workplan",
     "doc-module-map"
   ],
@@ -17505,6 +17906,7 @@
   "ível": [
     "doc-ai-context",
     "doc-ai-provider-connectors",
+    "doc-ai-assistant-chat",
     "doc-ai-workflow",
     "doc-ai-development-orchestration",
     "doc-ai-module-workplan",
@@ -17615,6 +18017,7 @@
     "ref-multipaz-developer-website"
   ],
   "ória": [
+    "doc-ai-assistant-chat",
     "doc-ai-workflow",
     "doc-ai-development-orchestration",
     "doc-ai-executor-implementation",
@@ -17634,6 +18037,7 @@
   ],
   "órico": [
     "doc-ai-context",
+    "doc-ai-assistant-chat",
     "doc-ai-development-orchestration",
     "doc-module-map",
     "doc-node-registry",
@@ -17761,6 +18165,7 @@
     "ref-multipaz-developer-website"
   ],
   "ública": [
+    "doc-ai-assistant-chat",
     "doc-ai-workflow",
     "doc-ai-executor-implementation",
     "doc-ai-module-workplan",
@@ -17796,6 +18201,7 @@
   ],
   "údo": [
     "doc-ai-provider-connectors",
+    "doc-ai-assistant-chat",
     "doc-ai-workflow",
     "doc-ai-development-orchestration",
     "doc-ai-executor-implementation",
