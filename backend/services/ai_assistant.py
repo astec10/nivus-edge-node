@@ -109,20 +109,32 @@ def chat(payload: AIChatRequest, actor: str) -> dict:
             "local_provider_unavailable", 409,
             "Selecione o perfil llama.cpp local testado e habilitado para a classificação da conversa.",
         )
-    prompt, references, used_attachments = build_prompt(payload)
-    if len(prompt.encode("utf-8")) > MAX_CHAT_PROMPT_BYTES:
-        raise AssistantError("prompt_too_large", 422, "A pergunta e o contexto excedem o limite local do chat.")
+    references: list[dict] = []
+    used_attachments: list[str] = []
+
+    def prepare_prompt() -> str:
+        prompt, sources, attachments = build_prompt(payload)
+        if len(prompt.encode("utf-8")) > MAX_CHAT_PROMPT_BYTES:
+            raise ai_executor.InferenceRequestError(
+                "prompt_too_large", 422, "A pergunta e o contexto excedem o limite local do chat."
+            )
+        references.extend(sources)
+        used_attachments.extend(attachments)
+        return prompt
+
     task_id = f"nivus-chat-{payload.request_id.hex}"
     request = AIExecutorRequest(
         request_id=payload.request_id,
         task_id=task_id,
         provider_id=payload.provider_id,
-        prompt=prompt,
+        prompt=payload.message,
         data_class=payload.data_class,
         task_budget_usd=0,
         max_output_tokens=CHAT_OUTPUT_TOKENS,
     )
-    result = ai_executor.execute(request, actor, provider_guard=_is_ianivus_provider)
+    result = ai_executor.execute(
+        request, actor, provider_guard=_is_ianivus_provider, prepare_prompt=prepare_prompt,
+    )
     if not isinstance(result.get("output"), str) or not result["output"].strip():
         raise AssistantError("empty_completion", 502, "O Qwen não retornou texto. Nenhuma nova chamada foi feita.")
     return {

@@ -680,7 +680,13 @@ def _finish_request(
         conn.close()
 
 
-def execute(payload, actor: str, *, provider_guard: Callable[[dict], bool] | None = None) -> dict:
+def execute(
+    payload,
+    actor: str,
+    *,
+    provider_guard: Callable[[dict], bool] | None = None,
+    prepare_prompt: Callable[[], str] | None = None,
+) -> dict:
     request_id = str(payload.request_id)
     provider_id = payload.provider_id
     context = _RequestContext(actor=actor)
@@ -707,11 +713,6 @@ def execute(payload, actor: str, *, provider_guard: Callable[[dict], bool] | Non
                 )
         finally:
             db.close()
-        prompt_bytes = payload.prompt.encode("utf-8")
-        if not payload.prompt.strip() or len(prompt_bytes) > MAX_PROMPT_UTF8_BYTES:
-            _record_blocked(request_id, payload.task_id, provider_id, actor,
-                            model_name, payload.data_class, "prompt_size")
-            _raise("prompt_size", 422, "A instrução está vazia ou excede 48 KB UTF-8.")
         if payload.max_output_tokens > MAX_OUTPUT_TOKENS:
             _record_blocked(request_id, payload.task_id, provider_id, actor,
                             model_name, payload.data_class, "output_limit")
@@ -788,6 +789,16 @@ def execute(payload, actor: str, *, provider_guard: Callable[[dict], bool] | Non
             local_slot_acquired = _LOCAL_INFERENCE_SLOT.acquire(blocking=False)
             if not local_slot_acquired:
                 _raise("local_inference_busy", 429, "O modelo local está ocupado. Aguarde a resposta em andamento.")
+        prompt = prepare_prompt() if prepare_prompt is not None else payload.prompt
+        if context.cancelled.is_set():
+            _record_blocked(request_id, payload.task_id, provider_id, actor,
+                            model_name, payload.data_class, "cancelled_before_call")
+            _raise("cancelled", 409, "A solicitação foi cancelada durante a preparação.")
+        prompt_bytes = prompt.encode("utf-8")
+        if not prompt.strip() or len(prompt_bytes) > MAX_PROMPT_UTF8_BYTES:
+            _record_blocked(request_id, payload.task_id, provider_id, actor,
+                            model_name, payload.data_class, "prompt_size")
+            _raise("prompt_size", 422, "A instrução está vazia ou excede 48 KB UTF-8.")
         input_bound = len(prompt_bytes) + INPUT_TOKEN_OVERHEAD
         if connection["endpoint_scope"] == "cloud":
             reserved = _cost_micro_usd(
@@ -811,7 +822,7 @@ def execute(payload, actor: str, *, provider_guard: Callable[[dict], bool] | Non
 
         try:
             result = _perform_provider_request(
-                connection, secret, target, payload.prompt,
+                connection, secret, target, prompt,
                 payload.max_output_tokens, context, request_id,
             )
         except _CancelledDuringCall:

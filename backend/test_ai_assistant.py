@@ -79,6 +79,14 @@ class AIAssistantTests(unittest.TestCase):
             history=[AIChatMessage(role="user", content="O que é ianivus?")],
             attachments=[AIChatAttachment(filename="nota.txt", content="O perfil ianivus usa Qwen local.")],
         )
+
+        def fake_execute(*_args, prepare_prompt, **_kwargs):
+            prompt = prepare_prompt()
+            self.assertLessEqual(len(prompt.encode("utf-8")), ai_assistant.MAX_CHAT_PROMPT_BYTES)
+            self.assertIn("nota.txt", prompt)
+            self.assertIn("docs/AI_CHAT.md#L1-L2", prompt)
+            return completion
+
         with patch.object(ai_assistant.ai_providers, "list_connections", return_value=[{
             **provider,
             "credential_configured": False,
@@ -87,7 +95,7 @@ class AIAssistantTests(unittest.TestCase):
             "search_local_sources",
             return_value=[{"path": "docs/AI_CHAT.md", "start_line": 1, "end_line": 2, "excerpt": "Qwen local.", "score": 2}],
         ), patch.object(
-            ai_assistant.ai_executor, "execute", return_value=completion
+            ai_assistant.ai_executor, "execute", side_effect=fake_execute,
         ) as execute:
             result = ai_assistant.chat(payload, "admin")
         request = execute.call_args.args[0]
@@ -97,9 +105,7 @@ class AIAssistantTests(unittest.TestCase):
         self.assertEqual(request.provider_id, "a" * 32)
         self.assertEqual(request.data_class, "personal")
         self.assertEqual(request.max_output_tokens, ai_assistant.CHAT_OUTPUT_TOKENS)
-        self.assertLessEqual(len(request.prompt.encode("utf-8")), ai_assistant.MAX_CHAT_PROMPT_BYTES)
-        self.assertIn("nota.txt", request.prompt)
-        self.assertIn("docs/AI_CHAT.md#L1-L2", request.prompt)
+        self.assertEqual(request.prompt, payload.message)
         self.assertEqual(result["assistant"], "ianivus")
         self.assertNotIn("prompt", result)
         self.assertEqual(result["attachments_used"], ["nota.txt"])

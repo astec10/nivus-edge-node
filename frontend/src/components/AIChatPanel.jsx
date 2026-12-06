@@ -186,10 +186,10 @@ export default function AIChatPanel({ token, onOpenSettings }) {
     } catch (err) {
       if (activeRequest.current?.id !== id) return;
       if (err.response?.data?.detail?.code === 'cancelled') {
-        setStatus('Solicitação cancelada.');
+        setStatus('Solicitação cancelada. Mensagem e anexos continuam no campo de edição.');
       } else {
         setError(errorMessage(err));
-        setStatus('Sua mensagem continua no campo de edição.');
+        setStatus('Sua mensagem e os anexos selecionados continuam disponíveis para edição.');
       }
     } finally {
       if (activeRequest.current?.id === id) {

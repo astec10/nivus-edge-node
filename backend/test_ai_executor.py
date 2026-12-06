@@ -84,6 +84,22 @@ class AIExecutorTests(unittest.TestCase):
             perform.assert_not_called()
             self.assertEqual(ai_executor.execute(self.request(local["id"]), "admin")["output"], "synthetic")
 
+    def test_cancel_during_prompt_preparation_never_reaches_provider(self):
+        provider = self.create_provider()
+        request = self.request(provider["id"])
+
+        def prepare():
+            self.assertTrue(ai_executor.cancel_request(str(request.request_id), "admin"))
+            return "Local context prepared"
+
+        with patch.object(ai_executor, "_target", side_effect=self.fake_target), patch.object(
+            ai_executor, "_perform_provider_request"
+        ) as perform:
+            with self.assertRaises(ai_executor.InferenceRequestError) as result:
+                ai_executor.execute(request, "admin", prepare_prompt=prepare)
+        self.assertEqual(result.exception.code, "cancelled")
+        perform.assert_not_called()
+
     def create_provider(self, *, enabled=True, monthly_budget=5.0, max_requests_per_hour=30):
         today = dt.datetime.now(dt.timezone.utc).date()
         payload = AIProviderCreate(
