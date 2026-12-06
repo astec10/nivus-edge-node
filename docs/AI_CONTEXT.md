@@ -21,6 +21,7 @@ Criar uma plataforma local-first, modular e econômica para monitorar nós x86_6
 - A base de lista, ingestão e histórico API multi-nó está integrada; operação entre dispositivos, atualização coordenada, biblioteca compartilhada em runtime, Home Assistant, Zigbee, IA local, P2P e scheduler distribuído continuam planejados ou dependem de validação física.
 - Issue #68: cadastro administrativo de provedores de IA implementado no PR #72 e incluído na release ativa `2dfcbc0c2029723e44ff507857c72e7e8b83dfa3`; ainda falta confirmar seu uso prático no host. A chave fica cifrada com AES-GCM por chave mestra externa e nunca retorna à API/UI. Isso não configura `GEMINI_API_KEY` do GitHub Actions.
 - Issue #74: executor runtime integrado no PR #82 e incluído na release ativa `2dfcbc0c2029723e44ff507857c72e7e8b83dfa3`; checks hospedados passaram. Usa classe de dados, reserva de orçamento, timeout, cancelamento e auditoria sem prompt/saída; somente o provedor escolhido, sem fallback, retry ou execução da resposta. Nenhuma chamada real foi feita. Consulte [AI_PROVIDER_CONNECTORS.md](AI_PROVIDER_CONNECTORS.md).
+- Issue #137: o candidato `ianivus` passou nos testes locais de backend e no build da Dashboard. A revisão, a atualização do notebook e o teste pelo painel com o Qwen real ficam pendentes. Consulte [AI_ASSISTANT_CHAT.md](AI_ASSISTANT_CHAT.md).
 - Issue #70: a release ativa `2dfcbc0c2029723e44ff507857c72e7e8b83dfa3` confirmou HTTPS 200 e API sem token 401; o painel autenticado mostrou telemetria recente e gráficos móveis separados por unidade. A porta `8443` foi preservada; reboot completo e inspeção física no Android continuam pendentes.
 - O operador não usará VMs no computador pessoal. Use CI hospedada ou simulações; não solicite instalação local de VM.
 - Issue #29: Ubuntu Server completo instalado no USB, com raiz e `NIVUS_DATA` persistentes. O PR #34 foi integrado à `main` no commit `703efa4128f60460910b05ab344b60b082006a7e`; os checks hospedados passaram no head `3a1621dc11d2532853ef83b9ab5ea47f64cfaca5`. A seleção do alvo, seed Subiquity e bootstrap pós-boot estão no código, mas ainda faltam instalar e reiniciar por um USB físico, verificar dados e serviços e testar recuperação. Não há ISO Ubuntu customizada nem qualificação física.
@@ -49,6 +50,7 @@ Criar uma plataforma local-first, modular e econômica para monitorar nós x86_6
 | Como coordenar agentes externos, dividir módulos e usar o notebook? | [`AI_DEVELOPMENT_ORCHESTRATION.md`](AI_DEVELOPMENT_ORCHESTRATION.md) |
 | Como decompor peças paralelas e integrá-las? | [`AI_MODULE_WORKPLAN.md`](AI_MODULE_WORKPLAN.md) |
 | Qual executor está disponível e o que ainda requer configuração? | [`AI_EXECUTOR_IMPLEMENTATION.md`](AI_EXECUTOR_IMPLEMENTATION.md) |
+| Como conversar com o Qwen local pela dashboard? | [`AI_ASSISTANT_CHAT.md`](AI_ASSISTANT_CHAT.md) |
 
 ## Regra para mudanças
 

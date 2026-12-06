@@ -10,6 +10,34 @@ from pydantic import SecretStr
 from services import ai_providers
 
 
+class PinnedProviderConnectionTests(unittest.TestCase):
+    def test_http_connection_pins_address_and_preserves_host_header(self):
+        with patch.object(ai_providers.socket, "create_connection") as connect:
+            connection = ai_providers._PinnedHTTPConnection("llama-cpp", "172.19.0.6", 9931, 5)
+            try:
+                connection.request("GET", "/v1/models")
+                connect.assert_called_once_with(("172.19.0.6", 9931), 5, None)
+                sent = connect.return_value.sendall.call_args.args[0]
+                self.assertIn(b"Host: llama-cpp:9931\r\n", sent)
+            finally:
+                connection.close()
+
+    def test_https_connection_pins_address_and_preserves_tls_hostname(self):
+        with patch.object(ai_providers.socket, "create_connection") as connect, patch.object(
+            ai_providers.ssl, "create_default_context"
+        ) as create_context:
+            context = create_context.return_value
+            connection = ai_providers._PinnedHTTPSConnection("api.example.com", "192.0.2.2", 443, 5)
+            try:
+                connection.request("GET", "/v1/models")
+                connect.assert_called_once_with(("192.0.2.2", 443), 5, None)
+                context.wrap_socket.assert_called_once_with(connect.return_value, server_hostname="api.example.com")
+                sent = context.wrap_socket.return_value.sendall.call_args.args[0]
+                self.assertIn(b"Host: api.example.com\r\n", sent)
+            finally:
+                connection.close()
+
+
 class ProviderSecretTests(unittest.TestCase):
     def setUp(self):
         self.temp_dir = tempfile.TemporaryDirectory()
