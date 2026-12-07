@@ -14,7 +14,7 @@
       "source": "./",
       "description": "Conjunto de skills do projeto Nivus Edge Node (FastAPI, React/Vite, Docker Compose/Ubuntu, telemetria de hardware, Home Assistant/Zigbee, registro de nós, orquestração de tarefas, IA local e conectores).",
       "version": "1.0.0",
-      "license": "AGPL-3.0",
+      "license": "AGPL-3.0-only",
       "keywords": ["nivus", "edge", "fastapi", "home-assistant", "telemetria", "docker"],
       "category": "development"
     }

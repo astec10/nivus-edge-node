@@ -37,7 +37,9 @@
     "video-yc5sg321g0y"
   ],
   "06": [
-    "doc-video-research-index"
+    "doc-ai-context",
+    "doc-video-research-index",
+    "doc-project-status"
   ],
   "0600": [
     "doc-node-registry",
@@ -126,19 +128,25 @@
   "133": [
     "doc-ai-provider-connectors"
   ],
-  "14": [
+  "137": [
     "doc-ai-context",
+    "doc-project-status"
+  ],
+  "14": [
     "doc-node-registry",
     "doc-hardware-telemetry",
     "doc-project-status",
     "doc-project-roadmap"
+  ],
+  "142": [
+    "doc-ai-context",
+    "doc-project-status"
   ],
   "15": [
     "doc-ai-development-orchestration",
     "doc-hardware-telemetry"
   ],
   "16": [
-    "doc-ai-context",
     "doc-ai-development-orchestration",
     "doc-ai-executor-implementation",
     "doc-ai-module-workplan",
@@ -147,11 +155,22 @@
     "doc-project-status",
     "local-inference-hardware-fit"
   ],
+  "162": [
+    "doc-ai-context",
+    "doc-project-status"
+  ],
+  "163": [
+    "doc-ai-context",
+    "doc-project-status"
+  ],
+  "164": [
+    "doc-ai-context",
+    "doc-project-status"
+  ],
   "16gb": [
     "video-o6d15v1zy0"
   ],
   "17": [
-    "doc-ai-context",
     "doc-project-status",
     "doc-project-roadmap"
   ],
@@ -179,7 +198,6 @@
     "ref-multipaz-developer-website"
   ],
   "20": [
-    "doc-ai-context",
     "doc-ai-provider-connectors",
     "doc-module-map",
     "doc-project-status",
@@ -210,7 +228,6 @@
     "doc-vision"
   ],
   "21": [
-    "doc-ai-context",
     "doc-project-status",
     "doc-project-roadmap"
   ],
@@ -218,7 +235,6 @@
     "doc-node-registry"
   ],
   "22": [
-    "doc-ai-context",
     "doc-ai-provider-connectors",
     "doc-ai-development-orchestration",
     "doc-node-registry",
@@ -252,7 +268,6 @@
     "doc-video-research-index"
   ],
   "28": [
-    "doc-ai-context",
     "doc-project-status",
     "doc-project-roadmap"
   ],
@@ -263,7 +278,6 @@
     "doc-project-roadmap"
   ],
   "2dfcbc0c2029723e44ff507857c72e7e8b83dfa3": [
-    "doc-ai-context",
     "doc-node-registry",
     "doc-project-status",
     "doc-project-roadmap"
@@ -286,7 +300,6 @@
     "local-inference-hardware-fit"
   ],
   "30": [
-    "doc-ai-context",
     "doc-ai-provider-connectors",
     "doc-ai-executor-implementation",
     "doc-module-map",
@@ -305,7 +318,6 @@
     "doc-node-registry"
   ],
   "34": [
-    "doc-ai-context",
     "doc-project-status",
     "doc-project-roadmap"
   ],
@@ -340,7 +352,6 @@
     "doc-video-research-index"
   ],
   "3a1621dc11d2532853ef83b9ab5ea47f64cfaca5": [
-    "doc-ai-context",
     "doc-project-status",
     "doc-project-roadmap"
   ],
@@ -367,7 +378,6 @@
     "ai-gateway-security-boundaries"
   ],
   "401": [
-    "doc-ai-context",
     "doc-node-registry",
     "doc-project-status",
     "doc-project-roadmap"
@@ -398,7 +408,6 @@
     "doc-ai-provider-connectors"
   ],
   "45": [
-    "doc-ai-context",
     "doc-video-research-index",
     "doc-project-status"
   ],
@@ -431,7 +440,6 @@
     "ref-multipaz-developer-website"
   ],
   "50": [
-    "doc-ai-context",
     "doc-ai-provider-connectors",
     "doc-project-status",
     "doc-project-roadmap"
@@ -447,7 +455,6 @@
     "doc-project-status"
   ],
   "53": [
-    "doc-ai-context",
     "doc-ai-workflow",
     "doc-ai-development-orchestration",
     "doc-ai-executor-implementation",
@@ -487,7 +494,6 @@
     "doc-project-status"
   ],
   "62": [
-    "doc-ai-context",
     "doc-module-map",
     "doc-project-status",
     "doc-project-roadmap"
@@ -496,7 +502,6 @@
     "doc-project-status"
   ],
   "65": [
-    "doc-ai-context",
     "doc-node-registry",
     "doc-project-status"
   ],
@@ -512,7 +517,6 @@
     "doc-project-roadmap"
   ],
   "68": [
-    "doc-ai-context",
     "doc-project-status",
     "doc-project-roadmap"
   ],
@@ -532,22 +536,18 @@
     "doc-vision"
   ],
   "70": [
-    "doc-ai-context",
     "doc-project-status"
   ],
   "703efa4128f60460910b05ab344b60b082006a7e": [
-    "doc-ai-context",
     "doc-project-status",
     "doc-project-roadmap"
   ],
   "72": [
-    "doc-ai-context",
     "doc-ai-provider-connectors",
     "doc-project-status",
     "doc-project-roadmap"
   ],
   "74": [
-    "doc-ai-context",
     "doc-ai-provider-connectors",
     "doc-ai-executor-implementation",
     "doc-module-map",
@@ -576,7 +576,6 @@
     "doc-project-roadmap"
   ],
   "8443": [
-    "doc-ai-context",
     "doc-project-status"
   ],
   "847": [
@@ -655,6 +654,10 @@
     "video-wgqdaqqto90",
     "video-o6d15v1zy0"
   ],
+  "a5ae8f9": [
+    "doc-ai-context",
+    "doc-project-status"
+  ],
   "abaixo": [
     "doc-ai-context",
     "doc-ai-development-orchestration",
@@ -673,6 +676,7 @@
     "doc-ai-development-orchestration",
     "doc-ai-executor-implementation",
     "doc-ai-module-workplan",
+    "doc-project-status",
     "doc-project-roadmap",
     "doc-vision"
   ],
@@ -790,7 +794,6 @@
     "doc-project-status"
   ],
   "acesso": [
-    "doc-ai-context",
     "doc-ai-development-orchestration",
     "doc-ai-module-workplan",
     "doc-video-research-index",
@@ -858,7 +861,6 @@
     "doc-hardware-telemetry"
   ],
   "acrescentou": [
-    "doc-ai-context",
     "doc-ai-executor-implementation",
     "doc-project-roadmap"
   ],
@@ -950,7 +952,6 @@
     "doc-ai-workflow"
   ],
   "adicionou": [
-    "doc-ai-context",
     "doc-ai-development-orchestration",
     "doc-ai-executor-implementation",
     "doc-ai-module-workplan",
@@ -980,7 +981,6 @@
     "doc-vision"
   ],
   "administrador": [
-    "doc-ai-context",
     "doc-ai-provider-connectors",
     "doc-ai-executor-implementation",
     "doc-module-map",
@@ -994,7 +994,6 @@
     "doc-vision"
   ],
   "administrativa": [
-    "doc-ai-context",
     "doc-ai-provider-connectors",
     "doc-module-map",
     "doc-project-status",
@@ -1005,7 +1004,6 @@
     "doc-vision"
   ],
   "administrativo": [
-    "doc-ai-context",
     "doc-ai-provider-connectors",
     "doc-node-registry",
     "doc-project-status",
@@ -1013,16 +1011,12 @@
     "doc-vision"
   ],
   "aes": [
-    "doc-ai-context",
     "doc-ai-provider-connectors",
     "doc-project-status"
   ],
   "afirma": [
     "doc-ai-workflow",
     "doc-ai-development-orchestration"
-  ],
-  "afirmar": [
-    "doc-ai-context"
   ],
   "after": [
     "doc-node-registry",
@@ -1032,7 +1026,6 @@
     "doc-vision"
   ],
   "agent": [
-    "doc-ai-context",
     "doc-ai-development-orchestration",
     "doc-module-map",
     "doc-node-registry",
@@ -1064,7 +1057,8 @@
     "doc-ai-module-workplan",
     "doc-video-research-index",
     "doc-module-map",
-    "doc-node-registry"
+    "doc-node-registry",
+    "doc-project-status"
   ],
   "agents": [
     "doc-ai-context",
@@ -1086,7 +1080,6 @@
     "ref-multipaz-developer-website"
   ],
   "agregada": [
-    "doc-ai-context",
     "doc-ai-module-workplan",
     "doc-project-roadmap"
   ],
@@ -1164,7 +1157,6 @@
     "doc-ai-provider-connectors"
   ],
   "ai_provider_connectors": [
-    "doc-ai-context",
     "doc-project-status",
     "doc-project-roadmap"
   ],
@@ -1278,6 +1270,7 @@
     "doc-node-registry"
   ],
   "altera": [
+    "doc-ai-context",
     "doc-ai-provider-connectors",
     "doc-ai-development-orchestration",
     "doc-ai-executor-implementation",
@@ -1316,7 +1309,6 @@
     "doc-project-status"
   ],
   "alvo": [
-    "doc-ai-context",
     "doc-project-status",
     "doc-project-roadmap",
     "doc-vision"
@@ -1325,7 +1317,6 @@
     "ai-development-persistent-worker"
   ],
   "amb": [
-    "doc-ai-context",
     "doc-module-map",
     "doc-project-status",
     "doc-project-roadmap"
@@ -1427,7 +1418,6 @@
     "doc-project-roadmap"
   ],
   "android": [
-    "doc-ai-context",
     "doc-project-status",
     "doc-project-roadmap"
   ],
@@ -1513,6 +1503,7 @@
     "ai-gateway-security-boundaries"
   ],
   "ao": [
+    "doc-ai-context",
     "doc-ai-provider-connectors",
     "doc-ai-development-orchestration",
     "doc-ai-executor-implementation",
@@ -1533,7 +1524,6 @@
     "doc-project-roadmap"
   ],
   "ap": [
-    "doc-ai-context",
     "doc-ai-provider-connectors",
     "doc-ai-workflow",
     "doc-ai-development-orchestration",
@@ -1554,6 +1544,9 @@
     "doc-ai-development-orchestration",
     "doc-hardware-telemetry"
   ],
+  "aparece": [
+    "doc-project-status"
+  ],
   "aparecem": [
     "doc-hardware-telemetry"
   ],
@@ -1570,8 +1563,10 @@
     "nivus-mobile-battery-relay",
     "ref-multipaz-developer-website"
   ],
+  "apesar": [
+    "doc-project-status"
+  ],
   "api": [
-    "doc-ai-context",
     "doc-ai-provider-connectors",
     "doc-ai-development-orchestration",
     "doc-ai-executor-implementation",
@@ -1593,7 +1588,6 @@
     "doc-ai-context"
   ],
   "aplica": [
-    "doc-ai-context",
     "doc-ai-provider-connectors",
     "doc-ai-development-orchestration",
     "doc-ai-executor-implementation",
@@ -1613,14 +1607,12 @@
     "doc-project-status"
   ],
   "aplicar": [
-    "doc-ai-context",
     "doc-ai-workflow",
     "doc-ai-executor-implementation",
     "doc-project-status",
     "doc-project-roadmap"
   ],
   "aplicou": [
-    "doc-ai-context",
     "doc-project-status"
   ],
   "aponta": [
@@ -1728,7 +1720,6 @@
   "architecture": [
     "doc-ai-context",
     "doc-module-map",
-    "doc-project-status",
     "local-inference-hardware-fit"
   ],
   "architectures": [
@@ -1777,7 +1768,6 @@
   "arquitetura": [
     "doc-ai-provider-connectors",
     "doc-ai-development-orchestration",
-    "doc-project-status",
     "doc-vision"
   ],
   "arquivo": [
@@ -1863,7 +1853,6 @@
     "doc-vision"
   ],
   "assistant": [
-    "doc-ai-context",
     "doc-ai-development-orchestration",
     "doc-video-research-index",
     "doc-module-map",
@@ -1902,6 +1891,7 @@
     "doc-vision"
   ],
   "astec10": [
+    "doc-ai-context",
     "doc-ai-provider-connectors",
     "doc-node-registry"
   ],
@@ -1938,6 +1928,7 @@
     "doc-ai-executor-implementation"
   ],
   "ativo": [
+    "doc-ai-context",
     "doc-ai-provider-connectors",
     "doc-node-registry",
     "doc-project-status"
@@ -1986,14 +1977,12 @@
     "doc-project-roadmap"
   ],
   "atuadores": [
-    "doc-ai-context",
     "doc-module-map",
     "doc-node-registry",
     "doc-project-status",
     "doc-project-roadmap"
   ],
   "atual": [
-    "doc-ai-context",
     "doc-ai-provider-connectors",
     "doc-ai-development-orchestration",
     "doc-ai-executor-implementation",
@@ -2006,7 +1995,6 @@
     "ref-multipaz-developer-website"
   ],
   "atualiza": [
-    "doc-ai-context",
     "doc-ai-provider-connectors",
     "doc-ai-development-orchestration",
     "doc-node-registry",
@@ -2024,7 +2012,6 @@
     "doc-project-status"
   ],
   "atualizador": [
-    "doc-ai-context",
     "doc-ai-provider-connectors",
     "doc-project-status"
   ],
@@ -2050,7 +2037,6 @@
     "doc-module-map"
   ],
   "auditoria": [
-    "doc-ai-context",
     "doc-ai-provider-connectors",
     "doc-ai-executor-implementation",
     "doc-module-map",
@@ -2066,7 +2052,6 @@
     "doc-node-registry"
   ],
   "ausente": [
-    "doc-ai-context",
     "doc-ai-development-orchestration",
     "doc-ai-module-workplan",
     "doc-hardware-telemetry",
@@ -2089,7 +2074,6 @@
     "ref-multipaz-developer-website"
   ],
   "autenticada": [
-    "doc-ai-context",
     "doc-module-map",
     "doc-node-registry",
     "doc-project-status",
@@ -2097,7 +2081,6 @@
     "nivus-mobile-battery-relay"
   ],
   "autenticado": [
-    "doc-ai-context",
     "doc-ai-provider-connectors",
     "doc-module-map",
     "doc-node-registry",
@@ -2193,7 +2176,6 @@
     "doc-ai-context"
   ],
   "autoriza": [
-    "doc-ai-context",
     "doc-ai-workflow",
     "doc-ai-development-orchestration",
     "doc-ai-executor-implementation",
@@ -2252,6 +2234,7 @@
     "doc-project-roadmap"
   ],
   "backend": [
+    "doc-ai-context",
     "doc-ai-provider-connectors",
     "doc-ai-module-workplan",
     "doc-module-map",
@@ -2323,7 +2306,6 @@
     "doc-vision"
   ],
   "base": [
-    "doc-ai-context",
     "doc-ai-provider-connectors",
     "doc-video-research-index",
     "doc-node-registry",
@@ -2347,7 +2329,6 @@
     "doc-ai-workflow"
   ],
   "bateria": [
-    "doc-ai-context",
     "doc-ai-module-workplan",
     "doc-node-registry",
     "doc-hardware-telemetry",
@@ -2360,7 +2341,6 @@
     "doc-vision"
   ],
   "battery": [
-    "doc-ai-context",
     "doc-project-status",
     "nivus-mobile-battery-relay"
   ],
@@ -2369,6 +2349,10 @@
   ],
   "batteryservice": [
     "doc-module-map"
+  ],
+  "bd81ebc": [
+    "doc-ai-context",
+    "doc-project-status"
   ],
   "be": [
     "ai-gateway-security-boundaries",
@@ -2456,9 +2440,6 @@
   "bind": [
     "ai-gateway-security-boundaries"
   ],
-  "biometria": [
-    "doc-ai-context"
-  ],
   "bios": [
     "doc-hardware-telemetry",
     "doc-project-status",
@@ -2527,7 +2508,6 @@
     "local-inference-hardware-fit"
   ],
   "bootstrap": [
-    "doc-ai-context",
     "doc-project-status",
     "doc-project-roadmap"
   ],
@@ -2728,7 +2708,6 @@
     "doc-ai-provider-connectors"
   ],
   "cadastro": [
-    "doc-ai-context",
     "doc-ai-provider-connectors",
     "doc-ai-executor-implementation",
     "doc-ai-module-workplan",
@@ -2738,7 +2717,6 @@
     "doc-project-roadmap"
   ],
   "cadeado": [
-    "doc-ai-context",
     "doc-project-status"
   ],
   "caf": [
@@ -2748,7 +2726,6 @@
     "ai-gateway-security-boundaries"
   ],
   "cai": [
-    "doc-ai-context",
     "doc-vision"
   ],
   "caixa": [
@@ -2819,7 +2796,6 @@
     "doc-ai-provider-connectors"
   ],
   "cancelamento": [
-    "doc-ai-context",
     "doc-ai-provider-connectors",
     "doc-ai-development-orchestration",
     "doc-ai-executor-implementation",
@@ -2831,7 +2807,6 @@
     "doc-ai-executor-implementation"
   ],
   "candidata": [
-    "doc-ai-context",
     "doc-ai-provider-connectors",
     "doc-ai-development-orchestration",
     "doc-module-map",
@@ -2945,10 +2920,12 @@
     "doc-project-roadmap"
   ],
   "cce": [
+    "doc-ai-context",
     "doc-ai-development-orchestration",
     "doc-ai-executor-implementation",
     "doc-ai-module-workplan",
     "doc-hardware-telemetry",
+    "doc-project-status",
     "doc-project-roadmap",
     "doc-vision"
   ],
@@ -2991,7 +2968,6 @@
     "ref-multipaz-developer-website"
   ],
   "chamada": [
-    "doc-ai-context",
     "doc-ai-provider-connectors",
     "doc-ai-development-orchestration",
     "doc-ai-executor-implementation",
@@ -3001,7 +2977,6 @@
     "doc-project-roadmap"
   ],
   "chamadas": [
-    "doc-ai-context",
     "doc-ai-provider-connectors",
     "doc-ai-development-orchestration",
     "doc-ai-executor-implementation",
@@ -3030,13 +3005,14 @@
     "ai-development-persistent-worker"
   ],
   "chat": [
+    "doc-ai-context",
     "doc-ai-provider-connectors",
     "doc-ai-executor-implementation",
+    "doc-project-status",
     "ref-multipaz-developer-website",
     "ai-development-persistent-worker"
   ],
   "chave": [
-    "doc-ai-context",
     "doc-ai-provider-connectors",
     "doc-ai-development-orchestration",
     "doc-ai-executor-implementation",
@@ -3075,7 +3051,6 @@
     "doc-project-status"
   ],
   "checks": [
-    "doc-ai-context",
     "doc-ai-provider-connectors",
     "doc-ai-development-orchestration",
     "doc-ai-executor-implementation",
@@ -3140,9 +3115,6 @@
     "doc-ai-provider-connectors",
     "doc-project-status"
   ],
-  "cifrada": [
-    "doc-ai-context"
-  ],
   "cifradas": [
     "doc-ai-provider-connectors",
     "doc-project-roadmap"
@@ -3187,7 +3159,6 @@
     "doc-project-roadmap"
   ],
   "classe": [
-    "doc-ai-context",
     "doc-ai-provider-connectors",
     "doc-module-map",
     "doc-hardware-telemetry",
@@ -3219,7 +3190,6 @@
     "local-inference-hardware-fit"
   ],
   "cliente": [
-    "doc-ai-context",
     "doc-module-map",
     "doc-node-registry",
     "doc-project-status"
@@ -3348,7 +3318,6 @@
     "doc-project-status"
   ],
   "comandos": [
-    "doc-ai-context",
     "doc-ai-executor-implementation",
     "doc-video-research-index",
     "doc-module-map",
@@ -3391,7 +3360,6 @@
     "doc-project-status"
   ],
   "comenta": [
-    "doc-ai-context",
     "doc-ai-module-workplan",
     "doc-project-status"
   ],
@@ -3470,7 +3438,6 @@
     "ref-multipaz-developer-website"
   ],
   "compartilhada": [
-    "doc-ai-context",
     "doc-ai-provider-connectors",
     "doc-ai-workflow",
     "doc-ai-module-workplan",
@@ -3524,7 +3491,6 @@
     "video-o6d15v1zy0"
   ],
   "completa": [
-    "doc-ai-context",
     "doc-ai-module-workplan",
     "doc-video-research-index"
   ],
@@ -3535,7 +3501,6 @@
     "doc-ai-provider-connectors"
   ],
   "completo": [
-    "doc-ai-context",
     "doc-ai-workflow",
     "doc-ai-executor-implementation",
     "doc-project-status",
@@ -3554,6 +3519,7 @@
     "doc-hardware-telemetry"
   ],
   "componentes": [
+    "doc-ai-context",
     "doc-ai-development-orchestration",
     "doc-ai-module-workplan",
     "doc-module-map",
@@ -3587,7 +3553,6 @@
     "doc-project-roadmap"
   ],
   "comprova": [
-    "doc-ai-context",
     "doc-node-registry",
     "doc-hardware-telemetry",
     "doc-project-status",
@@ -3607,13 +3572,14 @@
     "doc-ai-development-orchestration"
   ],
   "computador": [
-    "doc-ai-context",
     "doc-project-status",
     "doc-project-roadmap",
     "doc-vision"
   ],
   "computadores": [
+    "doc-ai-context",
     "doc-ai-development-orchestration",
+    "doc-project-status",
     "doc-project-roadmap",
     "doc-vision"
   ],
@@ -3693,6 +3659,7 @@
     "doc-vision"
   ],
   "conex": [
+    "doc-ai-context",
     "doc-ai-provider-connectors",
     "doc-module-map",
     "doc-node-registry",
@@ -3768,7 +3735,6 @@
     "nivus-mobile-battery-relay"
   ],
   "configurada": [
-    "doc-ai-context",
     "doc-ai-provider-connectors",
     "doc-ai-development-orchestration",
     "doc-node-registry",
@@ -3820,12 +3786,12 @@
     "nivus-mobile-battery-relay"
   ],
   "confirmada": [
-    "doc-ai-context",
     "doc-ai-executor-implementation",
     "doc-project-status",
     "doc-project-roadmap"
   ],
   "confirmado": [
+    "doc-ai-context",
     "doc-ai-development-orchestration",
     "doc-video-research-index",
     "doc-project-status",
@@ -3835,7 +3801,6 @@
     "doc-video-research-index"
   ],
   "confirmar": [
-    "doc-ai-context",
     "doc-ai-executor-implementation",
     "doc-ai-module-workplan",
     "doc-module-map",
@@ -3857,7 +3822,6 @@
     "ai-development-persistent-worker"
   ],
   "confirmou": [
-    "doc-ai-context",
     "doc-ai-provider-connectors",
     "doc-ai-development-orchestration",
     "doc-project-status",
@@ -3867,8 +3831,10 @@
     "doc-ai-development-orchestration"
   ],
   "conforme": [
+    "doc-ai-context",
     "doc-ai-workflow",
     "doc-hardware-telemetry",
+    "doc-project-status",
     "doc-vision"
   ],
   "confundir": [
@@ -3916,7 +3882,6 @@
     "doc-hardware-telemetry"
   ],
   "conservador": [
-    "doc-ai-context",
     "doc-module-map",
     "doc-hardware-telemetry",
     "doc-project-status",
@@ -3929,7 +3894,6 @@
     "doc-ai-workflow"
   ],
   "consistente": [
-    "doc-ai-context",
     "doc-project-status",
     "doc-project-roadmap"
   ],
@@ -3980,7 +3944,9 @@
     "ref-multipaz-developer-website"
   ],
   "consultada": [
-    "doc-ai-development-orchestration"
+    "doc-ai-context",
+    "doc-ai-development-orchestration",
+    "doc-project-status"
   ],
   "consultadas": [
     "doc-ai-executor-implementation",
@@ -4019,6 +3985,7 @@
     "doc-vision"
   ],
   "cont": [
+    "doc-ai-context",
     "doc-ai-provider-connectors",
     "doc-ai-workflow",
     "doc-ai-development-orchestration",
@@ -4120,7 +4087,6 @@
     "doc-ai-module-workplan"
   ],
   "contra": [
-    "doc-ai-context",
     "doc-ai-module-workplan",
     "doc-module-map",
     "doc-project-roadmap",
@@ -4198,7 +4164,9 @@
     "multimodal-assistant-demo"
   ],
   "conversa": [
-    "doc-ai-workflow"
+    "doc-ai-context",
+    "doc-ai-workflow",
+    "doc-project-status"
   ],
   "conversacional": [
     "doc-vision"
@@ -4213,7 +4181,6 @@
     "doc-project-status"
   ],
   "coordenada": [
-    "doc-ai-context",
     "doc-project-roadmap"
   ],
   "coordenador": [
@@ -4333,7 +4300,6 @@
     "doc-hardware-telemetry"
   ],
   "cpufreq": [
-    "doc-ai-context",
     "doc-module-map"
   ],
   "cpus": [
@@ -4472,7 +4438,6 @@
     "doc-vision"
   ],
   "customizada": [
-    "doc-ai-context",
     "doc-project-roadmap"
   ],
   "cycles": [
@@ -4531,6 +4496,7 @@
     "ref-multipaz-developer-website"
   ],
   "dashboard": [
+    "doc-ai-context",
     "doc-ai-provider-connectors",
     "doc-ai-workflow",
     "doc-ai-executor-implementation",
@@ -4639,6 +4605,7 @@
     "doc-video-research-index"
   ],
   "declare": [
+    "doc-ai-context",
     "doc-project-roadmap",
     "networked-gpu-versus-task-federation"
   ],
@@ -4752,7 +4719,6 @@
     "doc-ai-provider-connectors"
   ],
   "depend": [
-    "doc-ai-context",
     "doc-ai-provider-connectors",
     "doc-ai-development-orchestration",
     "doc-ai-module-workplan",
@@ -4760,6 +4726,7 @@
     "doc-module-map",
     "doc-node-registry",
     "doc-hardware-telemetry",
+    "doc-project-status",
     "doc-vision"
   ],
   "depende": [
@@ -4847,9 +4814,6 @@
   "desatualizada": [
     "doc-project-status"
   ],
-  "desbloquear": [
-    "doc-ai-context"
-  ],
   "descart": [
     "doc-ai-development-orchestration",
     "doc-project-status",
@@ -4858,15 +4822,11 @@
   "descendente": [
     "doc-project-status"
   ],
-  "descendia": [
-    "doc-ai-context"
-  ],
   "descoberta": [
     "doc-node-registry",
     "doc-project-status"
   ],
   "descobrir": [
-    "doc-ai-context",
     "doc-hardware-telemetry",
     "doc-project-status"
   ],
@@ -4925,7 +4885,6 @@
     "doc-project-status"
   ],
   "descritos": [
-    "doc-project-status",
     "doc-project-roadmap"
   ],
   "desde": [
@@ -4999,12 +4958,8 @@
     "doc-video-research-index",
     "doc-node-registry"
   ],
-  "desses": [
-    "doc-ai-context"
-  ],
   "desta": [
-    "doc-node-registry",
-    "doc-project-status"
+    "doc-node-registry"
   ],
   "deste": [
     "doc-ai-workflow",
@@ -5029,6 +4984,9 @@
   "details": [
     "video-wgqdaqqto90",
     "video-o6d15v1zy0"
+  ],
+  "detalhado": [
+    "doc-ai-context"
   ],
   "detalhes": [
     "doc-hardware-telemetry",
@@ -5122,7 +5080,6 @@
     "ref-multipaz-developer-website"
   ],
   "dias": [
-    "doc-ai-context",
     "doc-ai-provider-connectors",
     "doc-ai-executor-implementation",
     "doc-node-registry",
@@ -5189,7 +5146,6 @@
     "doc-project-status"
   ],
   "direta": [
-    "doc-ai-context",
     "doc-hardware-telemetry",
     "doc-project-status",
     "doc-project-roadmap"
@@ -5268,7 +5224,6 @@
     "doc-project-roadmap"
   ],
   "dispositivos": [
-    "doc-ai-context",
     "doc-ai-executor-implementation",
     "doc-node-registry",
     "doc-project-status",
@@ -5296,7 +5251,6 @@
     "doc-project-status"
   ],
   "distribu": [
-    "doc-ai-context",
     "doc-module-map",
     "doc-project-status",
     "doc-vision"
@@ -5498,7 +5452,6 @@
     "ref-multipaz-developer-website"
   ],
   "draft": [
-    "doc-ai-context",
     "doc-ai-development-orchestration",
     "doc-ai-executor-implementation",
     "doc-ai-module-workplan",
@@ -5532,7 +5485,6 @@
     "doc-project-status"
   ],
   "duplicadas": [
-    "doc-ai-context",
     "doc-ai-module-workplan",
     "doc-module-map"
   ],
@@ -5596,6 +5548,7 @@
     "doc-ai-context"
   ],
   "edge": [
+    "doc-ai-context",
     "doc-ai-provider-connectors",
     "doc-module-map",
     "doc-node-registry",
@@ -5603,7 +5556,6 @@
     "ai-development-persistent-worker"
   ],
   "edi": [
-    "doc-ai-context",
     "doc-project-status"
   ],
   "editar": [
@@ -5698,7 +5650,6 @@
     "doc-hardware-telemetry"
   ],
   "empilhados": [
-    "doc-ai-context",
     "doc-project-status"
   ],
   "en": [
@@ -5709,7 +5660,6 @@
     "doc-module-map"
   ],
   "enabled": [
-    "doc-ai-context",
     "doc-project-status"
   ],
   "encaminha": [
@@ -5769,7 +5719,6 @@
     "ref-multipaz-developer-website"
   ],
   "energia": [
-    "doc-ai-context",
     "doc-module-map",
     "doc-node-registry",
     "doc-project-status",
@@ -5783,7 +5732,6 @@
     "doc-vision"
   ],
   "enquanto": [
-    "doc-ai-context",
     "doc-ai-development-orchestration",
     "doc-ai-executor-implementation",
     "doc-ai-module-workplan",
@@ -5800,6 +5748,13 @@
   ],
   "enrollments": [
     "doc-node-registry"
+  ],
+  "ensaio": [
+    "doc-ai-context"
+  ],
+  "ensaios": [
+    "doc-ai-context",
+    "doc-project-status"
   ],
   "ent": [
     "doc-ai-development-orchestration",
@@ -5873,7 +5828,6 @@
     "doc-project-roadmap"
   ],
   "envia": [
-    "doc-ai-context",
     "doc-ai-provider-connectors",
     "doc-ai-executor-implementation",
     "doc-ai-module-workplan",
@@ -5953,7 +5907,6 @@
     "ref-multipaz-developer-website"
   ],
   "escolha": [
-    "doc-ai-context",
     "doc-project-status",
     "doc-vision"
   ],
@@ -5975,7 +5928,6 @@
     "doc-hardware-telemetry"
   ],
   "escolhido": [
-    "doc-ai-context",
     "doc-ai-provider-connectors",
     "doc-project-status",
     "doc-vision"
@@ -6061,6 +6013,7 @@
     "doc-project-status"
   ],
   "esse": [
+    "doc-ai-context",
     "doc-ai-provider-connectors",
     "doc-ai-development-orchestration",
     "doc-ai-executor-implementation",
@@ -6144,9 +6097,9 @@
     "doc-ai-development-orchestration"
   ],
   "estava": [
-    "doc-ai-context",
     "doc-ai-development-orchestration",
     "doc-node-registry",
+    "doc-project-status",
     "ref-multipaz-developer-website"
   ],
   "este": [
@@ -6183,7 +6136,6 @@
     "doc-project-status"
   ],
   "estiver": [
-    "doc-ai-context",
     "doc-ai-provider-connectors",
     "doc-ai-development-orchestration",
     "doc-ai-executor-implementation",
@@ -6222,7 +6174,8 @@
   ],
   "etapas": [
     "doc-ai-provider-connectors",
-    "doc-ai-executor-implementation"
+    "doc-ai-executor-implementation",
+    "doc-project-status"
   ],
   "etc": [
     "doc-ai-provider-connectors"
@@ -6245,6 +6198,9 @@
   "eventos": [
     "doc-project-roadmap",
     "doc-vision"
+  ],
+  "eventual": [
+    "doc-project-status"
   ],
   "every": [
     "doc-video-research-index",
@@ -6329,7 +6285,6 @@
     "doc-ai-module-workplan"
   ],
   "execu": [
-    "doc-ai-context",
     "doc-ai-provider-connectors",
     "doc-ai-development-orchestration",
     "doc-ai-executor-implementation",
@@ -6414,7 +6369,6 @@
     "doc-node-registry"
   ],
   "exercitar": [
-    "doc-ai-context",
     "doc-project-status",
     "doc-project-roadmap"
   ],
@@ -6449,6 +6403,7 @@
   "exigem": [
     "doc-ai-context",
     "doc-ai-provider-connectors",
+    "doc-project-status",
     "doc-vision"
   ],
   "exigido": [
@@ -6464,7 +6419,6 @@
     "doc-ai-development-orchestration"
   ],
   "existe": [
-    "doc-ai-context",
     "doc-ai-provider-connectors",
     "doc-module-map",
     "doc-project-status",
@@ -6521,7 +6475,8 @@
     "local-inference-hardware-fit"
   ],
   "explica": [
-    "doc-ai-development-orchestration"
+    "doc-ai-development-orchestration",
+    "doc-project-status"
   ],
   "explicar": [
     "doc-ai-workflow",
@@ -6533,7 +6488,6 @@
     "local-inference-hardware-fit"
   ],
   "explicitamente": [
-    "doc-ai-context",
     "doc-ai-executor-implementation",
     "doc-node-registry",
     "doc-hardware-telemetry",
@@ -6735,7 +6689,6 @@
     "doc-project-status"
   ],
   "fallback": [
-    "doc-ai-context",
     "doc-ai-provider-connectors",
     "doc-ai-executor-implementation",
     "doc-module-map",
@@ -6747,7 +6700,6 @@
     "ref-multipaz-developer-website"
   ],
   "false": [
-    "doc-ai-context",
     "doc-ai-provider-connectors",
     "doc-project-status"
   ],
@@ -6755,12 +6707,10 @@
     "doc-vision"
   ],
   "falta": [
-    "doc-ai-context",
     "doc-project-status",
     "doc-project-roadmap"
   ],
   "faltam": [
-    "doc-ai-context",
     "doc-project-status",
     "doc-project-roadmap"
   ],
@@ -6842,7 +6792,6 @@
     "networked-gpu-versus-task-federation"
   ],
   "feita": [
-    "doc-ai-context",
     "doc-ai-provider-connectors",
     "doc-ai-executor-implementation",
     "doc-project-status"
@@ -6861,7 +6810,6 @@
     "ai-gateway-security-boundaries"
   ],
   "fff64a68": [
-    "doc-ai-context",
     "doc-project-status",
     "doc-project-roadmap"
   ],
@@ -6877,7 +6825,6 @@
     "doc-vision"
   ],
   "fica": [
-    "doc-ai-context",
     "doc-ai-provider-connectors",
     "doc-ai-executor-implementation",
     "doc-node-registry",
@@ -7052,6 +6999,7 @@
     "video-o6d15v1zy0"
   ],
   "fora": [
+    "doc-ai-context",
     "doc-ai-provider-connectors",
     "doc-module-map",
     "doc-node-registry",
@@ -7060,7 +7008,6 @@
     "doc-vision"
   ],
   "foram": [
-    "doc-ai-context",
     "doc-ai-development-orchestration",
     "doc-ai-executor-implementation",
     "doc-video-research-index",
@@ -7173,7 +7120,6 @@
     "doc-project-status"
   ],
   "frota": [
-    "doc-ai-context",
     "doc-project-status",
     "doc-project-roadmap"
   ],
@@ -7191,7 +7137,6 @@
     "doc-ai-context"
   ],
   "funcional": [
-    "doc-ai-context",
     "doc-project-status",
     "doc-project-roadmap"
   ],
@@ -7202,7 +7147,6 @@
     "doc-ai-development-orchestration"
   ],
   "funcionamento": [
-    "doc-ai-context",
     "doc-video-research-index"
   ],
   "funcionando": [
@@ -7225,7 +7169,6 @@
   ],
   "futuras": [
     "doc-ai-context",
-    "doc-project-status",
     "nivus-mobile-battery-relay"
   ],
   "future": [
@@ -7290,7 +7233,6 @@
     "local-inference-hardware-fit"
   ],
   "gcm": [
-    "doc-ai-context",
     "doc-ai-provider-connectors",
     "doc-project-status"
   ],
@@ -7301,7 +7243,6 @@
     "ref-multipaz-developer-website"
   ],
   "gemini_api_key": [
-    "doc-ai-context",
     "doc-ai-provider-connectors",
     "doc-ai-development-orchestration",
     "doc-ai-executor-implementation",
@@ -7370,9 +7311,6 @@
   ],
   "gerenci": [
     "doc-vision"
-  ],
-  "gerencia": [
-    "doc-ai-context"
   ],
   "gerenciamento": [
     "doc-vision"
@@ -7450,14 +7388,10 @@
     "doc-vision"
   ],
   "governor": [
-    "doc-ai-context",
     "doc-module-map",
     "doc-hardware-telemetry",
     "doc-project-status",
     "doc-project-roadmap"
-  ],
-  "governors": [
-    "doc-ai-context"
   ],
   "gpio": [
     "doc-vision"
@@ -7496,7 +7430,6 @@
     "doc-video-research-index"
   ],
   "gr": [
-    "doc-ai-context",
     "doc-video-research-index",
     "doc-node-registry",
     "doc-hardware-telemetry",
@@ -7585,7 +7518,6 @@
     "ai-development-persistent-worker"
   ],
   "h": [
-    "doc-ai-context",
     "doc-ai-provider-connectors",
     "doc-ai-development-orchestration",
     "doc-ai-module-workplan",
@@ -7640,8 +7572,7 @@
     "doc-hardware-telemetry"
   ],
   "hardware_telemetry": [
-    "doc-ai-module-workplan",
-    "doc-project-status"
+    "doc-ai-module-workplan"
   ],
   "hardwaremonitor": [
     "doc-hardware-telemetry"
@@ -7669,12 +7600,10 @@
     "video-gq3bewdjeos"
   ],
   "head": [
-    "doc-ai-context",
     "doc-project-status",
     "doc-project-roadmap"
   ],
   "health": [
-    "doc-ai-context",
     "doc-module-map",
     "doc-node-registry",
     "doc-project-status",
@@ -7694,7 +7623,6 @@
     "doc-vision"
   ],
   "help": [
-    "doc-ai-context",
     "doc-module-map",
     "doc-project-status",
     "doc-project-roadmap"
@@ -7729,7 +7657,6 @@
     "video-wgqdaqqto90"
   ],
   "home": [
-    "doc-ai-context",
     "doc-module-map",
     "doc-project-status",
     "doc-project-roadmap",
@@ -7749,12 +7676,10 @@
     "doc-hardware-telemetry"
   ],
   "hora": [
-    "doc-ai-context",
     "doc-ai-provider-connectors",
     "doc-project-status"
   ],
   "hospedada": [
-    "doc-ai-context",
     "doc-ai-executor-implementation",
     "doc-ai-module-workplan",
     "doc-module-map",
@@ -7771,7 +7696,6 @@
     "doc-project-roadmap"
   ],
   "hospedados": [
-    "doc-ai-context",
     "doc-ai-provider-connectors",
     "doc-ai-development-orchestration",
     "doc-ai-executor-implementation",
@@ -8076,6 +8000,7 @@
     "doc-ai-provider-connectors"
   ],
   "implanta": [
+    "doc-ai-context",
     "doc-ai-provider-connectors",
     "doc-ai-development-orchestration",
     "doc-ai-executor-implementation",
@@ -8098,7 +8023,6 @@
     "multimodal-assistant-demo"
   ],
   "implementa": [
-    "doc-ai-context",
     "doc-ai-workflow",
     "doc-ai-development-orchestration",
     "doc-ai-executor-implementation",
@@ -8115,11 +8039,9 @@
     "doc-project-status"
   ],
   "implementadas": [
-    "doc-ai-context",
     "doc-vision"
   ],
   "implementado": [
-    "doc-ai-context",
     "doc-module-map",
     "doc-node-registry",
     "doc-project-status",
@@ -8146,7 +8068,6 @@
     "doc-project-roadmap"
   ],
   "in": [
-    "doc-ai-context",
     "doc-video-research-index",
     "doc-module-map",
     "doc-project-status",
@@ -8161,7 +8082,6 @@
     "doc-ai-provider-connectors"
   ],
   "inclu": [
-    "doc-ai-context",
     "doc-ai-provider-connectors",
     "doc-project-status",
     "doc-project-roadmap"
@@ -8174,7 +8094,6 @@
     "ai-gateway-security-boundaries"
   ],
   "inclui": [
-    "doc-ai-context",
     "doc-ai-provider-connectors",
     "doc-ai-executor-implementation",
     "doc-module-map",
@@ -8191,7 +8110,8 @@
   ],
   "inclusive": [
     "doc-module-map",
-    "doc-node-registry"
+    "doc-node-registry",
+    "doc-project-status"
   ],
   "incompat": [
     "doc-ai-workflow",
@@ -8218,6 +8138,7 @@
     "doc-ai-context",
     "doc-ai-executor-implementation",
     "doc-video-research-index",
+    "doc-project-status",
     "doc-project-roadmap"
   ],
   "independentes": [
@@ -8272,7 +8193,6 @@
     "doc-vision"
   ],
   "indispon": [
-    "doc-ai-context",
     "doc-ai-module-workplan",
     "doc-module-map",
     "doc-node-registry",
@@ -8325,10 +8245,10 @@
     "doc-video-research-index",
     "doc-node-registry",
     "doc-hardware-telemetry",
+    "doc-project-status",
     "doc-vision"
   ],
   "informada": [
-    "doc-ai-context",
     "doc-ai-provider-connectors"
   ],
   "informado": [
@@ -8375,7 +8295,6 @@
     "doc-ai-development-orchestration",
     "doc-ai-executor-implementation",
     "doc-node-registry",
-    "doc-project-status",
     "doc-project-roadmap",
     "doc-vision"
   ],
@@ -8412,7 +8331,6 @@
     "ai-gateway-security-boundaries"
   ],
   "inspe": [
-    "doc-ai-context",
     "doc-ai-development-orchestration",
     "doc-project-status",
     "doc-project-roadmap"
@@ -8427,6 +8345,7 @@
     "ref-multipaz-developer-website"
   ],
   "instal": [
+    "doc-ai-context",
     "doc-vision"
   ],
   "instala": [
@@ -8443,7 +8362,6 @@
     "doc-vision"
   ],
   "instalado": [
-    "doc-ai-context",
     "doc-ai-provider-connectors",
     "doc-ai-module-workplan",
     "doc-module-map",
@@ -8501,7 +8419,6 @@
     "doc-video-research-index"
   ],
   "integra": [
-    "doc-ai-context",
     "doc-ai-development-orchestration",
     "doc-ai-executor-implementation",
     "doc-ai-module-workplan",
@@ -8513,7 +8430,6 @@
     "doc-vision"
   ],
   "integrada": [
-    "doc-ai-context",
     "doc-ai-executor-implementation",
     "doc-hardware-telemetry",
     "doc-project-status",
@@ -8523,7 +8439,6 @@
     "doc-project-status"
   ],
   "integrado": [
-    "doc-ai-context",
     "doc-ai-provider-connectors",
     "doc-ai-workflow",
     "doc-ai-development-orchestration",
@@ -8542,6 +8457,7 @@
     "doc-ai-module-workplan"
   ],
   "integrados": [
+    "doc-ai-context",
     "doc-node-registry",
     "doc-project-status",
     "doc-project-roadmap"
@@ -8580,7 +8496,6 @@
     "doc-vision"
   ],
   "integrou": [
-    "doc-ai-context",
     "doc-ai-provider-connectors",
     "doc-node-registry",
     "doc-project-status",
@@ -8630,7 +8545,6 @@
     "doc-project-roadmap"
   ],
   "interface": [
-    "doc-ai-context",
     "doc-ai-provider-connectors",
     "doc-ai-development-orchestration",
     "doc-ai-module-workplan",
@@ -8773,7 +8687,6 @@
     "doc-vision"
   ],
   "iso": [
-    "doc-ai-context",
     "doc-module-map",
     "doc-node-registry",
     "doc-project-roadmap"
@@ -8781,7 +8694,8 @@
   "isolada": [
     "doc-ai-provider-connectors",
     "doc-video-research-index",
-    "doc-hardware-telemetry"
+    "doc-hardware-telemetry",
+    "doc-project-status"
   ],
   "isolado": [
     "doc-ai-development-orchestration",
@@ -8831,6 +8745,7 @@
     "doc-project-status"
   ],
   "issues": [
+    "doc-ai-context",
     "doc-ai-provider-connectors",
     "doc-ai-workflow",
     "doc-ai-development-orchestration",
@@ -8917,7 +8832,6 @@
     "doc-ai-module-workplan"
   ],
   "jwt": [
-    "doc-ai-context",
     "doc-module-map",
     "doc-project-status",
     "doc-project-roadmap"
@@ -9087,7 +9001,6 @@
     "nivus-mobile-battery-relay"
   ],
   "ler": [
-    "doc-ai-context",
     "doc-ai-executor-implementation",
     "doc-hardware-telemetry",
     "doc-project-roadmap"
@@ -9218,7 +9131,6 @@
     "video-vqxbftjq0m4"
   ],
   "limite": [
-    "doc-ai-context",
     "doc-ai-provider-connectors",
     "doc-ai-development-orchestration",
     "doc-ai-executor-implementation",
@@ -9280,7 +9192,6 @@
     "doc-node-registry"
   ],
   "link": [
-    "doc-ai-context",
     "doc-ai-provider-connectors",
     "doc-ai-development-orchestration",
     "doc-ai-executor-implementation",
@@ -9299,13 +9210,11 @@
     "ref-multipaz-developer-website"
   ],
   "linux": [
-    "doc-ai-context",
     "doc-hardware-telemetry",
     "doc-project-status",
     "doc-project-roadmap"
   ],
   "lista": [
-    "doc-ai-context",
     "doc-ai-provider-connectors",
     "doc-ai-workflow",
     "doc-ai-development-orchestration",
@@ -9365,7 +9274,6 @@
     "doc-ai-development-orchestration"
   ],
   "locais": [
-    "doc-ai-context",
     "doc-ai-provider-connectors",
     "doc-ai-development-orchestration",
     "doc-video-research-index",
@@ -9495,7 +9403,6 @@
     "ref-multipaz-developer-website"
   ],
   "mains": [
-    "doc-ai-context",
     "doc-hardware-telemetry",
     "doc-project-status",
     "doc-project-roadmap"
@@ -9572,7 +9479,6 @@
     "doc-vision"
   ],
   "manual": [
-    "doc-ai-context",
     "doc-ai-provider-connectors",
     "doc-ai-development-orchestration",
     "doc-ai-executor-implementation",
@@ -9588,7 +9494,6 @@
     "doc-project-status"
   ],
   "manuten": [
-    "doc-ai-context",
     "doc-project-status",
     "doc-project-roadmap"
   ],
@@ -9629,7 +9534,6 @@
     "doc-ai-executor-implementation"
   ],
   "mas": [
-    "doc-ai-context",
     "doc-ai-provider-connectors",
     "doc-ai-development-orchestration",
     "doc-ai-executor-implementation",
@@ -9645,7 +9549,6 @@
     "doc-node-registry"
   ],
   "master": [
-    "doc-ai-context",
     "doc-ai-provider-connectors",
     "doc-ai-development-orchestration",
     "doc-ai-module-workplan",
@@ -9803,7 +9706,6 @@
     "ai-development-persistent-worker"
   ],
   "merges": [
-    "doc-ai-context",
     "doc-node-registry",
     "doc-project-status",
     "doc-project-roadmap"
@@ -9825,6 +9727,7 @@
     "doc-vision"
   ],
   "mesma": [
+    "doc-ai-context",
     "doc-ai-development-orchestration",
     "doc-ai-executor-implementation",
     "doc-ai-module-workplan",
@@ -9852,7 +9755,6 @@
     "ai-development-persistent-worker"
   ],
   "mestra": [
-    "doc-ai-context",
     "doc-ai-provider-connectors",
     "doc-project-status",
     "doc-project-roadmap"
@@ -9959,7 +9861,6 @@
     "video-o6d15v1zy0"
   ],
   "modelo": [
-    "doc-ai-context",
     "doc-ai-provider-connectors",
     "doc-ai-workflow",
     "doc-ai-development-orchestration",
@@ -10061,7 +9962,6 @@
     "doc-ai-workflow"
   ],
   "mostrou": [
-    "doc-ai-context",
     "doc-project-status"
   ],
   "motherboard_temperature": [
@@ -10206,7 +10106,6 @@
     "doc-vision"
   ],
   "navegador": [
-    "doc-ai-context",
     "doc-ai-provider-connectors",
     "doc-video-research-index",
     "doc-node-registry",
@@ -10239,7 +10138,6 @@
     "video-gq3bewdjeos"
   ],
   "nem": [
-    "doc-ai-context",
     "doc-ai-provider-connectors",
     "doc-ai-development-orchestration",
     "doc-ai-executor-implementation",
@@ -10262,7 +10160,6 @@
     "doc-project-status"
   ],
   "nenhuma": [
-    "doc-ai-context",
     "doc-ai-provider-connectors",
     "doc-ai-executor-implementation",
     "doc-video-research-index",
@@ -10281,7 +10178,9 @@
     "doc-hardware-telemetry"
   ],
   "nesta": [
+    "doc-ai-context",
     "doc-ai-development-orchestration",
+    "doc-project-status",
     "doc-vision"
   ],
   "neste": [
@@ -10357,7 +10256,6 @@
     "doc-project-status"
   ],
   "nivus_data": [
-    "doc-ai-context",
     "doc-project-status",
     "doc-project-roadmap"
   ],
@@ -10388,6 +10286,7 @@
     "doc-project-roadmap"
   ],
   "node": [
+    "doc-ai-context",
     "doc-ai-provider-connectors",
     "doc-node-registry",
     "local-inference-hardware-fit",
@@ -10536,7 +10435,6 @@
     "ai-development-persistent-worker"
   ],
   "nova": [
-    "doc-ai-context",
     "doc-ai-provider-connectors",
     "doc-ai-workflow",
     "doc-ai-development-orchestration",
@@ -10572,7 +10470,6 @@
     "doc-project-status"
   ],
   "ntp": [
-    "doc-ai-context",
     "doc-project-status",
     "doc-project-roadmap",
     "doc-vision"
@@ -10595,7 +10492,6 @@
     "doc-vision"
   ],
   "nunca": [
-    "doc-ai-context",
     "doc-ai-provider-connectors",
     "doc-ai-executor-implementation",
     "doc-node-registry",
@@ -10603,7 +10499,6 @@
     "nivus-mobile-battery-relay"
   ],
   "nut": [
-    "doc-ai-context",
     "doc-module-map",
     "doc-hardware-telemetry",
     "doc-project-status",
@@ -10668,9 +10563,6 @@
     "doc-ai-context",
     "doc-hardware-telemetry"
   ],
-  "observado": [
-    "doc-ai-context"
-  ],
   "observados": [
     "doc-node-registry",
     "doc-project-roadmap"
@@ -10683,9 +10575,6 @@
   ],
   "observed_at": [
     "doc-node-registry"
-  ],
-  "obsoletos": [
-    "doc-ai-context"
   ],
   "obter": [
     "doc-ai-development-orchestration",
@@ -10731,7 +10620,6 @@
     "doc-vision"
   ],
   "off": [
-    "doc-ai-context",
     "doc-module-map",
     "doc-project-status",
     "doc-project-roadmap",
@@ -10762,7 +10650,6 @@
     "doc-video-research-index"
   ],
   "oficial": [
-    "doc-ai-context",
     "doc-ai-provider-connectors",
     "doc-ai-workflow",
     "doc-ai-development-orchestration",
@@ -10788,7 +10675,6 @@
     "video-q-yobcyc71a"
   ],
   "on": [
-    "doc-ai-context",
     "doc-module-map",
     "doc-project-status",
     "ai-gateway-security-boundaries",
@@ -10812,14 +10698,12 @@
     "doc-vision"
   ],
   "online": [
-    "doc-ai-context",
     "doc-ai-development-orchestration",
     "doc-node-registry",
     "doc-hardware-telemetry",
     "doc-project-status"
   ],
   "only": [
-    "doc-ai-context",
     "doc-ai-development-orchestration",
     "doc-module-map",
     "doc-node-registry",
@@ -10842,7 +10726,6 @@
     "doc-ai-development-orchestration"
   ],
   "opcionais": [
-    "doc-ai-context",
     "doc-hardware-telemetry",
     "doc-vision"
   ],
@@ -10878,7 +10761,6 @@
     "ref-multipaz-developer-website"
   ],
   "opera": [
-    "doc-ai-context",
     "doc-ai-provider-connectors",
     "doc-ai-development-orchestration",
     "doc-module-map",
@@ -10890,7 +10772,6 @@
     "doc-project-roadmap"
   ],
   "operacional": [
-    "doc-ai-context",
     "doc-ai-development-orchestration",
     "doc-ai-module-workplan",
     "doc-hardware-telemetry",
@@ -10939,7 +10820,6 @@
     "local-inference-hardware-fit"
   ],
   "opt": [
-    "doc-ai-context",
     "doc-module-map",
     "doc-project-status"
   ],
@@ -10950,7 +10830,6 @@
     "ai-development-persistent-worker"
   ],
   "or": [
-    "doc-ai-context",
     "doc-ai-provider-connectors",
     "doc-ai-development-orchestration",
     "doc-ai-module-workplan",
@@ -11079,7 +10958,6 @@
     "doc-node-registry"
   ],
   "outro": [
-    "doc-ai-context",
     "doc-ai-provider-connectors",
     "doc-ai-executor-implementation",
     "doc-project-status"
@@ -11097,7 +10975,6 @@
     "networked-gpu-versus-task-federation"
   ],
   "overclock": [
-    "doc-ai-context",
     "doc-module-map",
     "doc-project-status",
     "doc-project-roadmap"
@@ -11113,7 +10990,6 @@
     "doc-ai-executor-implementation"
   ],
   "p": [
-    "doc-ai-context",
     "doc-ai-provider-connectors",
     "doc-ai-workflow",
     "doc-ai-development-orchestration",
@@ -11134,7 +11010,6 @@
     "video-o6d15v1zy0"
   ],
   "p2p": [
-    "doc-ai-context",
     "doc-video-research-index",
     "doc-node-registry",
     "doc-project-roadmap",
@@ -11148,7 +11023,9 @@
     "ai-development-persistent-worker"
   ],
   "pacote": [
+    "doc-ai-context",
     "doc-hardware-telemetry",
+    "doc-project-status",
     "doc-vision"
   ],
   "pacotes": [
@@ -11157,7 +11034,6 @@
     "doc-project-status"
   ],
   "padr": [
-    "doc-ai-context",
     "doc-ai-development-orchestration",
     "doc-ai-executor-implementation",
     "doc-ai-module-workplan",
@@ -11186,7 +11062,6 @@
     "doc-ai-provider-connectors"
   ],
   "painel": [
-    "doc-ai-context",
     "doc-ai-provider-connectors",
     "doc-ai-development-orchestration",
     "doc-hardware-telemetry",
@@ -11224,8 +11099,7 @@
     "doc-project-status"
   ],
   "paralela": [
-    "doc-ai-provider-connectors",
-    "doc-project-status"
+    "doc-ai-provider-connectors"
   ],
   "paralelas": [
     "doc-ai-context",
@@ -11301,6 +11175,7 @@
     "video-rpgjhrunbxo"
   ],
   "partir": [
+    "doc-ai-context",
     "doc-ai-provider-connectors",
     "doc-ai-workflow",
     "doc-hardware-telemetry",
@@ -11325,7 +11200,6 @@
     "doc-project-roadmap"
   ],
   "passaram": [
-    "doc-ai-context",
     "doc-ai-provider-connectors",
     "doc-ai-development-orchestration",
     "doc-ai-executor-implementation",
@@ -11367,6 +11241,10 @@
     "doc-hardware-telemetry",
     "doc-project-status",
     "doc-project-roadmap"
+  ],
+  "pausado": [
+    "doc-ai-context",
+    "doc-project-status"
   ],
   "pausar": [
     "doc-ai-development-orchestration"
@@ -11418,6 +11296,7 @@
     "doc-ai-module-workplan"
   ],
   "pela": [
+    "doc-ai-context",
     "doc-ai-provider-connectors",
     "doc-ai-workflow",
     "doc-ai-executor-implementation",
@@ -11431,7 +11310,6 @@
     "nivus-mobile-battery-relay"
   ],
   "pelo": [
-    "doc-ai-context",
     "doc-ai-provider-connectors",
     "doc-ai-development-orchestration",
     "doc-ai-executor-implementation",
@@ -11444,6 +11322,7 @@
     "doc-vision"
   ],
   "pelos": [
+    "doc-ai-context",
     "doc-hardware-telemetry",
     "doc-project-status"
   ],
@@ -11454,6 +11333,7 @@
     "doc-project-status"
   ],
   "pendente": [
+    "doc-ai-context",
     "doc-ai-provider-connectors",
     "doc-ai-development-orchestration",
     "doc-module-map",
@@ -11511,7 +11391,6 @@
     "doc-node-registry"
   ],
   "perfil": [
-    "doc-ai-context",
     "doc-ai-provider-connectors",
     "doc-ai-executor-implementation",
     "doc-hardware-telemetry",
@@ -11546,7 +11425,6 @@
     "local-inference-hardware-fit"
   ],
   "permanece": [
-    "doc-ai-context",
     "doc-ai-provider-connectors",
     "doc-ai-executor-implementation",
     "doc-node-registry",
@@ -11555,6 +11433,7 @@
     "doc-vision"
   ],
   "permanecem": [
+    "doc-ai-context",
     "doc-ai-module-workplan",
     "doc-node-registry",
     "doc-project-status"
@@ -11611,7 +11490,6 @@
     "doc-ai-module-workplan"
   ],
   "permitir": [
-    "doc-ai-context",
     "doc-video-research-index",
     "doc-project-roadmap",
     "doc-vision"
@@ -11679,7 +11557,9 @@
     "doc-vision"
   ],
   "pesquisa": [
+    "doc-ai-context",
     "doc-video-research-index",
+    "doc-project-status",
     "doc-vision"
   ],
   "pesquisado": [
@@ -11703,7 +11583,6 @@
     "doc-vision"
   ],
   "pessoal": [
-    "doc-ai-context",
     "doc-project-status",
     "doc-project-roadmap",
     "doc-vision"
@@ -11753,9 +11632,6 @@
   ],
   "planejado": [
     "doc-module-map"
-  ],
-  "planejados": [
-    "doc-ai-context"
   ],
   "planejamento": [
     "doc-ai-development-orchestration"
@@ -11881,7 +11757,6 @@
     "ai-gateway-security-boundaries"
   ],
   "porta": [
-    "doc-ai-context",
     "doc-ai-provider-connectors",
     "doc-project-status",
     "doc-vision"
@@ -11927,6 +11802,7 @@
   ],
   "posterior": [
     "doc-hardware-telemetry",
+    "doc-project-status",
     "doc-vision"
   ],
   "pot": [
@@ -11944,7 +11820,6 @@
     "video-o6d15v1zy0"
   ],
   "power_policy": [
-    "doc-ai-context",
     "doc-module-map",
     "doc-hardware-telemetry",
     "doc-project-status"
@@ -12047,7 +11922,6 @@
     "doc-vision"
   ],
   "presente": [
-    "doc-ai-context",
     "doc-project-roadmap"
   ],
   "presents": [
@@ -12061,7 +11935,6 @@
     "doc-project-status"
   ],
   "preservada": [
-    "doc-ai-context",
     "doc-project-status"
   ],
   "preservado": [
@@ -12243,7 +12116,6 @@
   "project_roadmap": [
     "doc-ai-context",
     "doc-ai-workflow",
-    "doc-project-status",
     "local-inference-hardware-fit",
     "networked-gpu-versus-task-federation"
   ],
@@ -12285,7 +12157,6 @@
     "doc-ai-development-orchestration"
   ],
   "prompt": [
-    "doc-ai-context",
     "doc-ai-provider-connectors",
     "doc-ai-executor-implementation",
     "doc-node-registry",
@@ -12306,10 +12177,10 @@
   ],
   "prop": [
     "doc-ai-provider-connectors",
-    "doc-module-map"
+    "doc-module-map",
+    "doc-project-status"
   ],
   "proposta": [
-    "doc-ai-context",
     "doc-ai-development-orchestration",
     "doc-ai-executor-implementation",
     "doc-ai-module-workplan",
@@ -12335,7 +12206,6 @@
     "doc-vision"
   ],
   "prote": [
-    "doc-ai-context",
     "doc-ai-provider-connectors",
     "doc-ai-development-orchestration",
     "doc-module-map",
@@ -12379,7 +12249,6 @@
     "video-cfdoXn6yvE4"
   ],
   "provedor": [
-    "doc-ai-context",
     "doc-ai-provider-connectors",
     "doc-ai-development-orchestration",
     "doc-ai-executor-implementation",
@@ -12438,6 +12307,7 @@
     "doc-ai-provider-connectors"
   ],
   "prs": [
+    "doc-ai-context",
     "doc-ai-workflow",
     "doc-ai-development-orchestration",
     "doc-ai-module-workplan",
@@ -12548,9 +12418,6 @@
   "qualidades": [
     "doc-node-registry"
   ],
-  "qualifica": [
-    "doc-ai-context"
-  ],
   "qualificado": [
     "doc-vision"
   ],
@@ -12600,7 +12467,6 @@
     "doc-node-registry"
   ],
   "quatro": [
-    "doc-ai-context",
     "doc-ai-executor-implementation",
     "doc-node-registry",
     "doc-project-status",
@@ -12667,8 +12533,11 @@
     "local-inference-hardware-fit",
     "networked-gpu-versus-task-federation"
   ],
-  "r": [
+  "qwen": [
     "doc-ai-context",
+    "doc-project-status"
+  ],
+  "r": [
     "doc-ai-development-orchestration",
     "doc-ai-module-workplan",
     "doc-video-research-index",
@@ -12680,7 +12549,6 @@
     "doc-vision"
   ],
   "raiz": [
-    "doc-ai-context",
     "doc-ai-workflow",
     "doc-module-map",
     "doc-node-registry",
@@ -12710,9 +12578,6 @@
     "doc-ai-executor-implementation",
     "doc-project-status"
   ],
-  "rascunhos": [
-    "doc-ai-context"
-  ],
   "rastreamento": [
     "doc-video-research-index"
   ],
@@ -12732,7 +12597,6 @@
     "doc-project-roadmap"
   ],
   "read": [
-    "doc-ai-context",
     "doc-ai-development-orchestration",
     "doc-node-registry",
     "doc-project-status"
@@ -12794,7 +12658,6 @@
     "doc-project-status"
   ],
   "reboot": [
-    "doc-ai-context",
     "doc-module-map",
     "doc-node-registry",
     "doc-project-status",
@@ -12847,7 +12710,6 @@
     "local-inference-hardware-fit"
   ],
   "recente": [
-    "doc-ai-context",
     "doc-ai-development-orchestration",
     "doc-node-registry",
     "doc-hardware-telemetry",
@@ -12899,7 +12761,6 @@
     "doc-project-roadmap"
   ],
   "recupera": [
-    "doc-ai-context",
     "doc-ai-provider-connectors",
     "doc-ai-development-orchestration",
     "doc-module-map",
@@ -12992,6 +12853,7 @@
     "doc-vision"
   ],
   "registra": [
+    "doc-ai-context",
     "doc-ai-provider-connectors",
     "doc-ai-executor-implementation",
     "doc-ai-module-workplan",
@@ -13002,10 +12864,15 @@
   ],
   "registrada": [
     "doc-ai-provider-connectors",
-    "doc-ai-executor-implementation"
+    "doc-ai-executor-implementation",
+    "doc-project-status"
+  ],
+  "registradas": [
+    "doc-project-status"
   ],
   "registrados": [
-    "doc-hardware-telemetry"
+    "doc-hardware-telemetry",
+    "doc-project-status"
   ],
   "registrando": [
     "doc-ai-development-orchestration"
@@ -13071,7 +12938,6 @@
     "doc-project-roadmap"
   ],
   "reiniciar": [
-    "doc-ai-context",
     "doc-node-registry",
     "doc-project-status"
   ],
@@ -13090,7 +12956,6 @@
     "doc-node-registry"
   ],
   "rel": [
-    "doc-ai-context",
     "doc-node-registry",
     "doc-hardware-telemetry",
     "doc-project-status",
@@ -13098,6 +12963,7 @@
     "nivus-mobile-battery-relay"
   ],
   "rela": [
+    "doc-ai-context",
     "doc-ai-provider-connectors"
   ],
   "relacionadas": [
@@ -13105,7 +12971,6 @@
     "ref-multipaz-developer-website"
   ],
   "relat": [
-    "doc-ai-context",
     "doc-ai-development-orchestration",
     "doc-ai-executor-implementation",
     "doc-module-map",
@@ -13113,7 +12978,8 @@
     "doc-project-roadmap"
   ],
   "relata": [
-    "doc-video-research-index"
+    "doc-video-research-index",
+    "doc-project-status"
   ],
   "relatado": [
     "doc-ai-development-orchestration",
@@ -13123,6 +12989,7 @@
     "doc-module-map"
   ],
   "relato": [
+    "doc-ai-context",
     "doc-ai-development-orchestration",
     "doc-video-research-index",
     "doc-project-status"
@@ -13148,10 +13015,6 @@
   ],
   "reliable": [
     "multimodal-assistant-demo"
-  ],
-  "reload": [
-    "doc-ai-context",
-    "doc-project-status"
   ],
   "remain": [
     "local-inference-hardware-fit",
@@ -13193,7 +13056,6 @@
     "doc-ai-provider-connectors"
   ],
   "remove": [
-    "doc-ai-context",
     "doc-ai-development-orchestration",
     "doc-ai-executor-implementation",
     "doc-ai-module-workplan",
@@ -13260,9 +13122,6 @@
   "report": [
     "local-inference-hardware-fit",
     "video-q-yobcyc71a"
-  ],
-  "reportada": [
-    "doc-ai-context"
   ],
   "reportados": [
     "doc-ai-provider-connectors"
@@ -13361,7 +13220,6 @@
     "doc-node-registry"
   ],
   "requisito": [
-    "doc-ai-context",
     "doc-ai-provider-connectors",
     "doc-ai-workflow",
     "doc-project-status",
@@ -13378,7 +13236,6 @@
     "networked-gpu-versus-task-federation"
   ],
   "reserva": [
-    "doc-ai-context",
     "doc-ai-provider-connectors",
     "doc-project-status",
     "doc-project-roadmap",
@@ -13443,7 +13300,6 @@
     "doc-project-status"
   ],
   "resposta": [
-    "doc-ai-context",
     "doc-ai-provider-connectors",
     "doc-ai-executor-implementation",
     "doc-node-registry",
@@ -13472,7 +13328,6 @@
     "ai-development-persistent-worker"
   ],
   "restaura": [
-    "doc-ai-context",
     "doc-project-status",
     "doc-project-roadmap"
   ],
@@ -13573,7 +13428,6 @@
     "doc-ai-module-workplan"
   ],
   "retorna": [
-    "doc-ai-context",
     "doc-node-registry"
   ],
   "retornada": [
@@ -13591,7 +13445,6 @@
     "ref-multipaz-developer-website"
   ],
   "retry": [
-    "doc-ai-context",
     "doc-ai-provider-connectors",
     "doc-ai-development-orchestration",
     "doc-module-map",
@@ -13618,6 +13471,7 @@
     "doc-video-research-index"
   ],
   "revalida": [
+    "doc-project-status",
     "doc-project-roadmap"
   ],
   "reveal": [
@@ -13672,6 +13526,7 @@
     "doc-video-research-index"
   ],
   "revisado": [
+    "doc-ai-context",
     "doc-ai-provider-connectors",
     "doc-ai-development-orchestration",
     "doc-ai-module-workplan"
@@ -14018,7 +13873,6 @@
     "doc-project-roadmap"
   ],
   "se": [
-    "doc-ai-context",
     "doc-ai-provider-connectors",
     "doc-ai-workflow",
     "doc-ai-development-orchestration",
@@ -14061,7 +13915,6 @@
     "ai-gateway-security-boundaries"
   ],
   "seed": [
-    "doc-ai-context",
     "doc-project-status",
     "doc-project-roadmap"
   ],
@@ -14084,12 +13937,10 @@
     "doc-vision"
   ],
   "segue": [
-    "doc-ai-context",
     "doc-ai-module-workplan",
     "doc-project-status"
   ],
   "seguem": [
-    "doc-ai-context",
     "doc-vision"
   ],
   "seguida": [
@@ -14125,7 +13976,6 @@
     "doc-vision"
   ],
   "seguro": [
-    "doc-ai-context",
     "doc-ai-development-orchestration",
     "doc-node-registry",
     "doc-project-roadmap"
@@ -14141,7 +13991,6 @@
     "doc-hardware-telemetry"
   ],
   "sele": [
-    "doc-ai-context",
     "doc-ai-provider-connectors",
     "doc-ai-development-orchestration",
     "doc-project-status",
@@ -14225,10 +14074,10 @@
   "sendo": [
     "doc-ai-executor-implementation",
     "doc-node-registry",
+    "doc-project-status",
     "doc-vision"
   ],
   "senha": [
-    "doc-ai-context",
     "doc-project-status",
     "doc-project-roadmap"
   ],
@@ -14244,7 +14093,6 @@
     "doc-hardware-telemetry"
   ],
   "sensores": [
-    "doc-ai-context",
     "doc-ai-provider-connectors",
     "doc-ai-executor-implementation",
     "doc-ai-module-workplan",
@@ -14296,7 +14144,6 @@
     "doc-vision"
   ],
   "separado": [
-    "doc-ai-context",
     "doc-ai-development-orchestration",
     "doc-ai-executor-implementation",
     "doc-ai-module-workplan",
@@ -14390,7 +14237,6 @@
     "networked-gpu-versus-task-federation"
   ],
   "servi": [
-    "doc-ai-context",
     "doc-ai-provider-connectors",
     "doc-ai-executor-implementation",
     "doc-video-research-index",
@@ -14413,6 +14259,7 @@
     "local-inference-hardware-fit"
   ],
   "servida": [
+    "doc-ai-context",
     "doc-project-status"
   ],
   "servido": [
@@ -14456,7 +14303,6 @@
     "video-vqxbftjq0m4"
   ],
   "seu": [
-    "doc-ai-context",
     "doc-ai-provider-connectors",
     "doc-node-registry",
     "doc-hardware-telemetry",
@@ -14541,7 +14387,6 @@
     "ref-multipaz-developer-website"
   ],
   "simula": [
-    "doc-ai-context",
     "doc-project-status"
   ],
   "simulada": [
@@ -14552,7 +14397,6 @@
     "nivus-mobile-battery-relay"
   ],
   "simulados": [
-    "doc-ai-context",
     "doc-ai-development-orchestration",
     "doc-ai-executor-implementation",
     "doc-project-status",
@@ -14689,9 +14533,6 @@
   "solicitada": [
     "doc-project-status"
   ],
-  "solicite": [
-    "doc-ai-context"
-  ],
   "solicitou": [
     "nivus-mobile-battery-relay"
   ],
@@ -14718,6 +14559,12 @@
     "doc-vision",
     "nivus-mobile-battery-relay",
     "ref-multipaz-developer-website"
+  ],
+  "sondado": [
+    "doc-ai-context"
+  ],
+  "sondagem": [
+    "doc-project-status"
   ],
   "source": [
     "doc-ai-provider-connectors",
@@ -14782,7 +14629,6 @@
     "video-o6d15v1zy0"
   ],
   "stack": [
-    "doc-project-status",
     "doc-project-roadmap"
   ],
   "staging": [
@@ -14810,7 +14656,6 @@
     "local-inference-hardware-fit"
   ],
   "status": [
-    "doc-ai-context",
     "doc-video-research-index",
     "doc-module-map",
     "doc-hardware-telemetry",
@@ -14849,7 +14694,6 @@
     "doc-vision"
   ],
   "suas": [
-    "doc-ai-context",
     "doc-ai-development-orchestration",
     "doc-project-roadmap"
   ],
@@ -14857,7 +14701,6 @@
     "doc-vision"
   ],
   "subiquity": [
-    "doc-ai-context",
     "doc-project-status",
     "doc-project-roadmap"
   ],
@@ -14960,7 +14803,6 @@
     "doc-vision"
   ],
   "suportados": [
-    "doc-ai-context",
     "doc-ai-provider-connectors"
   ],
   "suporte": [
@@ -15137,7 +14979,6 @@
     "doc-vision"
   ],
   "telemetry": [
-    "doc-ai-context",
     "doc-module-map",
     "doc-node-registry",
     "doc-hardware-telemetry",
@@ -15153,7 +14994,6 @@
     "doc-video-research-index",
     "doc-node-registry",
     "doc-hardware-telemetry",
-    "doc-project-status",
     "doc-project-roadmap",
     "doc-vision",
     "ref-multipaz-developer-website"
@@ -15198,7 +15038,8 @@
   ],
   "tempor": [
     "doc-ai-executor-implementation",
-    "doc-node-registry"
+    "doc-node-registry",
+    "doc-project-status"
   ],
   "temporais": [
     "doc-vision"
@@ -15268,6 +15109,10 @@
   "test": [
     "multimodal-assistant-demo"
   ],
+  "test_node_telemetry": [
+    "doc-ai-context",
+    "doc-project-status"
+  ],
   "test_strategy": [
     "doc-project-roadmap"
   ],
@@ -15279,7 +15124,6 @@
     "doc-ai-provider-connectors"
   ],
   "testar": [
-    "doc-ai-context",
     "doc-ai-provider-connectors",
     "doc-project-status",
     "doc-project-roadmap",
@@ -15388,7 +15232,6 @@
     "doc-project-status"
   ],
   "timeout": [
-    "doc-ai-context",
     "doc-ai-provider-connectors",
     "doc-ai-development-orchestration",
     "doc-ai-executor-implementation",
@@ -15399,7 +15242,6 @@
     "doc-vision"
   ],
   "timer": [
-    "doc-ai-context",
     "doc-project-status",
     "doc-project-roadmap"
   ],
@@ -15444,7 +15286,6 @@
     "doc-ai-provider-connectors"
   ],
   "tls": [
-    "doc-ai-context",
     "doc-node-registry",
     "doc-project-status",
     "doc-project-roadmap",
@@ -15480,7 +15321,6 @@
     "local-inference-hardware-fit"
   ],
   "token": [
-    "doc-ai-context",
     "doc-ai-workflow",
     "doc-ai-development-orchestration",
     "doc-module-map",
@@ -15557,7 +15397,6 @@
     "ref-multipaz-developer-website"
   ],
   "tr": [
-    "doc-ai-context",
     "doc-ai-provider-connectors",
     "doc-project-status"
   ],
@@ -15577,6 +15416,7 @@
     "doc-ai-development-orchestration",
     "doc-ai-module-workplan",
     "doc-module-map",
+    "doc-project-status",
     "doc-vision"
   ],
   "trabalhos": [
@@ -15741,7 +15581,6 @@
     "doc-project-roadmap"
   ],
   "ui": [
-    "doc-ai-context",
     "doc-ai-provider-connectors",
     "doc-module-map",
     "doc-hardware-telemetry",
@@ -15751,7 +15590,6 @@
     "doc-project-roadmap"
   ],
   "um": [
-    "doc-ai-context",
     "doc-ai-provider-connectors",
     "doc-ai-workflow",
     "doc-ai-development-orchestration",
@@ -15801,7 +15639,6 @@
     "doc-node-registry"
   ],
   "unidade": [
-    "doc-ai-context",
     "doc-ai-module-workplan",
     "doc-video-research-index",
     "doc-node-registry",
@@ -15878,7 +15715,6 @@
     "doc-ai-module-workplan"
   ],
   "usa": [
-    "doc-ai-context",
     "doc-ai-provider-connectors",
     "doc-ai-executor-implementation",
     "doc-ai-module-workplan",
@@ -15949,7 +15785,6 @@
     "ai-development-persistent-worker"
   ],
   "user": [
-    "doc-ai-context",
     "doc-ai-workflow",
     "doc-ai-development-orchestration",
     "doc-node-registry",
@@ -15962,7 +15797,6 @@
     "video-gq3bewdjeos"
   ],
   "uso": [
-    "doc-ai-context",
     "doc-ai-provider-connectors",
     "doc-ai-workflow",
     "doc-ai-development-orchestration",
@@ -16131,6 +15965,10 @@
     "doc-module-map",
     "doc-node-registry"
   ],
+  "ventoy": [
+    "doc-ai-context",
+    "doc-project-status"
+  ],
   "ver": [
     "doc-ai-module-workplan",
     "doc-module-map",
@@ -16175,13 +16013,11 @@
     "ref-multipaz-developer-website"
   ],
   "verificados": [
-    "doc-ai-context",
     "doc-ai-development-orchestration",
     "doc-video-research-index",
     "doc-project-status"
   ],
   "verificar": [
-    "doc-ai-context",
     "doc-ai-development-orchestration",
     "doc-ai-module-workplan",
     "doc-project-status",
@@ -16251,7 +16087,8 @@
     "doc-ai-context",
     "doc-ai-development-orchestration",
     "doc-module-map",
-    "doc-hardware-telemetry"
+    "doc-hardware-telemetry",
+    "doc-project-status"
   ],
   "video": [
     "doc-vision",
@@ -16284,7 +16121,6 @@
     "doc-project-status"
   ],
   "viewport": [
-    "doc-ai-context",
     "doc-project-status",
     "doc-project-roadmap"
   ],
@@ -16357,7 +16193,6 @@
     "doc-ai-provider-connectors"
   ],
   "vm": [
-    "doc-ai-context",
     "doc-node-registry"
   ],
   "vm_validation": [
@@ -16365,7 +16200,6 @@
     "doc-project-roadmap"
   ],
   "vms": [
-    "doc-ai-context",
     "doc-project-status",
     "doc-project-roadmap"
   ],
@@ -16550,7 +16384,6 @@
     "doc-ai-executor-implementation"
   ],
   "workflows": [
-    "doc-ai-context",
     "doc-ai-provider-connectors",
     "doc-ai-development-orchestration",
     "doc-ai-module-workplan",
@@ -16630,7 +16463,6 @@
     "doc-hardware-telemetry"
   ],
   "zigbee": [
-    "doc-ai-context",
     "doc-project-status",
     "doc-project-roadmap",
     "doc-vision"
@@ -16643,7 +16475,6 @@
     "doc-vision"
   ],
   "à": [
-    "doc-ai-context",
     "doc-ai-provider-connectors",
     "doc-ai-workflow",
     "doc-ai-module-workplan",
@@ -16679,7 +16510,6 @@
     "doc-node-registry"
   ],
   "áfico": [
-    "doc-ai-context",
     "doc-video-research-index",
     "doc-node-registry",
     "doc-hardware-telemetry",
@@ -16687,7 +16517,6 @@
     "doc-project-roadmap"
   ],
   "áficos": [
-    "doc-ai-context",
     "doc-hardware-telemetry",
     "doc-project-status",
     "doc-project-roadmap"
@@ -16718,7 +16547,6 @@
     "doc-hardware-telemetry"
   ],
   "álido": [
-    "doc-ai-context",
     "doc-ai-module-workplan",
     "doc-node-registry",
     "doc-project-roadmap"
@@ -16765,6 +16593,7 @@
   "ária": [
     "doc-ai-development-orchestration",
     "doc-video-research-index",
+    "doc-project-status",
     "doc-project-roadmap",
     "doc-vision",
     "ref-multipaz-developer-website"
@@ -16824,7 +16653,6 @@
     "doc-vision"
   ],
   "ático": [
-    "doc-ai-context",
     "doc-ai-executor-implementation",
     "doc-ai-module-workplan",
     "doc-module-map",
@@ -16846,6 +16674,7 @@
     "doc-vision"
   ],
   "ável": [
+    "doc-ai-context",
     "doc-ai-provider-connectors",
     "doc-ai-workflow",
     "doc-ai-development-orchestration",
@@ -16946,7 +16775,6 @@
     "doc-project-roadmap"
   ],
   "çamento": [
-    "doc-ai-context",
     "doc-ai-provider-connectors",
     "doc-ai-development-orchestration",
     "doc-ai-module-workplan",
@@ -17063,6 +16891,7 @@
     "doc-hardware-telemetry"
   ],
   "ém": [
+    "doc-ai-context",
     "doc-ai-provider-connectors",
     "doc-ai-workflow",
     "doc-ai-development-orchestration",
@@ -17192,6 +17021,10 @@
     "doc-project-status",
     "doc-vision"
   ],
+  "êineres": [
+    "doc-ai-context",
+    "doc-project-status"
+  ],
   "êm": [
     "doc-video-research-index",
     "doc-node-registry",
@@ -17239,7 +17072,6 @@
     "doc-node-registry"
   ],
   "ês": [
-    "doc-ai-context",
     "doc-ai-provider-connectors",
     "doc-video-research-index",
     "doc-project-status",
@@ -17257,7 +17089,6 @@
     "doc-vision"
   ],
   "ícita": [
-    "doc-ai-context",
     "doc-ai-provider-connectors",
     "doc-ai-development-orchestration",
     "doc-ai-executor-implementation",
@@ -17298,7 +17129,6 @@
   ],
   "ídas": [
     "doc-ai-provider-connectors",
-    "doc-project-status",
     "doc-project-roadmap"
   ],
   "ídeo": [
@@ -17318,11 +17148,11 @@
     "doc-project-roadmap"
   ],
   "ídia": [
+    "doc-ai-context",
     "doc-project-status",
     "doc-project-roadmap"
   ],
   "ído": [
-    "doc-ai-context",
     "doc-ai-provider-connectors",
     "doc-video-research-index",
     "doc-module-map",
@@ -17359,7 +17189,6 @@
     "doc-node-registry"
   ],
   "ígua": [
-    "doc-ai-context",
     "doc-module-map"
   ],
   "íguo": [
@@ -17434,7 +17263,6 @@
     "doc-ai-context"
   ],
   "ísico": [
-    "doc-ai-context",
     "doc-module-map",
     "doc-node-registry",
     "doc-hardware-telemetry",
@@ -17533,7 +17361,6 @@
     "nivus-mobile-battery-relay"
   ],
   "ódigo": [
-    "doc-ai-context",
     "doc-ai-provider-connectors",
     "doc-ai-development-orchestration",
     "doc-ai-executor-implementation",
@@ -17558,8 +17385,7 @@
     "doc-ai-development-orchestration",
     "doc-ai-module-workplan",
     "doc-module-map",
-    "doc-hardware-telemetry",
-    "doc-project-status"
+    "doc-hardware-telemetry"
   ],
   "ógio": [
     "doc-node-registry",
@@ -17596,6 +17422,7 @@
   "óprias": [
     "doc-ai-provider-connectors",
     "doc-ai-development-orchestration",
+    "doc-project-status",
     "doc-project-roadmap"
   ],
   "óprio": [
@@ -17631,6 +17458,9 @@
   "órica": [
     "doc-node-registry",
     "doc-hardware-telemetry"
+  ],
+  "óricas": [
+    "doc-ai-context"
   ],
   "órico": [
     "doc-ai-context",
@@ -17694,17 +17524,12 @@
     "doc-project-status"
   ],
   "ótulos": [
-    "doc-ai-context",
     "doc-ai-development-orchestration",
     "doc-ai-module-workplan",
     "doc-module-map",
     "doc-project-status"
   ],
-  "óveis": [
-    "doc-ai-context"
-  ],
   "óvel": [
-    "doc-ai-context",
     "doc-module-map",
     "doc-project-status",
     "doc-project-roadmap"
@@ -17853,7 +17678,6 @@
     "doc-vision"
   ],
   "útil": [
-    "doc-ai-context",
     "doc-ai-workflow",
     "doc-ai-development-orchestration",
     "doc-project-status"

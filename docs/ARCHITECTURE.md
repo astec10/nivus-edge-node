@@ -1,6 +1,6 @@
 # Arquitetura da candidata
 
-Esta árvore descreve a implementação versionada do Nivus. O cadastro inicial, lista administrativa read-only e ingestão/histórico API multi-nó foram integrados pelos PRs #66, #96 e #97. A UI do histórico por nó está no PR #99, ainda em revisão. Os quatro workflows hospedados passaram; CI não comprova TLS ou operação em dispositivos reais. Os merges #96/#97 ainda não foram implantados no notebook.
+Esta árvore descreve a implementação versionada do Nivus. Cadastro, lista administrativa, ingestão e histórico visual multi-nó foram integrados pelos PRs #66, #96, #97 e #99. A Issue #164 registra ensaios com agentes em contêineres no CCE; a validação entre dispositivos físicos continua pendente. A CI não comprova TLS nem operação em hardware. O estado atual do notebook é um relato registrado na Issue #164 e não foi revalidado nesta revisão.
 
 ## Backend
 

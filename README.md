@@ -2,29 +2,29 @@
 
 O Nivus é um projeto aberto para construir uma plataforma de borda local-first, modular e de baixo consumo. Telemetria é um módulo da plataforma; sua agregação entre nós não é pré-requisito para o executor nem para a biblioteca compartilhada e será mais útil quando o Nó Master estiver operacional.
 
-O alvo planejado é **Ubuntu Server minimal x86_64/amd64**. Isso ainda não significa compatibilidade comprovada com qualquer computador. O stack Compose está instalado em paralelo num notebook Ubuntu CCE U25. Em 21/11/2026, a release `2dfcbc0c2029723e44ff507857c72e7e8b83dfa3` foi aplicada com backup consistente; health HTTPS 200 e telemetria sem token 401 passaram. O navegador em largura móvel mostrou API online, telemetria recente e gráficos separados por unidade como padrão. A revisão foi em viewport móvel do navegador, não em Android físico. Consulte [docs/PROJECT_STATUS.md](docs/PROJECT_STATUS.md); ainda faltam smoke entre dois dispositivos, instalação limpa, reboot, restauração e validação de outros hardwares.
+O alvo planejado é Ubuntu Server minimal x86_64/amd64; isso ainda não comprova compatibilidade com qualquer computador. A main consultada em 06/12/2026 está no commit a5ae8f9 (29/11). A Issue #164 registra que o desenvolvimento ativo foi pausado em 06/12 e que a última release do CCE reportada é bd81ebc; esse estado do host não foi revalidado nesta revisão. O histórico de nós está integrado na main, mas a validação física de dois dispositivos segue pendente. O chat local Qwen permanece no PR #163, sem merge ou implantação; a pesquisa externa segue pendente na Issue #137. Consulte [docs/PROJECT_STATUS.md](docs/PROJECT_STATUS.md).
 
 ## Estado do projeto
 
-### Já funciona no notebook de teste
+### Componentes implementados e estado operacional registrado
 
 - API FastAPI separada em routers, schemas, dependências, segurança, banco e serviço MQTT.
 - Login com senha e JWT, senha armazenada com PBKDF2, papéis de usuário e endpoints protegidos. No momento, o acesso é por senha; chave USB e biometria não estão implementadas.
 - Painel React/Vite dividido em componentes, com login, telemetria, usuários e seções do dashboard.
 - SQLite persistente, ingestão MQTT e agente de telemetria do host na instalação de teste. Telemetria agregada de vários nós é uma fase futura ligada ao Nó Master.
 - Instalação Compose paralela com API, worker, Mosquitto e Nginx; HTTPS, backup e procedimento de rollback.
-- Na atualização de 21/11/2026, a release `2dfcbc0c2029723e44ff507857c72e7e8b83dfa3` foi instalada pelo atualizador reversível; backup consistente, HTTPS 200 e telemetria sem token 401 foram confirmados. O painel carregou em viewport móvel com telemetria e gráficos separados por unidade. Reboot completo do Ubuntu e validação em Android físico ainda não foram confirmados.
+- O registro mais recente do host, na Issue #164 de 06/12/2026, informa release bd81ebc, health HTTPS 200 e telemetria ativa. Não houve sondagem do notebook nesta atualização; trate esse dado como relato registrado, não como validação atual.
 - A interface servida mostra os avisos AGPL e links para o código e a licença.
 
 ### Planejado ou aguardando validação
 
-- Registro seguro de nós integrado no PR #66. O agente mínimo está no PR #69 e passou CI hospedada (Ubuntu 22.04 amd64, testes isolados, Compose smoke e CodeQL); a validação em dois dispositivos reais continua pendente. Agregação de telemetria e painel multi-nó seguem pendentes.
+- Registro, ingestão e histórico visual de nós estão integrados na main pelos PRs #66, #96, #97 e #99. A Issue #164 registra testes entre dois agentes em contêineres; teste físico entre dois computadores, TLS, reinício e revogação continuam pendentes.
 - Home Assistant, Zigbee, sensores residenciais, medidores, câmeras, interfone e integração com inversor/baterias.
 - Automação residencial real, VPN integrada ao produto e ações remotas em dispositivos.
-- Inferência local, consulta à biblioteca de PDFs, fila de trabalhos entre máquinas e transferência P2P continuam planejadas. O cadastro administrativo de provedores está no PR #72; o executor de inferência runtime foi integrado no PR #82 e passou na CI hospedada em `main` (c0de53e). A release ativa `2dfcbc0c2029723e44ff507857c72e7e8b83dfa3` inclui esse executor, mas nenhuma chamada real a provedor foi feita. Isso é separado do executor GitHub Actions. Consulte [docs/AI_PROVIDER_CONNECTORS.md](docs/AI_PROVIDER_CONNECTORS.md).
-- Modo de manutenção reversível na aba Configuração e CLI (`nivus maintenance enable|disable|status`), com `nivus help`, integrado no PR #28 e incluído na release ativa `2dfcbc0c2029723e44ff507857c72e7e8b83dfa3`. A CI passou; executar os comandos no notebook ainda está pendente.
-- Configuração de sincronização NTP do Ubuntu, controle administrativo e rollback integrados nos PRs #40/#41 e presentes no update `fff64a68`; a release ativa `2dfcbc0c2029723e44ff507857c72e7e8b83dfa3` está implantada. Ainda falta validar visualmente os campos e o cadeado no notebook. Alterar NTP do host continua sendo ação explícita de administrador.
-- Instalação limpa validada, reboot, atualização com rollback e matriz de hardware x86_64.
+- O chat local com Qwen está proposto no PR #163; a CI passou e houve resposta em teste isolado, mas faltam revisão, merge, implantação e a primeira conversa pela Dashboard servida. Pesquisa online/GitHub permanece pendente na Issue #137. O executor runtime de provedores #82 está integrado na main; o executor GitHub Actions é um fluxo separado.
+- Modo de manutenção reversível na aba Configuração e CLI (`nivus maintenance enable|disable|status`), com `nivus help`, integrado no PR #28. A CI passou; executar os comandos no notebook ainda está pendente. A release mais recente do CCE é a informada na Issue #164 e não foi revalidada nesta revisão.
+- Configuração de sincronização NTP do Ubuntu, controle administrativo e rollback foram integrados nos PRs #40/#41 e estavam no update `fff64a68` reportado em 17/11. A validação visual e a aplicação no host continuam pendentes; alterar NTP do host exige ação explícita de administrador.
+- Instalação limpa e recuperação de software validadas na CI; reboot, atualização com rollback no hardware e matriz física x86_64 continuam pendentes.
 - O executor externo de desenvolvimento foi integrado no PR #3. Uma chamada autorizada para uma tarefa pública/sintética gerou o PR rascunho #16 e a CI passou. A abertura automática falhou naquela execução; a correção da leitura do branch padrão e a proteção contra propostas duplicadas foram integradas (PR #53). O fluxo completo ainda aguarda validação com uma nova chamada explicitamente autorizada; o PR #16 continua à espera de revisão humana. O notebook é suporte opcional; GitHub Actions é o executor principal.
 
 Veja [docs/PROJECT_ROADMAP.md](docs/PROJECT_ROADMAP.md) para fases, entregáveis e critérios de conclusão; [docs/VISION.md](docs/VISION.md) registra a visão doméstica mais ampla. O estado verificado do notebook está em [docs/PROJECT_STATUS.md](docs/PROJECT_STATUS.md).
