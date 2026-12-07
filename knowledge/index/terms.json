@@ -11802,6 +11802,7 @@
   ],
   "posterior": [
     "doc-hardware-telemetry",
+    "doc-project-status",
     "doc-vision"
   ],
   "pot": [
@@ -13015,9 +13016,6 @@
   "reliable": [
     "multimodal-assistant-demo"
   ],
-  "reload": [
-    "doc-project-status"
-  ],
   "remain": [
     "local-inference-hardware-fit",
     "video-vqxbftjq0m4"
@@ -13473,6 +13471,7 @@
     "doc-video-research-index"
   ],
   "revalida": [
+    "doc-project-status",
     "doc-project-roadmap"
   ],
   "reveal": [
