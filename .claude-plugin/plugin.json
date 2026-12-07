@@ -2,9 +2,14 @@
   "name": "nivus-skills",
   "version": "1.0.0",
   "description": "Skills do projeto Nivus Edge Node para orientação, backend, interface, operações, telemetria, automação, registro de nós, tarefas, IA local e conectores.",
-  "author": { "name": "astec10", "url": "https://github.com/astec10" },
+  "author": {
+    "name": "astec10",
+    "url": "https://github.com/astec10"
+  },
   "homepage": "https://github.com/astec10/nivus-edge-node",
   "repository": "https://github.com/astec10/nivus-edge-node",
-  "license": "AGPL-3.0",
-  "skills": "./codex-skills"
+  "license": "AGPL-3.0-only",
+  "skills": [
+    "./codex-skills/"
+  ]
 }
