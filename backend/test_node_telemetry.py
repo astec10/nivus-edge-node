@@ -110,7 +110,7 @@ class NodeTelemetryTests(unittest.TestCase):
         self.assertFalse(first["duplicate"])
         self.assertTrue(duplicate["duplicate"])
         self.assertEqual(duplicate["received_at"], first["received_at"])
-        self.assertEqual(len(get_node_telemetry_history(self.node["node_id"])), 1)
+        self.assertEqual(len(get_node_telemetry_history(self.node["node_id"], now=self.now)), 1)
 
         with self.assertRaises(nodes.HeartbeatReplayError):
             self.ingest(0, samples=self.samples(cpu=26.0))
@@ -127,21 +127,23 @@ class NodeTelemetryTests(unittest.TestCase):
 
         # An exact retry stays idempotent even if a newer heartbeat advanced
         # the shared sequence. A conflicting reuse of that old sequence is a replay.
-        duplicate = self.ingest(0, now=self.now + timedelta(seconds=2))
+        retry_at = self.now + timedelta(seconds=2)
+        duplicate = self.ingest(0, now=retry_at)
         self.assertTrue(duplicate["duplicate"])
         self.assertEqual(duplicate["received_at"], accepted["received_at"])
         with self.assertRaises(nodes.HeartbeatReplayError):
-            self.ingest(0, samples=self.samples(cpu=26.0), now=self.now + timedelta(seconds=2))
-        self.assertEqual(len(get_node_telemetry_history(self.node["node_id"])), 1)
+            self.ingest(0, samples=self.samples(cpu=26.0), now=retry_at)
+        self.assertEqual(len(get_node_telemetry_history(self.node["node_id"], now=retry_at)), 1)
 
     def test_history_is_per_node_chronological_and_reports_clock_skew(self):
         first = self.ingest(0, observed_at=self.now - timedelta(seconds=3), now=self.now)
+        second_received_at = self.now + timedelta(seconds=TELEMETRY_MIN_INTERVAL_SECONDS)
         second = self.ingest(
             1,
             observed_at=self.now + timedelta(seconds=32),
-            now=self.now + timedelta(seconds=TELEMETRY_MIN_INTERVAL_SECONDS),
+            now=second_received_at,
         )
-        history = get_node_telemetry_history(self.node["node_id"], limit=2)
+        history = get_node_telemetry_history(self.node["node_id"], limit=2, now=second_received_at)
         self.assertEqual([item["received_at"] for item in history], [first["received_at"], second["received_at"]])
         self.assertEqual(history[0]["clock_skew_seconds"], 3.0)
         self.assertEqual(history[1]["clock_skew_seconds"], -2.0)
@@ -386,14 +388,15 @@ class NodeTelemetryTests(unittest.TestCase):
             TELEMETRY_MIN_INTERVAL_SECONDS - 10,
         )
 
+        accepted_at = self.now + timedelta(seconds=TELEMETRY_MIN_INTERVAL_SECONDS)
         accepted = process_node_telemetry(
             self.node["token"], session["session_id"], 0, 1,
-            self.now + timedelta(seconds=TELEMETRY_MIN_INTERVAL_SECONDS),
+            accepted_at,
             self.samples(),
-            now=self.now.timestamp() + TELEMETRY_MIN_INTERVAL_SECONDS,
+            now=accepted_at.timestamp(),
         )
         self.assertFalse(accepted["duplicate"])
-        self.assertEqual(len(get_node_telemetry_history(self.node["node_id"])), 2)
+        self.assertEqual(len(get_node_telemetry_history(self.node["node_id"], now=accepted_at)), 2)
 
     def test_rate_limit_maps_to_http_429_with_retry_after(self):
         payload = NodeTelemetryEnvelope.model_validate({
